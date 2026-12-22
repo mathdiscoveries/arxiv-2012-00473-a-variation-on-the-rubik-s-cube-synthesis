@@ -1,0 +1,196 @@
+{
+  "inputs_sha256": {
+    "Challenge.lean": "f2f6844a05033accf685b271adddc7a01dc9d57b8772b035531590c709da916d",
+    "lake-manifest.json": "d56ca070ee3ece3c557320438ad91b14924007bfff3399be22a0c2e709201995",
+    "lakefile.toml": "9a37a7d6548990ebab5b3a637bfd712173f06c35d29719f54cf280b7324b003d",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "kind": "fidelity-packet-record",
+  "open_problems": [],
+  "packet_file_sha256": "be8929f8a365aeb31398a5627b1b25219693d1fa6319081f352f648d000b1707",
+  "rec": {
+    "footguns": [
+      {
+        "declaration": "RubikCubicMaps.FirstLawOfCubology",
+        "details": [
+          "Nat.card"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "RubikCubicMaps.FirstLawOfCubology",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "RubikCubicMaps.IsMapCovering",
+        "details": [
+          "Nat.card"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "RubikCubicMaps.ThreeFaceAllowed",
+        "details": [
+          "HSub.hSub at Fin"
+        ],
+        "kind": "truncating_sub"
+      },
+      {
+        "declaration": "RubikCubicMaps.disproof_first_law_of_cubology",
+        "details": [
+          "Nat.card"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "RubikCubicMaps.disproof_first_law_of_cubology",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "RubikCubicMaps.faceClassParitySubgroup",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at Equiv.Perm"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "RubikCubicMaps.faceClassParitySubgroup",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "RubikCubicMaps.mobiusFn",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at ZMod"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "RubikCubicMaps.permAct",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at Equiv.Perm"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "RubikCubicMaps.permActFull",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at Equiv.Perm"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "RubikCubicMaps.theorem_A_four_or_more_faces",
+        "details": [
+          "Nat.card"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "RubikCubicMaps.theorem_A_four_or_more_faces",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "RubikCubicMaps.theorem_B_extrema",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat",
+          "Inv.inv",
+          "Inv.inv at Equiv.Perm"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "RubikCubicMaps.theorem_B_extrema",
+        "details": [
+          "Nat.card"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "RubikCubicMaps.theorem_B_three_faces",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at Equiv.Perm"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "RubikCubicMaps.theorem_B_three_faces",
+        "details": [
+          "Nat.card"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "RubikCubicMaps.threeFaceCornerEquiv",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at Equiv.Perm"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "RubikCubicMaps.threeFaceCornerEquiv",
+        "details": [
+          "HSub.hSub at Fin"
+        ],
+        "kind": "truncating_sub"
+      },
+      {
+        "declaration": "RubikCubicMaps.threeFaceNext",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at Equiv.Perm"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "RubikCubicMaps.threeFaceNext",
+        "details": [
+          "HSub.hSub at Fin"
+        ],
+        "kind": "truncating_sub"
+      },
+      {
+        "declaration": "RubikCubicMaps.threeFaceRev",
+        "details": [
+          "HSub.hSub at Fin"
+        ],
+        "kind": "truncating_sub"
+      }
+    ],
+    "nonvacuity": {
+      "RubikCubicMaps.disproof_first_law_of_cubology": "True",
+      "RubikCubicMaps.theorem_A_four_or_more_faces": "∃ (_ : RubikCubicMaps.JonesCycleTheorem) (D : Type) (inst : Fintype D) (inst_1 : DecidableEq D) (M : RubikCubicMaps.OrientedCubicMap D) (_ : 4 ≤ Nat.card M.Face), True",
+      "RubikCubicMaps.theorem_B_extrema": "True",
+      "RubikCubicMaps.theorem_B_three_faces": "True"
+    },
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "RubikCubicMaps.disproof_first_law_of_cubology": "ee042825a76589f99647c81c389dda5cc189cc97fd5b100060ae17b9a59551a9",
+      "RubikCubicMaps.theorem_A_four_or_more_faces": "4ca89b1afb4acf9da4b703a6ccf51d297021262acc0430649103b70b7c11de2a",
+      "RubikCubicMaps.theorem_B_extrema": "2dbb45dba018506199227b92f811a1882ed7d802ed9b419cc855e3d3b594e935",
+      "RubikCubicMaps.theorem_B_three_faces": "8ee2f855b4efeba8da94146f43eb372e381999bdac8ce1297973b036b6f6613c"
+    },
+    "status": "PASS"
+  },
+  "spec_file": "Challenge.lean",
+  "status": "PASS",
+  "target": "RubikCubicMaps"
+}

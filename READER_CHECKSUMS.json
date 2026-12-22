@@ -1,0 +1,129 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, `dossier_code_sha256` equals the normalized Lean code SHA-256 of the shipped file under the rule above, and matches `receipt.json` `per_file_code_signatures[path].code_sha256` for audited proof-library files listed in that map (specification files such as `Challenge.lean` are not listed in `per_file_code_signatures` and are verified directly by normalizing the shipped file). In verification receipts and fidelity manifests, `sources_sha256` hashes the shipped `.lean` source files, whereas `source_doc_sha256` (when present) hashes the shipped `source_doc` file itself.",
+  "files": [
+    {
+      "path": ".zenodo.json",
+      "source_sha256": "515c6dfc041dc163b10dcdfae3f1dd74fd82efe3e03ef351867774e0674fa0de",
+      "source_lines": 39,
+      "reader_sha256": "4c5c44c6c94870bd00ca1a7e8f1863d43d2336a66ee0f3560b79ab358095f70f",
+      "reader_lines": 49,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "CITATION.cff",
+      "source_sha256": "2fa018716fcc0f47ffd9776e98faabf1f104d30c14a6fa1190c136b947243f24",
+      "source_lines": 11,
+      "reader_sha256": "172b67acdaddb46c02cd6ae022bfc9ad9ff6ce92283e50bed4dd878c7c65ed2a",
+      "reader_lines": 10,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "9184b70391adeda6a22cad708fe75d7eedd25d609ccbdf8b239a98577efc331e",
+      "source_lines": 57,
+      "reader_sha256": "a28903948eb30cb0e7bbcd4d5b67e5eb529cf65e8d6efa2b45bb15c243ab2e2d",
+      "reader_lines": 62,
+      "summary": "standalone reader metadata export; reader checksum note added"
+    },
+    {
+      "path": "RubikCubicMaps/Sanity.lean",
+      "source_sha256": "5166468beae5f4a23992c169636b90930a64b4aa3bee1aa5fcad8cb4b47f4e71",
+      "source_lines": 718,
+      "reader_sha256": "5166468beae5f4a23992c169636b90930a64b4aa3bee1aa5fcad8cb4b47f4e71",
+      "reader_lines": 718,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "df4980026a84b921e3180b6cb1ae6508bbef5aeee2b3a6b826d26d27920bb301",
+      "dossier_code_sha256": "695d56e5cb14b3466c4634f0ff51d27a89e877485733190c1336eb103fb19bc1",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "mod_doc"
+        ],
+        [
+          247,
+          false,
+          "mod_doc"
+        ],
+        [
+          331,
+          false,
+          "mod_doc"
+        ],
+        [
+          335,
+          false,
+          "decl_doc"
+        ],
+        [
+          405,
+          false,
+          "mod_doc"
+        ],
+        [
+          573,
+          false,
+          "mod_doc"
+        ],
+        [
+          573,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "RubikCubicMaps/fidelity-packet-record.json",
+      "source_sha256": "4737d41e08755fa7cb73f71ef08f4cba7ce64db67a40f75411f7958363a4ae83",
+      "source_lines": 201,
+      "reader_sha256": "0950e6cd991351bfce54a830aa8ba203d573b9c851b0628a5d7816013f1b5d91",
+      "reader_lines": 196,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "RubikCubicMaps/fidelity.json",
+      "source_sha256": "8a1088ea726e19494092cf0d251fb7da1bbff0c1a9c3f5d9283e305e44012751",
+      "source_lines": 836,
+      "reader_sha256": "1940ca78aa8a112895b0ba8c77c27231ce4d4b71e918fc713a8d65ecedfc97c3",
+      "reader_lines": 810,
+      "summary": "standalone reader metadata export; shipped source digests recomputed; reader prose normalized"
+    },
+    {
+      "path": "RubikCubicMaps/receipt.json",
+      "source_sha256": "a75c1260b2d1c656382e6a54b6e3e64baf185deb9ba4a8330d58aa68286a0ed5",
+      "source_lines": 5638,
+      "reader_sha256": "c517987ebbf8ecefd4b0f174782f829d20305279687f86298495c7514d1faafb",
+      "reader_lines": 5127,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "d37ab2544325ebbaabfd5b07bcb9a3254c3648ce8df7ff7ed7dbe8475b85b5c7",
+      "source_lines": 147,
+      "reader_sha256": "10b823ca07516e36de3e341fb5a41a64d3dd2cc82a81f6e0a7bce019fb5b2645",
+      "reader_lines": 147,
+      "summary": "standalone reader metadata export"
+    }
+  ]
+}

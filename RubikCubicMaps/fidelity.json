@@ -1,0 +1,810 @@
+{
+  "schema_version": 2,
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "target": "RubikCubicMaps",
+  "spec_module": "Challenge",
+  "sources_sha256": "a26b61afa9e94a3cfe9a13d26ddd71d57dccbd6f7bbb49af3a3b53195b16c1f1",
+  "discipline": "pure-math",
+  "scope": {
+    "axiom_reports": 370,
+    "specification_definitions": 54,
+    "compared_theorems": 4,
+    "supporting": 366,
+    "note": "axiom_reports counts all 370 explicitly listed #print axioms queries in RubikCubicMaps/Verify.lean covering the full public import closure of RubikCubicMaps (4 compared theorems plus 366 supporting theorems/lemmas), excluding Mathlib and Sanity."
+  },
+  "open_problems": [],
+  "external_hypotheses": [
+    {
+      "declaration": "RubikCubicMaps.JonesCycleTheorem",
+      "name": "JonesCycleTheorem",
+      "citation": "G. A. Jones (2014), Primitive permutation groups containing a cycle, arXiv:1209.5169, Theorem 1.2 and Corollary 1.3 (CFSG).",
+      "used_by": [
+        "C4"
+      ],
+      "statement": "For a finite primitive permutation subgroup H containing a single nontrivial cycle, at least three fixed points of the cycle imply Alt ≤ H. In degree eight with exactly two fixed points, either Alt ≤ H or one relabeling conjugates H into PGL₂(7) on the projective line.",
+      "class": "external_literature_not_in_mathlib"
+    }
+  ],
+  "out_of_scope_note": "The exact classification concerns oriented cellular cubic maps with distinct face incidences. No assertion about repeated incidences, nonorientable surfaces, physical mechanisms or a Lean proof of Jones or CFSG. C4 proves that a minimal face-preserving quotient exists. The paper constructs one by color refinement. The identification with the refinement output and the algorithm are outside the compared statement.",
+  "claims": [
+    {
+      "claim_id": "C1",
+      "informal_statement": "Dutour Sikirić's Conjecture 1 (`arXiv:2012.00473v1`, §4, pp. 5–6) asserts that for every oriented cubic map $M$ with $v$ vertices and $e$ edges: (i) $H_1(M) \\cong \\mathbb Z_2^{e-1}$, (ii) $H_2(M) \\cong A_e$, (iii) $H_3(M) \\cong \\mathbb Z_3^{v-1}$, and (iv) $R_V(M) \\cong A_v$ if all faces are odd and $S_v$ otherwise. This conjecture fails in general across all four clauses (i)–(iv), both for three-face maps (e.g. $k=3$, $v=6, e=9$) and for maps with $f \\ge 4$ faces (e.g. a degree-2 cover of the tetrahedron with $v=8, e=12, f=4$).",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "RubikCubicMaps.disproof_first_law_of_cubology",
+      "lean_statement_sha256": "ee042825a76589f99647c81c389dda5cc189cc97fd5b100060ae17b9a59551a9",
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "C2",
+      "informal_statement": "Every three-face oriented cubic map has a bipartite 3-matching presentation on 2k vertices (k odd) with a converse construction, exact coordinate characterization of R, vertex action G^2 ⋊ S_2, kernels H_1 ≅ W_3(2), H_2 ≅ D_3(G), H_3 ≅ C_delta, and exact order |R| * |B| = 8 * delta * |G|^5.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "RubikCubicMaps.theorem_B_three_faces",
+      "lean_statement_sha256": "8ee2f855b4efeba8da94146f43eb372e381999bdac8ce1297973b036b6f6613c",
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "C3",
+      "informal_statement": "Three-face oriented cubic maps have exact group orders 24 (k = 1) and 648 (k = 3), and for every odd k >= 5 sharp minimum order 8*k^4 (3 | k) or 24*k^4 (3 nmid k) with equality iff G = <a> and sharp maximum order 24*(k!/2)^5 with equality iff G = A_k, both realized.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "RubikCubicMaps.theorem_B_extrema",
+      "lean_statement_sha256": "2dbb45dba018506199227b92f811a1882ed7d802ed9b419cc855e3d3b594e935",
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "C4",
+      "informal_statement": "Assuming Jones's classification of primitive permutation groups containing a cycle (Jones 2014, arXiv:1209.5169), every oriented cubic map with f >= 4 faces admits a minimal face-preserving covering quotient Q, spanning-tree monodromy G, face-class/parity subgroup T, exact coordinate characterization of R, exact kernels H_1 ≅ W_m(2), H_2 ≅ D_m(G) ⋊ A_m, H_3 ≅ W_n(3), and exact orders |R_V| and |R|.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "RubikCubicMaps.theorem_A_four_or_more_faces",
+      "lean_statement_sha256": "4ca89b1afb4acf9da4b703a6ccf51d297021262acc0430649103b70b7c11de2a",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "RubikCubicMaps.sanity_theorem_A_hyp_satisfiable"
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "RubikCubicMaps.FirstLawOfCubology",
+      "kind": "junk_value_api",
+      "justification": "The edge and vertex types are quotients of a finite dart set by reversal and rotation. Both natural cardinalities therefore count finite orbit sets."
+    },
+    {
+      "declaration": "RubikCubicMaps.FirstLawOfCubology",
+      "kind": "nat_truncating_sub",
+      "justification": "Nonempty darts give at least one edge and one vertex by projection. Both factor counts e−1 and v−1 are ordinary differences."
+    },
+    {
+      "declaration": "RubikCubicMaps.IsMapCovering",
+      "kind": "junk_value_api",
+      "justification": "Both face types are quotients of finite types. Positive fiber size and equivariance give a surjection on faces, so equality of these finite counts gives a bijection."
+    },
+    {
+      "declaration": "RubikCubicMaps.ThreeFaceAllowed",
+      "kind": "truncating_sub",
+      "justification": "The expression 1−sb acts on Fin 2 and swaps the two bits exactly when the flip is nonzero. It never discards an edge orientation."
+    },
+    {
+      "declaration": "RubikCubicMaps.disproof_first_law_of_cubology",
+      "kind": "junk_value_api",
+      "justification": "Each existential chooses a finite Fin N. Its three orbit quotients are finite, so the face split and both comparison ranks use actual counts."
+    },
+    {
+      "declaration": "RubikCubicMaps.disproof_first_law_of_cubology",
+      "kind": "nat_truncating_sub",
+      "justification": "Every chosen map has a dart representing an edge and vertex. Subtracting one is safe in both conjuncts. The tested ranks are 8 and 5, then 11 and 7."
+    },
+    {
+      "declaration": "RubikCubicMaps.faceClassParitySubgroup",
+      "kind": "division_operator",
+      "justification": "The inverse is the group inverse of a sheet permutation. The step from one vertex to its neighbor crosses the midpoint by h(q) followed by h(rev q)⁻¹."
+    },
+    {
+      "declaration": "RubikCubicMaps.faceClassParitySubgroup",
+      "kind": "nat_truncating_sub",
+      "justification": "Every face has a representative and its distinct successor, so p≥2. Subtracting one before reducing modulo two gives the parity of a p-cycle."
+    },
+    {
+      "declaration": "RubikCubicMaps.mobiusFn",
+      "kind": "division_operator",
+      "justification": "ZMod 7 is a field. At infinity the test excludes c=0 before a/c, and on a finite argument it excludes cx+d=0 before division. Poles return infinity."
+    },
+    {
+      "declaration": "RubikCubicMaps.permAct",
+      "kind": "division_operator",
+      "justification": "An alternating permutation is bijective. Pullback by its inverse preserves the abelianized product, and pullback by the original permutation undoes it."
+    },
+    {
+      "declaration": "RubikCubicMaps.permActFull",
+      "kind": "division_operator",
+      "justification": "Each index permutation has a two-sided inverse. Precomposition by that inverse gives a left action on the full function group, even for arbitrary index types."
+    },
+    {
+      "declaration": "RubikCubicMaps.theorem_A_four_or_more_faces",
+      "kind": "junk_value_api",
+      "justification": "Both maps have finite incidence quotients. R and its vertex image are finite permutation subgroups. G lies in Sym(Fin d), its abelianization is finite and T lies in its product with C₂."
+    },
+    {
+      "declaration": "RubikCubicMaps.theorem_A_four_or_more_faces",
+      "kind": "nat_truncating_sub",
+      "justification": "The base has n≥4 and 2m=3n by counting its darts. Thus m≥6, and the exponents m−1 and n−1 retain their integer values."
+    },
+    {
+      "declaration": "RubikCubicMaps.theorem_B_extrema",
+      "kind": "division_operator",
+      "justification": "For odd k≥5 the factor 2 divides k!, so natural division before the fifth power is exact for both bound and attainment. The inverse in b⁻¹a is a permutation inverse."
+    },
+    {
+      "declaration": "RubikCubicMaps.theorem_B_extrema",
+      "kind": "junk_value_api",
+      "justification": "The small cases use finite vertex and face quotients. Every order in the bounds and attainments counts a subgroup of a product of finite symmetric groups."
+    },
+    {
+      "declaration": "RubikCubicMaps.theorem_B_three_faces",
+      "kind": "division_operator",
+      "justification": "The return map b⁻¹a applies a followed by the inverse matching b⁻¹. Both are bijections even at k=1. The order identity uses multiplication by the positive order of the abelianization."
+    },
+    {
+      "declaration": "RubikCubicMaps.theorem_B_three_faces",
+      "kind": "junk_value_api",
+      "justification": "The incidence sets and R are finite by the dart type. The letter group is generated inside a finite symmetric group and its abelianization is a finite group containing the identity."
+    },
+    {
+      "declaration": "RubikCubicMaps.threeFaceCornerEquiv",
+      "kind": "division_operator",
+      "justification": "On the second part the inverse bijection first recovers j=c−1 and then applies the inverse of the permutation p_j. This recovers the first endpoint letter uniquely."
+    },
+    {
+      "declaration": "RubikCubicMaps.threeFaceCornerEquiv",
+      "kind": "truncating_sub",
+      "justification": "Both j−1 and c−1 are cyclic Fin 3 predecessors. In particular 0 maps to 2, as required for the missing matching and for reconstruction."
+    },
+    {
+      "declaration": "RubikCubicMaps.threeFaceNext",
+      "kind": "division_operator",
+      "justification": "All matchings are permutations. Applying the inverse of the destination matching to the current endpoint letter gives its unique partner. The reverse formula swaps the matching roles."
+    },
+    {
+      "declaration": "RubikCubicMaps.threeFaceNext",
+      "kind": "truncating_sub",
+      "justification": "The predecessor in both directions is computed in Fin 3. The transition 0 to 2 is essential and cancels the forward increment."
+    },
+    {
+      "declaration": "RubikCubicMaps.threeFaceRev",
+      "kind": "truncating_sub",
+      "justification": "On Fin 2 the only evaluations are 1−0=1 and 1−1=0. The same expression gives a fixed-point-free involution wherever a dart exists."
+    },
+    {
+      "declaration": "RubikCubicMaps.ThreeFaceAllowed",
+      "kind": "nat_truncating_sub",
+      "justification": "The static scanner cannot infer the type of sb. The kernel gives Fin 2, where 1−sb toggles the bit and never underflows."
+    },
+    {
+      "declaration": "RubikCubicMaps.threeFaceCornerEquiv",
+      "kind": "nat_truncating_sub",
+      "justification": "The static scanner sees j−1 and c−1. Both are Fin 3 predecessors, including 0−1=2, so both label maps invert their cyclic shifts."
+    },
+    {
+      "declaration": "RubikCubicMaps.threeFaceForcedPi",
+      "kind": "nat_truncating_sub",
+      "justification": "Both differences are computed in ZMod 3 before .val. For example U=W=0 gives exchange exponent 2, not a truncated zero. These are powers of a cycle of order three."
+    },
+    {
+      "declaration": "RubikCubicMaps.threeFaceNext",
+      "kind": "nat_truncating_sub",
+      "justification": "The static flag concerns j−1 in Fin 3. Its values on 0,1,2 are respectively 2,0,1, exactly the previous matching in the cyclic order."
+    },
+    {
+      "declaration": "RubikCubicMaps.threeFaceRev",
+      "kind": "nat_truncating_sub",
+      "justification": "The static flag concerns the Fin 2 complement in both directions. Applying it twice returns each bit, and neither admissible input exceeds one."
+    }
+  ],
+  "domain_model_checks": [
+    {
+      "decl": "RubikCubicMaps.AbelianizationZeroSum",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, D_j(G)",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The product is taken after mapping each entry to G/[G,G]. This is a homomorphism even when G is noncommutative. Its kernel has the intended pointwise operation."
+    },
+    {
+      "decl": "RubikCubicMaps.FirstLawOfCubology",
+      "discipline": "pure-math",
+      "canonical_reference": "sources/target.md, Conjecture 1 (i)–(iv)",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The three kernel tests use abstract multiplicative equivalences. The two vertex implications encode the exhaustive all-odd and some-even alternatives, including even digons."
+    },
+    {
+      "decl": "RubikCubicMaps.IsCompatibleCoords",
+      "discipline": "pure-math",
+      "canonical_reference": "sources/target.md, Theorem A, local labels",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Two bijections keep the appropriate base slot and sheet fixed under rotation or reversal and add one to the label. Equality over a dart fiber constrains labels only. C4 separately relates sheets via hEdge."
+    },
+    {
+      "decl": "RubikCubicMaps.IsFullCycle",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, k-cycles",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "SameCycle on all pairs means one orbit on a nonempty set. The singleton identity qualifies. Odd k excludes the empty type in both theorem directions."
+    },
+    {
+      "decl": "RubikCubicMaps.IsMapCovering",
+      "discipline": "pure-math",
+      "canonical_reference": "sources/target.md, Theorem A steps 1–2",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Positive uniform fibers imply surjectivity. Equivariance for both permutations gives local bijections on triples and pairs, and equal face counts make the surjection on face orbits bijective."
+    },
+    {
+      "decl": "RubikCubicMaps.IsThreeFaceIso",
+      "discipline": "pure-math",
+      "canonical_reference": "sources/target.md, Theorem B matching presentation",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "A dart bijection intertwines both generators and therefore vertex rotations, incidences and all turns. It does not assume the classification or the group order."
+    },
+    {
+      "decl": "RubikCubicMaps.JonesCycleTheorem",
+      "discipline": "pure-math",
+      "canonical_reference": "G. A. Jones, arXiv:1209.5169, Theorem 1.2(3) and Corollary 1.3",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "IsCycle permits fixed points but moves a nonempty support. Thus preprimitivity here is primitivity. Degree eight gives q=7 with no field automorphisms. A single conjugation works for H. This is the cited input to C4."
+    },
+    {
+      "decl": "RubikCubicMaps.OrientedCubicMap",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger and sources/proof.md §1, polygon gluing",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The fixed-point-free reversal pairs polygon sides oppositely. Rotation triples give circular vertex links. Transitivity connects the surface and the two incidence axioms give simple face boundaries. A loop would repeat a vertex under succession. Parallel edges and digons remain possible."
+    },
+    {
+      "decl": "RubikCubicMaps.OrientedCubicMap.Edge",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, undirected edges",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The orbit of reversal consists of exactly two opposite darts. Distinct pairs with the same endpoints stay distinct."
+    },
+    {
+      "decl": "RubikCubicMaps.OrientedCubicMap.Face",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, oriented boundaries",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Integer powers of succession identify exactly the darts along one oriented polygon. Faces are never merged by a shared vertex or a common length."
+    },
+    {
+      "decl": "RubikCubicMaps.OrientedCubicMap.H₁",
+      "discipline": "pure-math",
+      "canonical_reference": "sources/target.md, first kernel",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The domain is R. Trivial corner permutation and trivial edge action allow only possible side reversals on individual edges."
+    },
+    {
+      "decl": "RubikCubicMaps.OrientedCubicMap.H₂",
+      "discipline": "pure-math",
+      "canonical_reference": "sources/target.md, second kernel",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The kernel is inside the corner and edge image. It retains the attainable edge permutations fixing all corner darts, with side bits already forgotten."
+    },
+    {
+      "decl": "RubikCubicMaps.OrientedCubicMap.H₃",
+      "discipline": "pure-math",
+      "canonical_reference": "sources/target.md, third kernel",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Inside the corner image, fixing every rotation orbit permits rotations within triples. No edge action is retained or constrained here."
+    },
+    {
+      "decl": "RubikCubicMaps.OrientedCubicMap.R_C",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, corner image",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Taking the range of projC gives precisely the corner permutations attained by words of simultaneous moves."
+    },
+    {
+      "decl": "RubikCubicMaps.OrientedCubicMap.R_CE",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, joint image",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The range preserves the correlation between the corner action and the induced undirected edge action of the same word."
+    },
+    {
+      "decl": "RubikCubicMaps.OrientedCubicMap.R_V",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, vertex image",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The range of the action on rotation orbits is the actual attainable permutation subgroup on vertices."
+    },
+    {
+      "decl": "RubikCubicMaps.OrientedCubicMap.Vertex",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, cubic vertices",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Integer powers of faceNext after reversal give classes of exactly three outgoing darts. No choice of a distinguished corner is built into the quotient."
+    },
+    {
+      "decl": "RubikCubicMaps.OrientedCubicMap.edgeOf",
+      "discipline": "pure-math",
+      "canonical_reference": "sources/target.md, Scope and moves, edge incidence",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The quotient map identifies a dart with its reverse and nothing outside that pair. Its value distinguishes parallel edges."
+    },
+    {
+      "decl": "RubikCubicMaps.OrientedCubicMap.faceLength",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger and 13, face size",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Counting the entire fiber counts each boundary step once. Simple incidences equate this count with both the vertex and edge counts on that face."
+    },
+    {
+      "decl": "RubikCubicMaps.OrientedCubicMap.faceOf",
+      "discipline": "pure-math",
+      "canonical_reference": "sources/target.md, Scope and moves, left face",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The quotient projection is constant along succession and distinguishes opposite darts by the edge incidence axiom."
+    },
+    {
+      "decl": "RubikCubicMaps.OrientedCubicMap.faceTurn",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, one turn",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "One face indexes both forward actions in the ordered pair. Their directions and number of steps agree."
+    },
+    {
+      "decl": "RubikCubicMaps.OrientedCubicMap.instFintypeEdge",
+      "discipline": "pure-math",
+      "canonical_reference": "Finite orbit quotient, the informal claim ledger",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Fintype.ofFinite enumerates the full reversal quotient. Neither cardinality nor permutation sign depends on the chosen enumeration."
+    },
+    {
+      "decl": "RubikCubicMaps.OrientedCubicMap.instFintypeVertex",
+      "discipline": "pure-math",
+      "canonical_reference": "Finite orbit quotient, the informal claim ledger",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Fintype.ofFinite enumerates the full rotation quotient. It imposes no vertex ordering or graph simplicity condition."
+    },
+    {
+      "decl": "RubikCubicMaps.OrientedCubicMap.permOnQuot",
+      "discipline": "pure-math",
+      "canonical_reference": "Orbit descent for a commuting permutation, sources/target.md projection chain",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Commutation sends any orbit witness to one for its images. The inverse descends as well. Commutation is provided by the turn actions, so it excludes no permitted moves."
+    },
+    {
+      "decl": "RubikCubicMaps.OrientedCubicMap.projC",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, projection to corners",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The subgroup inclusion followed by the first projection sends (c,s) to c without quotienting corner labels."
+    },
+    {
+      "decl": "RubikCubicMaps.OrientedCubicMap.projCE",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, projection to corners and edges",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The first permutation is retained and the second descends by reversal commutation. Forgetting side orientation does not forget the underlying edge permutation."
+    },
+    {
+      "decl": "RubikCubicMaps.OrientedCubicMap.projCE_to_C",
+      "discipline": "pure-math",
+      "canonical_reference": "sources/target.md, middle arrow",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The first component of an attainable pair lies in the corner image. Any corner image has a joint lift from the same word, giving surjectivity."
+    },
+    {
+      "decl": "RubikCubicMaps.OrientedCubicMap.projC_to_V",
+      "discipline": "pure-math",
+      "canonical_reference": "sources/target.md, last arrow",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The corner permutation itself determines its action on rotation classes. Every element of the vertex image has a corner lift."
+    },
+    {
+      "decl": "RubikCubicMaps.OrientedCubicMap.projV",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, induced vertex action",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The corner component commutes with rotation. Acting on rotation orbits gives the vertex map independently of which dart represents a vertex."
+    },
+    {
+      "decl": "RubikCubicMaps.OrientedCubicMap.rot",
+      "discipline": "pure-math",
+      "canonical_reference": "sources/proof.md §1, rotation and reversal",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "With right-to-left multiplication, t=f r gives t r=f. The cyclic order at a tail agrees with the chosen face traversal convention."
+    },
+    {
+      "decl": "RubikCubicMaps.OrientedCubicMap.rubikGroup",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, R",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Subgroup closure of the range includes the identity, inverses and finite words in all paired turns. It supplies neither separate component generators nor arbitrary relabelings."
+    },
+    {
+      "decl": "RubikCubicMaps.OrientedCubicMap.turnCorner",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, cyclic corner transport",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The permutation packages the specified forward and backward functions. On a moving triple the turning face singles out the anchor and cyclic order determines its two neighbors."
+    },
+    {
+      "decl": "RubikCubicMaps.OrientedCubicMap.turnCornerFn",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, one forward corner step",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The three tests pick at most one boundary dart at that vertex. Conjugating succession by the corresponding rotation preserves the offset from the anchor. A missed triple is fixed."
+    },
+    {
+      "decl": "RubikCubicMaps.OrientedCubicMap.turnCornerInvFn",
+      "discipline": "pure-math",
+      "canonical_reference": "Inverse of the turn in the informal claim ledger",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The same anchor tests with inverse succession move one step backward at the same cyclic offset. Boundary vertices form an invariant set."
+    },
+    {
+      "decl": "RubikCubicMaps.OrientedCubicMap.turnSide",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, side transport",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The packaged permutation moves both darts of each boundary edge together and carries the turning side to the turning side."
+    },
+    {
+      "decl": "RubikCubicMaps.OrientedCubicMap.turnSideFn",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, one forward side step",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "On a boundary dart the move is f. Its opposite follows by r f r. Distinct incident faces make these branches disjoint and nonincident pairs stay fixed."
+    },
+    {
+      "decl": "RubikCubicMaps.OrientedCubicMap.turnSideInvFn",
+      "discipline": "pure-math",
+      "canonical_reference": "Inverse of the turn in the informal claim ledger",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Inverse succession on the anchor and its reversal conjugate on the partner undo both side moves and fix the complement."
+    },
+    {
+      "decl": "RubikCubicMaps.OrientedCubicMap.vertexOf",
+      "discipline": "pure-math",
+      "canonical_reference": "sources/target.md, Scope and moves, tail incidence",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The quotient projection names the common tail of the three darts in the rotation orbit. The head is obtained by applying reversal first."
+    },
+    {
+      "decl": "RubikCubicMaps.PGL2_7",
+      "discipline": "pure-math",
+      "canonical_reference": "Jones Theorem 1.2(3), natural projective action",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "A nonsingular matrix must agree with the permutation at all eight points. Taking a set of maps removes scalar duplication. Enumeration gives 336 distinct permutations."
+    },
+    {
+      "decl": "RubikCubicMaps.ThreeFaceAllowed",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, sources/proof.md §§7–8",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "One shared permutation acts on missing labels and matchings. Source parts determine u,w, source matchings determine letters and flips. Sign, the character condition, the abelianized product and even flips all hold together. A qualifying character is unique on generators."
+    },
+    {
+      "decl": "RubikCubicMaps.ZeroSum",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, W_j(r)",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The sum uses the underlying additive residues on all indices. Multiplicative notation changes no operation. The abstract helper permits modulus zero but only moduli two and three occur here for W."
+    },
+    {
+      "decl": "RubikCubicMaps.faceClassParitySubgroup",
+      "discipline": "pure-math",
+      "canonical_reference": "sources/target.md, Theorem A step 3",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "A step goes to the midpoint by h(q) and back by the inverse at the reverse dart. Abelianizing removes the choice of starting point and product order. The length parity is paired with that same face before taking closure."
+    },
+    {
+      "decl": "RubikCubicMaps.mobiusFn",
+      "discipline": "pure-math",
+      "canonical_reference": "Fractional linear action on the projective line over F₇",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The two branches at infinity and finite poles implement homogeneous coordinates. The helper is total on coefficient tuples and PGL2_7 filters singular tuples."
+    },
+    {
+      "decl": "RubikCubicMaps.permAct",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger and sources/target.md, Theorem A factor permutation",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Inverse reindexing by an even permutation is a left action. The product of the images is unchanged, so it acts on the entire D_m(G) kernel."
+    },
+    {
+      "decl": "RubikCubicMaps.permActFull",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, exchange of two factors",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The full symmetric group acts by precomposition with the inverse. On two positions this interchanges the G factors exactly when the parts exchange."
+    },
+    {
+      "decl": "RubikCubicMaps.rhoFin3",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger and sources/proof.md §7",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The right swap acts first, so the product sends 0 to 1, 1 to 2 and 2 to 0, fixing the sign of the character exponents."
+    },
+    {
+      "decl": "RubikCubicMaps.signMod2",
+      "discipline": "pure-math",
+      "canonical_reference": "sources/target.md, parity convention",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Positive sign maps to additive zero and negative sign to one, wrapped multiplicatively to pair with the sheet product in T."
+    },
+    {
+      "decl": "RubikCubicMaps.subdividedSubgraph",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, subdivided spanning tree",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Nodes comprise all base vertices and edge midpoints. A selected dart joins its own tail and midpoint in both directions. Loop exclusion prevents repeated incidences. Connectedness and the selected count in C4 give a spanning tree."
+    },
+    {
+      "decl": "RubikCubicMaps.t0Fin3",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, t₀",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The swap exchanges exactly the first two matching names and fixes 2, as required for the exchanging branch."
+    },
+    {
+      "decl": "RubikCubicMaps.threeFaceCornerEquiv",
+      "discipline": "pure-math",
+      "canonical_reference": "sources/target.md, Theorem B missing matching labels",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "At the first endpoint the label is j−1. At the other it is j+1 and the vertex letter is p_j(x). The inverse recovers the matching before undoing its letter map."
+    },
+    {
+      "decl": "RubikCubicMaps.threeFaceForcedPi",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, character constraint",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Writing U=χ(u) and W=χ(w), the powers are W−U without exchange and U−W−1 with t₀ on the right in the exchanging case. Residues are reduced before exponentiation."
+    },
+    {
+      "decl": "RubikCubicMaps.threeFaceMatching",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, p_j",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "The three entries are precisely identity, a and b. Identifying the parts along matching zero loses no data."
+    },
+    {
+      "decl": "RubikCubicMaps.threeFaceNext",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger and sources/proof.md §7",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Leaving part zero changes matching to j+1 and computes the new source letter by p_(j+1)⁻¹ p_j. The other direction decrements j with fixed letter. Two steps give the three required return cycles."
+    },
+    {
+      "decl": "RubikCubicMaps.threeFaceRev",
+      "discipline": "pure-math",
+      "canonical_reference": "The informal claim ledger, bipartite edges",
+      "restrictions": [],
+      "stated_in": [
+        "definition"
+      ],
+      "fidelity": "exact",
+      "notes": "Only the source bit toggles. Matching index and first-part letter specify the undirected edge and are preserved in both directions."
+    }
+  ],
+  "shipped_source_files": 14
+}

@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "RubikCubicMaps.disproof_first_law_of_cubology",
+    "RubikCubicMaps.theorem_B_three_faces",
+    "RubikCubicMaps.theorem_B_extrema",
+    "RubikCubicMaps.theorem_A_four_or_more_faces"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

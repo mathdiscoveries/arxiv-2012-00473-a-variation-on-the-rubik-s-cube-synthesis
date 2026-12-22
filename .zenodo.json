@@ -1,0 +1,49 @@
+{
+  "title": "Exact Rubik Groups of Oriented Cubic Maps with Simple Face Boundaries (Lean 4 Formalization)",
+  "upload_type": "software",
+  "description": "Pure-kernel Lean 4 (v4.35.0, Mathlib v4.35.0) formalization with 4/4 compared theorems (C1-C4) refuting Conjecture 1 (the first law of cubology) of Mathieu Dutour Sikiric (arXiv:2012.00473v1) and establishing an exact move-group classification for every finite connected oriented cellular cubic map with simple face boundaries. C1 asserts existence of simultaneous counterexamples to all four clauses, one with three faces and one with at least four. The proof uses a six-vertex map and a double cover of the tetrahedron. C2 proves Theorem B unconditionally for all 3-face maps (bipartite matching classification, converse existence, coordinate characterization, R_V isomorphic to G^2 semidirect S_2, H_1 isomorphic to W_3(2), H_2 isomorphic to D_3(G), H_3 isomorphic to C_delta, and exact order |R| = 8 delta |G|^5 / |B|). C3 proves unconditionally the exact orders 24 (k = 1) and 648 (k = 3) and the sharp minimum and maximum orders for every odd k >= 5 with explicit realizations. C4 proves Theorem A for all maps with f >= 4 faces via the minimal face-preserving covering quotient Q, spanning-tree monodromy G, face-class/parity subgroup T, exact kernels H_1 isomorphic to W_m(2), H_2 isomorphic to D_m(G) semidirect A_m, H_3 isomorphic to W_n(3), and exact orders |R_V| and |R|, parameterized only by Gareth A. Jones's atomic cycle-group classification (arXiv:1209.5169, Theorem 1.2 and Corollary 1.3). Zero sorry outside Challenge.lean stubs, zero native_decide, standard axioms only across all 370 explicitly listed declarations in Verify.lean. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/arxiv-2012-00473-a-variation-on-the-rubik-s-cube-synthesis",
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "Lean 4",
+    "formalization",
+    "combinatorics",
+    "cubic maps",
+    "graph coverings",
+    "permutation groups",
+    "Rubik's cube group",
+    "first law of cubology"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/arxiv-2012-00473-a-variation-on-the-rubik-s-cube-synthesis",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2012.00473v1",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1209.5169",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://doi.org/10.5592/CO/CCD.2020.03",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1017/S000497271300049X",
+      "relation": "references",
+      "resource_type": "publication-article"
+    }
+  ]
+}

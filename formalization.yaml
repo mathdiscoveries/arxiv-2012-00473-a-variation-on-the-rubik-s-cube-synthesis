@@ -1,0 +1,147 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Exact Rubik Groups of Oriented Cubic Maps with Simple Face Boundaries"
+  description: "Lean 4 checks 4 of 4 compared theorems on the face-turn groups of finite connected oriented cubic maps with simple face boundaries. The first three are unconditional. C1 asserts existence of simultaneous counterexamples to all four clauses of Dutour Sikirić’s Conjecture 1, one with three faces and one with at least four. The proof uses a six-vertex map and a double cover of the tetrahedron. C2 proves Theorem B for all three-face maps, including the exact group structure and order. C3 gives orders 24 and 648 for k = 1 and 3 and sharp extrema for all odd k ≥ 5. For at least four faces, C4 assumes Jones’s classification of primitive permutation groups containing a cycle (arXiv:1209.5169). It proves existence of a minimal face-preserving quotient and determines the move group, kernels and orders. The paper constructs the quotient by color refinement. https://mathdiscoveries.org/results/arxiv-2012-00473-a-variation-on-the-rubik-s-cube-synthesis"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.CO", "math.GR"]
+  msc2020: ["05C10", "20B25", "05C25"]
+
+sources:
+  - title: "Exact Rubik groups of oriented cubic maps with simple face boundaries"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/arxiv-2012-00473-a-variation-on-the-rubik-s-cube-synthesis"
+    type: paper
+    location: "https://mathdiscoveries.org/results/arxiv-2012-00473-a-variation-on-the-rubik-s-cube-synthesis"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Companion research destination formalizing all 4 compared theorems (C1-C4): unconditional disproof of Dutour Sikirić's Conjecture 1 for f = 3 and f >= 4 (C1), unconditional three-face classification Theorem B (C2), unconditional sharp three-face extrema for k = 1, 3 and all odd k >= 5 (C3), and exact classification Theorem A for f >= 4 parameterized only by G. A. Jones's atomic cycle-group classification (C4). Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "A variation on the Rubik's cube"
+    authors:
+      - "Mathieu Dutour Sikirić"
+    id: "https://arxiv.org/abs/2012.00473"
+    type: paper
+    location: "arXiv:2012.00473v1 (Section 4, pp. 5-6)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Primary open-access target preprint read directly: introduces the face-turn move group on 3-valent maps, reports checking Conjecture 1 on many plane graphs (for example those with at most 40 vertices and faces of size 6 or p with 3 <= p <= 5, p. 6), and poses Conjecture 1 (first law of cubology) refuted by C1 and replaced by C2-C4."
+  - title: "A variation on the Rubik's cube"
+    authors:
+      - "Mathieu Dutour Sikirić"
+    id: "https://doi.org/10.5592/CO/CCD.2020.03"
+    type: paper
+    location: "Proceedings of the 3rd Croatian Combinatorial Days, Zagreb, 2021, pp. 27–34"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Proceedings version of arXiv:2012.00473v1. Conjecture 1 and the reported scope of the planar checks appear on p. 32."
+  - title: "Primitive permutation groups containing a cycle"
+    authors:
+      - "Gareth A. Jones"
+    id: "https://arxiv.org/abs/1209.5169"
+    type: paper
+    location: "arXiv:1209.5169; Bull. Aust. Math. Soc. 89(1) (2014), 159-165, doi:10.1017/S000497271300049X"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Jones (2014), Theorem 1.2 and Corollary 1.3 (relying on the Classification of Finite Simple Groups): supplies the single atomic external citation hypothesis JonesCycleTheorem used in C4."
+  - title: "Rubik's Abstract Polytopes"
+    authors:
+      - "Giovanni Luca Marchetti"
+    id: "https://arxiv.org/abs/2502.13518"
+    type: paper
+    location: "arXiv:2502.13518v2 (2025)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Full text read. Defines Rubik groups of abstract regular polytopes; Proposition 3.2 gives the holonomy character framework, and the groups are determined for hosohedra (Prop. 3.5), simplices (Prop. 4.1, with the tetrahedron order 3,732,480 in Lemma 4.3), hypercubes (Prop. 5.1, converse outlined) and 4-valent square tori (Prop. 6.1). In rank 3 this covers specific regular cubic maps, whose orders agree with ours; it does not treat general oriented 3-valent maps or Dutour Sikirić's conjecture."
+  - title: "n x n x n Rubik's Cubes and God's Number"
+    authors:
+      - "Daniel Salkinder"
+    id: "https://arxiv.org/abs/2112.08602"
+    type: paper
+    location: "arXiv:2112.08602 (2021)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Full text read. First-law criteria for n x n x n cubes (Theorems 8-9 and 17-18), group orders (Corollaries 3-4) and an Omega(n^2/log n) lower bound on God's number (Theorem 20); cubes only, not general oriented 3-valent maps."
+
+related_formalizations: []
+
+status:
+  scope: >-
+    Proved in Lean 4 + Mathlib with standard axioms only (zero sorry in
+    Solution.lean and the RubikCubicMaps library, zero native_decide;
+    Challenge.lean intentionally holds 4 Palomar Comparator sorry
+    placeholders). Coverage by this package's Palomar comparison: all 4
+    compared core theorems in Challenge.lean are proved in Solution.lean and
+    backed by RubikCubicMaps/*.lean and RubikCubicMaps/Verify.lean across all
+    370 explicitly listed #print axioms queries. Three compared theorems
+    (C1-C3) are completely unconditional; C4 takes one atomic cited external
+    hypothesis, JonesCycleTheorem (Jones 2014, arXiv:1209.5169, Theorem 1.2
+    and Corollary 1.3).
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (archived lake build and Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders and verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission); individual AI model names, versions, and session logs are not included in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local machine and cloud build VM"
+      prompting_notes: "The human author selected the problem scope, built and operated the automated workflow, and curated the repository; automated AI systems carried out mathematical discovery and Lean 4 specification/proof formalization. Independent Palomar Comparator verification of Solution.lean against Challenge.lean will take place as a future step in the Palomar submission pipeline after submission."
+    - method: agent
+      models: []
+      framework: "AI systems (statement-fidelity audit)"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (archived lake build and Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders and verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission); individual AI model names, versions, and session logs are not included in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "cloud API"
+      prompting_notes: "Automated statement-fidelity review mapped the 4 formal Lean 4 theorem statements and all 54 project-local definitions in Challenge.lean against their informal claims, paired with definition calibrations and the C4 hypothesis-satisfiability witness in RubikCubicMaps/Sanity.lean."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (archived lake build and Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "None on the 4 compared core theorems (C1-C4); C1-C3 are unconditional and C4 takes the single atomic external citation hypothesis JonesCycleTheorem (Jones 2014, arXiv:1209.5169)."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated statement-fidelity assessment)"
+  notes: >-
+    Exposes 4 compared core theorem specifications in Challenge.lean (which
+    intentionally holds Palomar Comparator sorry placeholders) proved in
+    Solution.lean and the audited RubikCubicMaps library modules listed in
+    RubikCubicMaps/Verify.lean (zero sorry in Solution.lean and the audited
+    library, zero native_decide, standard axioms only across all 370 explicitly
+    listed declarations); comparator.json restricts all 4 compared theorems to
+    the standard axioms. C1-C3 are unconditional and C4 is parameterized only
+    by the atomic citation hypothesis JonesCycleTheorem (Jones 2014,
+    arXiv:1209.5169). An automated statement-fidelity assessment mapped all 4
+    formal Lean theorem statements and 54 project-local definitions against
+    their informal mathematical statements, backed by RubikCubicMaps/Sanity.lean.
+    No human mathematician has yet refereed the proof.
+
+alignment:
+  namespace: "RubikCubicMaps"
+  theorems:
+    - name: "disproof_first_law_of_cubology"
+      informal: "Dutour Sikirić's Conjecture 1 (First Law of Cubology) fails across all four clauses (i)-(iv) both for a three-face oriented cubic map and for an oriented cubic map with at least four faces."
+    - name: "theorem_B_three_faces"
+      informal: "Every three-face oriented cubic map has a bipartite 3-matching presentation on 2k vertices (k odd) with a converse construction, exact coordinate characterization of R, vertex action G^2 ⋊ S_2, kernels H_1 ≅ W_3(2), H_2 ≅ D_3(G), H_3 ≅ C_delta, and exact order |R| * |B| = 8 * delta * |G|^5."
+    - name: "theorem_B_extrema"
+      informal: "Three-face oriented cubic maps have exact group orders 24 (k = 1) and 648 (k = 3), and for every odd k >= 5 sharp minimum order 8*k^4 (3 | k) or 24*k^4 (3 nmid k) with equality iff G = <a> and sharp maximum order 24*(k!/2)^5 with equality iff G = A_k, both realized."
+    - name: "theorem_A_four_or_more_faces"
+      informal: "Assuming Jones's classification of primitive permutation groups containing a cycle (Jones 2014, arXiv:1209.5169), every oriented cubic map with f >= 4 faces admits a minimal face-preserving covering quotient Q, spanning-tree monodromy G, face-class/parity subgroup T, exact coordinate characterization of R, exact kernels H_1 ≅ W_m(2), H_2 ≅ D_m(G) ⋊ A_m, H_3 ≅ W_n(3), and exact orders |R_V| and |R|."
+
+acknowledgements: "Built on Lean 4 and Mathlib. Mathieu Dutour Sikirić posed the problem in arXiv:2012.00473v1, published as https://doi.org/10.5592/CO/CCD.2020.03 (2021, pp. 27–34). The four-or-more-face case uses a theorem of Gareth A. Jones (2014, arXiv:1209.5169)."

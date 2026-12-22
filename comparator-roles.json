@@ -1,0 +1,13 @@
+{
+  "schema": "comparator-roles/1",
+  "comparator": "comparator.json",
+  "roles_doc": {
+    "core": "main disproof of Dutour Sikiric Conjecture 1 or exact Rubik group classification / sharp extrema theorem for oriented cubic maps"
+  },
+  "roles": {
+    "RubikCubicMaps.disproof_first_law_of_cubology": "core",
+    "RubikCubicMaps.theorem_B_three_faces": "core",
+    "RubikCubicMaps.theorem_B_extrema": "core",
+    "RubikCubicMaps.theorem_A_four_or_more_faces": "core"
+  }
+}

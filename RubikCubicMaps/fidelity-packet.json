@@ -1,0 +1,814 @@
+{
+  "definitions": [
+    {
+      "equations": [
+        {
+          "name": "RubikCubicMaps.AbelianizationZeroSum.eq_1",
+          "statement": "∀ (α : Type u_1) [inst : Fintype α] (G : Type u_2) [inst_1 : Group G], RubikCubicMaps.AbelianizationZeroSum α G = { carrier := {x : α → G | ∏ i : α, (Abelianization.of : G → Abelianization G) (x i) = 1}, mul_mem' := ⋯, one_mem' := ⋯, inv_mem' := ⋯ }"
+        }
+      ],
+      "kind": "def",
+      "name": "RubikCubicMaps.AbelianizationZeroSum",
+      "type": "(α : Type u_1) → [Fintype α] → (G : Type u_2) → [inst : Group G] → Subgroup (α → G)",
+      "value": "fun (α : Type u_1) [Fintype α] (G : Type u_2) [Group G] =>\n  { carrier := {x : α → G | ∏ i : α, Abelianization.of (x i) = 1}, mul_mem' := ⋯, one_mem' := ⋯, inv_mem' := ⋯ }",
+      "value_typed": "fun (α : Type u_1) [Fintype α] (G : Type u_2) [Group G] =>\n  { carrier := {x : α → G | ∏ i : α, (Abelianization.of : G → Abelianization G) (x i) = 1}, mul_mem' := ⋯,\n    one_mem' := ⋯, inv_mem' := ⋯ }"
+    },
+    {
+      "kind": "def",
+      "name": "RubikCubicMaps.FirstLawOfCubology",
+      "type": "{D : Type} → [inst : Fintype D] → [inst_1 : DecidableEq D] → RubikCubicMaps.OrientedCubicMap D → Prop",
+      "value": "fun {D : Type} [Fintype D] [DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) =>\n  Nonempty (↥M.H₁ ≃* (Fin (Nat.card M.Edge - 1) → Multiplicative (ZMod 2))) ∧\n    Nonempty (↥M.H₂ ≃* ↥(alternatingGroup M.Edge)) ∧\n      Nonempty (↥M.H₃ ≃* (Fin (Nat.card M.Vertex - 1) → Multiplicative (ZMod 3))) ∧\n        ((∀ (F : M.Face), Odd (M.faceLength F)) → Nonempty (↥M.R_V ≃* ↥(alternatingGroup M.Vertex))) ∧\n          ((∃ (F : M.Face), Even (M.faceLength F)) → Nonempty (↥M.R_V ≃* Equiv.Perm M.Vertex))"
+    },
+    {
+      "kind": "def",
+      "name": "RubikCubicMaps.IsCompatibleCoords",
+      "type": "{D DQ : Type} →\n  [inst : Fintype D] →\n    [inst_1 : DecidableEq D] →\n      [inst_2 : Fintype DQ] →\n        [inst_3 : DecidableEq DQ] →\n          RubikCubicMaps.OrientedCubicMap D →\n            (Q : RubikCubicMaps.OrientedCubicMap DQ) →\n              (D → DQ) → (d : ℕ) → D ≃ Q.Vertex × Fin d × ZMod 3 → D ≃ Q.Edge × Fin d × ZMod 2 → Prop",
+      "value": "fun {D DQ : Type} [Fintype D] [DecidableEq D] [Fintype DQ] [DecidableEq DQ] (M : RubikCubicMaps.OrientedCubicMap D)\n    (Q : RubikCubicMaps.OrientedCubicMap DQ) (π : D → DQ) (d : ℕ) (eC : D ≃ Q.Vertex × Fin d × ZMod 3)\n    (eS : D ≃ Q.Edge × Fin d × ZMod 2) =>\n  (∀ (x : D), (eC x).1 = Q.vertexOf (π x)) ∧\n    (∀ (x : D), (eC (M.rot x)).1 = (eC x).1 ∧ (eC (M.rot x)).2.1 = (eC x).2.1 ∧ (eC (M.rot x)).2.2 = (eC x).2.2 + 1) ∧\n      (∀ (x₁ x₂ : D), π x₁ = π x₂ → (eC x₁).2.2 = (eC x₂).2.2) ∧\n        (∀ (x : D), (eS x).1 = Q.edgeOf (π x)) ∧\n          (∀ (x : D),\n              (eS (M.rev x)).1 = (eS x).1 ∧ (eS (M.rev x)).2.1 = (eS x).2.1 ∧ (eS (M.rev x)).2.2 = (eS x).2.2 + 1) ∧\n            ∀ (x₁ x₂ : D), π x₁ = π x₂ → (eS x₁).2.2 = (eS x₂).2.2",
+      "value_typed": "fun {D DQ : Type} [Fintype D] [DecidableEq D] [Fintype DQ] [DecidableEq DQ] (M : RubikCubicMaps.OrientedCubicMap D)\n    (Q : RubikCubicMaps.OrientedCubicMap DQ) (π : D → DQ) (d : ℕ) (eC : D ≃ Q.Vertex × Fin d × ZMod 3)\n    (eS : D ≃ Q.Edge × Fin d × ZMod 2) =>\n  (∀ (x : D), ((eC : D → Q.Vertex × Fin d × ZMod 3) x).1 = Q.vertexOf (π x)) ∧\n    (∀ (x : D),\n        ((eC : D → Q.Vertex × Fin d × ZMod 3) ((M.rot : D → D) x)).1 = ((eC : D → Q.Vertex × Fin d × ZMod 3) x).1 ∧\n          ((eC : D → Q.Vertex × Fin d × ZMod 3) ((M.rot : D → D) x)).2.1 =\n              ((eC : D → Q.Vertex × Fin d × ZMod 3) x).2.1 ∧\n            ((eC : D → Q.Vertex × Fin d × ZMod 3) ((M.rot : D → D) x)).2.2 =\n              ((eC : D → Q.Vertex × Fin d × ZMod 3) x).2.2 + 1) ∧\n      (∀ (x₁ x₂ : D),\n          π x₁ = π x₂ → ((eC : D → Q.Vertex × Fin d × ZMod 3) x₁).2.2 = ((eC : D → Q.Vertex × Fin d × ZMod 3) x₂).2.2) ∧\n        (∀ (x : D), ((eS : D → Q.Edge × Fin d × ZMod 2) x).1 = Q.edgeOf (π x)) ∧\n          (∀ (x : D),\n              ((eS : D → Q.Edge × Fin d × ZMod 2) ((M.rev : D → D) x)).1 = ((eS : D → Q.Edge × Fin d × ZMod 2) x).1 ∧\n                ((eS : D → Q.Edge × Fin d × ZMod 2) ((M.rev : D → D) x)).2.1 =\n                    ((eS : D → Q.Edge × Fin d × ZMod 2) x).2.1 ∧\n                  ((eS : D → Q.Edge × Fin d × ZMod 2) ((M.rev : D → D) x)).2.2 =\n                    ((eS : D → Q.Edge × Fin d × ZMod 2) x).2.2 + 1) ∧\n            ∀ (x₁ x₂ : D),\n              π x₁ = π x₂ → ((eS : D → Q.Edge × Fin d × ZMod 2) x₁).2.2 = ((eS : D → Q.Edge × Fin d × ZMod 2) x₂).2.2"
+    },
+    {
+      "kind": "def",
+      "name": "RubikCubicMaps.IsFullCycle",
+      "type": "{α : Type u_1} → Equiv.Perm α → Prop",
+      "value": "fun {α : Type u_1} (g : Equiv.Perm α) => ∀ (x y : α), g.SameCycle x y"
+    },
+    {
+      "kind": "def",
+      "name": "RubikCubicMaps.IsMapCovering",
+      "type": "{D DQ : Type} →\n  [inst : Fintype D] →\n    [inst_1 : DecidableEq D] →\n      [inst_2 : Fintype DQ] →\n        [inst_3 : DecidableEq DQ] →\n          RubikCubicMaps.OrientedCubicMap D → RubikCubicMaps.OrientedCubicMap DQ → (D → DQ) → ℕ → Prop",
+      "value": "fun {D DQ : Type} [Fintype D] [DecidableEq D] [Fintype DQ] [DecidableEq DQ] (M : RubikCubicMaps.OrientedCubicMap D)\n    (Q : RubikCubicMaps.OrientedCubicMap DQ) (π : D → DQ) (d : ℕ) =>\n  0 < d ∧\n    (∀ (x : D), π (M.rev x) = Q.rev (π x)) ∧\n      (∀ (x : D), π (M.faceNext x) = Q.faceNext (π x)) ∧\n        (∀ (y : DQ), {x : D | π x = y}.card = d) ∧ Nat.card Q.Face = Nat.card M.Face",
+      "value_typed": "fun {D DQ : Type} [Fintype D] [DecidableEq D] [Fintype DQ] [DecidableEq DQ] (M : RubikCubicMaps.OrientedCubicMap D)\n    (Q : RubikCubicMaps.OrientedCubicMap DQ) (π : D → DQ) (d : ℕ) =>\n  0 < d ∧\n    (∀ (x : D), π ((M.rev : D → D) x) = (Q.rev : DQ → DQ) (π x)) ∧\n      (∀ (x : D), π ((M.faceNext : D → D) x) = (Q.faceNext : DQ → DQ) (π x)) ∧\n        (∀ (y : DQ), {x : D | π x = y}.card = d) ∧ Nat.card Q.Face = Nat.card M.Face"
+    },
+    {
+      "kind": "def",
+      "name": "RubikCubicMaps.IsThreeFaceIso",
+      "type": "{D : Type} →\n  [inst : Fintype D] →\n    [inst_1 : DecidableEq D] →\n      RubikCubicMaps.OrientedCubicMap D →\n        (k : ℕ) → Equiv.Perm (Fin k) → Equiv.Perm (Fin k) → D ≃ Fin 2 × Fin 3 × Fin k → Prop",
+      "value": "fun {D : Type} [Fintype D] [DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) (k : ℕ) (a b : Equiv.Perm (Fin k))\n    (e : D ≃ Fin 2 × Fin 3 × Fin k) =>\n  (∀ (d : D), e (M.rev d) = (RubikCubicMaps.threeFaceRev k) (e d)) ∧\n    ∀ (d : D), e (M.faceNext d) = (RubikCubicMaps.threeFaceNext a b) (e d)",
+      "value_typed": "fun {D : Type} [Fintype D] [DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) (k : ℕ) (a b : Equiv.Perm (Fin k))\n    (e : D ≃ Fin 2 × Fin 3 × Fin k) =>\n  (∀ (d : D),\n      (e : D → Fin 2 × Fin 3 × Fin k) ((M.rev : D → D) d) =\n        (RubikCubicMaps.threeFaceRev k : Fin 2 × Fin 3 × Fin k → Fin 2 × Fin 3 × Fin k)\n          ((e : D → Fin 2 × Fin 3 × Fin k) d)) ∧\n    ∀ (d : D),\n      (e : D → Fin 2 × Fin 3 × Fin k) ((M.faceNext : D → D) d) =\n        (RubikCubicMaps.threeFaceNext a b : Fin 2 × Fin 3 × Fin k → Fin 2 × Fin 3 × Fin k)\n          ((e : D → Fin 2 × Fin 3 × Fin k) d)"
+    },
+    {
+      "kind": "def",
+      "name": "RubikCubicMaps.JonesCycleTheorem",
+      "type": "Prop",
+      "value": "(∀ {α : Type} [inst : Fintype α] [inst_1 : DecidableEq α] (H : Subgroup (Equiv.Perm α)),\n    MulAction.IsPreprimitive (↥H) α → ∀ g ∈ H, g.IsCycle → 3 ≤ {x : α | g x = x}.card → alternatingGroup α ≤ H) ∧\n  ∀ {α : Type} [inst : Fintype α] [inst_1 : DecidableEq α] (H : Subgroup (Equiv.Perm α)),\n    Fintype.card α = 8 →\n      MulAction.IsPreprimitive (↥H) α →\n        ∀ g ∈ H,\n          g.IsCycle →\n            {x : α | g x = x}.card = 2 →\n              alternatingGroup α ≤ H ∨ ∃ (e : α ≃ Option (ZMod 7)), ∀ h ∈ H, e.permCongr h ∈ RubikCubicMaps.PGL2_7",
+      "value_typed": "(∀ {α : Type} [inst : Fintype α] [inst_1 : DecidableEq α] (H : Subgroup (Equiv.Perm α)),\n    MulAction.IsPreprimitive (↥H) α →\n      ∀ g ∈ H, g.IsCycle → 3 ≤ {x : α | (g : α → α) x = x}.card → alternatingGroup α ≤ H) ∧\n  ∀ {α : Type} [inst : Fintype α] [inst_1 : DecidableEq α] (H : Subgroup (Equiv.Perm α)),\n    Fintype.card α = 8 →\n      MulAction.IsPreprimitive (↥H) α →\n        ∀ g ∈ H,\n          g.IsCycle →\n            {x : α | (g : α → α) x = x}.card = 2 →\n              alternatingGroup α ≤ H ∨\n                ∃ (e : α ≃ Option (ZMod 7)),\n                  ∀ h ∈ H, (e.permCongr : Equiv.Perm α → Equiv.Perm (Option (ZMod 7))) h ∈ RubikCubicMaps.PGL2_7"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "rev",
+              "type": "Equiv.Perm D"
+            },
+            {
+              "binder": "explicit",
+              "name": "faceNext",
+              "type": "Equiv.Perm D"
+            },
+            {
+              "binder": "explicit",
+              "name": "nonempty",
+              "type": "Nonempty D"
+            },
+            {
+              "binder": "explicit",
+              "name": "rev_sq",
+              "type": "rev * rev = 1"
+            },
+            {
+              "binder": "explicit",
+              "name": "rev_ne",
+              "type": "∀ (d : D), rev d ≠ d",
+              "type_typed": "∀ (d : D), (rev : D → D) d ≠ d"
+            },
+            {
+              "binder": "explicit",
+              "name": "faceNext_ne",
+              "type": "∀ (d : D), faceNext d ≠ d",
+              "type_typed": "∀ (d : D), (faceNext : D → D) d ≠ d"
+            },
+            {
+              "binder": "explicit",
+              "name": "rot_cube",
+              "type": "(faceNext * rev) ^ 3 = 1"
+            },
+            {
+              "binder": "explicit",
+              "name": "rot_ne",
+              "type": "∀ (d : D), (faceNext * rev) d ≠ d",
+              "type_typed": "∀ (d : D), (faceNext * rev : D → D) d ≠ d"
+            },
+            {
+              "binder": "explicit",
+              "name": "connected",
+              "type": "∀ (d₁ d₂ : D), ∃ g ∈ Subgroup.closure {rev, faceNext}, g d₁ = d₂",
+              "type_typed": "∀ (d₁ d₂ : D), ∃ g ∈ Subgroup.closure {rev, faceNext}, (g : D → D) d₁ = d₂"
+            },
+            {
+              "binder": "explicit",
+              "name": "distinct_vertex_face",
+              "type": "∀ (d₁ d₂ : D), (∃ (i : Fin 3), ((faceNext * rev) ^ ↑i) d₁ = d₂) → (∃ (k : ℤ), (faceNext ^ k) d₁ = d₂) → d₁ = d₂",
+              "type_typed": "∀ (d₁ d₂ : D), (∃ (i : Fin 3), ((faceNext * rev) ^ (↑i : ℕ) : D → D) d₁ = d₂) → (∃ (k : ℤ), (faceNext ^ k : D → D) d₁ = d₂) → d₁ = d₂"
+            },
+            {
+              "binder": "explicit",
+              "name": "distinct_edge_face",
+              "type": "∀ (d : D) (k : ℤ), (faceNext ^ k) d ≠ rev d",
+              "type_typed": "∀ (d : D) (k : ℤ), (faceNext ^ k : D → D) d ≠ (rev : D → D) d"
+            }
+          ],
+          "name": "RubikCubicMaps.OrientedCubicMap.mk",
+          "type": "{D : Type} →\n  [inst : Fintype D] →\n    [inst_1 : DecidableEq D] →\n      (rev faceNext : Equiv.Perm D) →\n        Nonempty D →\n          rev * rev = 1 →\n            (∀ (d : D), rev d ≠ d) →\n              (∀ (d : D), faceNext d ≠ d) →\n                (faceNext * rev) ^ 3 = 1 →\n                  (∀ (d : D), (faceNext * rev) d ≠ d) →\n                    (∀ (d₁ d₂ : D), ∃ g ∈ Subgroup.closure {rev, faceNext}, g d₁ = d₂) →\n                      (∀ (d₁ d₂ : D),\n                          (∃ (i : Fin 3), ((faceNext * rev) ^ ↑i) d₁ = d₂) →\n                            (∃ (k : ℤ), (faceNext ^ k) d₁ = d₂) → d₁ = d₂) →\n                        (∀ (d : D) (k : ℤ), (faceNext ^ k) d ≠ rev d) → RubikCubicMaps.OrientedCubicMap D"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "rev",
+          "projection": "RubikCubicMaps.OrientedCubicMap.rev",
+          "type": "Equiv.Perm D"
+        },
+        {
+          "binder": "explicit",
+          "name": "faceNext",
+          "projection": "RubikCubicMaps.OrientedCubicMap.faceNext",
+          "type": "Equiv.Perm D"
+        },
+        {
+          "binder": "explicit",
+          "name": "nonempty",
+          "projection": "RubikCubicMaps.OrientedCubicMap.nonempty",
+          "type": "Nonempty D"
+        },
+        {
+          "binder": "explicit",
+          "name": "rev_sq",
+          "projection": "RubikCubicMaps.OrientedCubicMap.rev_sq",
+          "type": "rev * rev = 1"
+        },
+        {
+          "binder": "explicit",
+          "name": "rev_ne",
+          "projection": "RubikCubicMaps.OrientedCubicMap.rev_ne",
+          "type": "∀ (d : D), rev d ≠ d",
+          "type_typed": "∀ (d : D), (rev : D → D) d ≠ d"
+        },
+        {
+          "binder": "explicit",
+          "name": "faceNext_ne",
+          "projection": "RubikCubicMaps.OrientedCubicMap.faceNext_ne",
+          "type": "∀ (d : D), faceNext d ≠ d",
+          "type_typed": "∀ (d : D), (faceNext : D → D) d ≠ d"
+        },
+        {
+          "binder": "explicit",
+          "name": "rot_cube",
+          "projection": "RubikCubicMaps.OrientedCubicMap.rot_cube",
+          "type": "(faceNext * rev) ^ 3 = 1"
+        },
+        {
+          "binder": "explicit",
+          "name": "rot_ne",
+          "projection": "RubikCubicMaps.OrientedCubicMap.rot_ne",
+          "type": "∀ (d : D), (faceNext * rev) d ≠ d",
+          "type_typed": "∀ (d : D), (faceNext * rev : D → D) d ≠ d"
+        },
+        {
+          "binder": "explicit",
+          "name": "connected",
+          "projection": "RubikCubicMaps.OrientedCubicMap.connected",
+          "type": "∀ (d₁ d₂ : D), ∃ g ∈ Subgroup.closure {rev, faceNext}, g d₁ = d₂",
+          "type_typed": "∀ (d₁ d₂ : D), ∃ g ∈ Subgroup.closure {rev, faceNext}, (g : D → D) d₁ = d₂"
+        },
+        {
+          "binder": "explicit",
+          "name": "distinct_vertex_face",
+          "projection": "RubikCubicMaps.OrientedCubicMap.distinct_vertex_face",
+          "type": "∀ (d₁ d₂ : D), (∃ (i : Fin 3), ((faceNext * rev) ^ ↑i) d₁ = d₂) → (∃ (k : ℤ), (faceNext ^ k) d₁ = d₂) → d₁ = d₂",
+          "type_typed": "∀ (d₁ d₂ : D), (∃ (i : Fin 3), ((faceNext * rev) ^ (↑i : ℕ) : D → D) d₁ = d₂) → (∃ (k : ℤ), (faceNext ^ k : D → D) d₁ = d₂) → d₁ = d₂"
+        },
+        {
+          "binder": "explicit",
+          "name": "distinct_edge_face",
+          "projection": "RubikCubicMaps.OrientedCubicMap.distinct_edge_face",
+          "type": "∀ (d : D) (k : ℤ), (faceNext ^ k) d ≠ rev d",
+          "type_typed": "∀ (d : D) (k : ℤ), (faceNext ^ k : D → D) d ≠ (rev : D → D) d"
+        }
+      ],
+      "kind": "structure",
+      "name": "RubikCubicMaps.OrientedCubicMap",
+      "type": "(D : Type) → [Fintype D] → [DecidableEq D] → Type"
+    },
+    {
+      "kind": "def",
+      "name": "RubikCubicMaps.OrientedCubicMap.Edge",
+      "type": "{D : Type} → [inst : Fintype D] → [inst_1 : DecidableEq D] → RubikCubicMaps.OrientedCubicMap D → Type",
+      "value": "fun {D : Type} [Fintype D] [DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) =>\n  Quotient (MulAction.orbitRel (↥(Subgroup.zpowers M.rev)) D)"
+    },
+    {
+      "kind": "def",
+      "name": "RubikCubicMaps.OrientedCubicMap.Face",
+      "type": "{D : Type} → [inst : Fintype D] → [inst_1 : DecidableEq D] → RubikCubicMaps.OrientedCubicMap D → Type",
+      "value": "fun {D : Type} [Fintype D] [DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) =>\n  Quotient (MulAction.orbitRel (↥(Subgroup.zpowers M.faceNext)) D)"
+    },
+    {
+      "kind": "def",
+      "name": "RubikCubicMaps.OrientedCubicMap.H₁",
+      "type": "{D : Type} →\n  [inst : Fintype D] → [inst_1 : DecidableEq D] → (M : RubikCubicMaps.OrientedCubicMap D) → Subgroup ↥M.rubikGroup",
+      "value": "fun {D : Type} [Fintype D] [DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) => M.projCE.ker"
+    },
+    {
+      "kind": "def",
+      "name": "RubikCubicMaps.OrientedCubicMap.H₂",
+      "type": "{D : Type} → [inst : Fintype D] → [inst_1 : DecidableEq D] → (M : RubikCubicMaps.OrientedCubicMap D) → Subgroup ↥M.R_CE",
+      "value": "fun {D : Type} [Fintype D] [DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) => M.projCE_to_C.ker"
+    },
+    {
+      "kind": "def",
+      "name": "RubikCubicMaps.OrientedCubicMap.H₃",
+      "type": "{D : Type} → [inst : Fintype D] → [inst_1 : DecidableEq D] → (M : RubikCubicMaps.OrientedCubicMap D) → Subgroup ↥M.R_C",
+      "value": "fun {D : Type} [Fintype D] [DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) => M.projC_to_V.ker"
+    },
+    {
+      "kind": "def",
+      "name": "RubikCubicMaps.OrientedCubicMap.R_C",
+      "type": "{D : Type} → [inst : Fintype D] → [inst_1 : DecidableEq D] → RubikCubicMaps.OrientedCubicMap D → Subgroup (Equiv.Perm D)",
+      "value": "fun {D : Type} [Fintype D] [DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) => M.projC.range"
+    },
+    {
+      "kind": "def",
+      "name": "RubikCubicMaps.OrientedCubicMap.R_CE",
+      "type": "{D : Type} →\n  [inst : Fintype D] →\n    [inst_1 : DecidableEq D] → (M : RubikCubicMaps.OrientedCubicMap D) → Subgroup (Equiv.Perm D × Equiv.Perm M.Edge)",
+      "value": "fun {D : Type} [Fintype D] [DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) => M.projCE.range"
+    },
+    {
+      "kind": "def",
+      "name": "RubikCubicMaps.OrientedCubicMap.R_V",
+      "type": "{D : Type} →\n  [inst : Fintype D] →\n    [inst_1 : DecidableEq D] → (M : RubikCubicMaps.OrientedCubicMap D) → Subgroup (Equiv.Perm M.Vertex)",
+      "value": "fun {D : Type} [Fintype D] [DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) => M.projV.range"
+    },
+    {
+      "kind": "def",
+      "name": "RubikCubicMaps.OrientedCubicMap.Vertex",
+      "type": "{D : Type} → [inst : Fintype D] → [inst_1 : DecidableEq D] → RubikCubicMaps.OrientedCubicMap D → Type",
+      "value": "fun {D : Type} [Fintype D] [DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) =>\n  Quotient (MulAction.orbitRel (↥(Subgroup.zpowers M.rot)) D)"
+    },
+    {
+      "kind": "def",
+      "name": "RubikCubicMaps.OrientedCubicMap.edgeOf",
+      "type": "{D : Type} → [inst : Fintype D] → [inst_1 : DecidableEq D] → (M : RubikCubicMaps.OrientedCubicMap D) → D → M.Edge",
+      "value": "fun {D : Type} [Fintype D] [DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) (d : D) => ⟦d⟧"
+    },
+    {
+      "kind": "def",
+      "name": "RubikCubicMaps.OrientedCubicMap.faceLength",
+      "type": "{D : Type} → [inst : Fintype D] → [inst_1 : DecidableEq D] → (M : RubikCubicMaps.OrientedCubicMap D) → M.Face → ℕ",
+      "value": "fun {D : Type} [Fintype D] [DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) (F : M.Face) =>\n  {d : D | M.faceOf d = F}.card"
+    },
+    {
+      "kind": "def",
+      "name": "RubikCubicMaps.OrientedCubicMap.faceOf",
+      "type": "{D : Type} → [inst : Fintype D] → [inst_1 : DecidableEq D] → (M : RubikCubicMaps.OrientedCubicMap D) → D → M.Face",
+      "value": "fun {D : Type} [Fintype D] [DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) (d : D) => ⟦d⟧"
+    },
+    {
+      "kind": "def",
+      "name": "RubikCubicMaps.OrientedCubicMap.faceTurn",
+      "type": "{D : Type} →\n  [inst : Fintype D] →\n    [inst_1 : DecidableEq D] → (M : RubikCubicMaps.OrientedCubicMap D) → M.Face → Equiv.Perm D × Equiv.Perm D",
+      "value": "fun {D : Type} [Fintype D] [DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) (F : M.Face) =>\n  (M.turnCorner F, M.turnSide F)"
+    },
+    {
+      "equations": [
+        {
+          "name": "RubikCubicMaps.OrientedCubicMap.instFintypeEdge.eq_1",
+          "statement": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D), M.instFintypeEdge = Fintype.ofFinite M.Edge"
+        }
+      ],
+      "kind": "instance",
+      "name": "RubikCubicMaps.OrientedCubicMap.instFintypeEdge",
+      "type": "{D : Type} → [inst : Fintype D] → [inst_1 : DecidableEq D] → (M : RubikCubicMaps.OrientedCubicMap D) → Fintype M.Edge",
+      "value": "fun {D : Type} [Fintype D] [DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) => Fintype.ofFinite M.Edge"
+    },
+    {
+      "equations": [
+        {
+          "name": "RubikCubicMaps.OrientedCubicMap.instFintypeVertex.eq_1",
+          "statement": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D), M.instFintypeVertex = Fintype.ofFinite M.Vertex"
+        }
+      ],
+      "kind": "instance",
+      "name": "RubikCubicMaps.OrientedCubicMap.instFintypeVertex",
+      "type": "{D : Type} → [inst : Fintype D] → [inst_1 : DecidableEq D] → (M : RubikCubicMaps.OrientedCubicMap D) → Fintype M.Vertex",
+      "value": "fun {D : Type} [Fintype D] [DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) => Fintype.ofFinite M.Vertex"
+    },
+    {
+      "equations": [
+        {
+          "name": "RubikCubicMaps.OrientedCubicMap.permOnQuot.eq_1",
+          "statement": "∀ {D : Type} {G : Subgroup (Equiv.Perm D)} (p : Equiv.Perm D) (hp : ∀ g ∈ G, ∀ (d : D), (p : D → D) ((g : D → D) d) = (g : D → D) ((p : D → D) d)), RubikCubicMaps.OrientedCubicMap.permOnQuot p hp = { toFun := Quotient.map' (⇑p : D → D) ⋯, invFun := Quotient.map' (⇑(Equiv.symm p) : D → D) ⋯, left_inv := ⋯, right_inv := ⋯ }"
+        }
+      ],
+      "kind": "def",
+      "name": "RubikCubicMaps.OrientedCubicMap.permOnQuot",
+      "type": "{D : Type} →\n  {G : Subgroup (Equiv.Perm D)} →\n    (p : Equiv.Perm D) → (∀ g ∈ G, ∀ (d : D), p (g d) = g (p d)) → Equiv.Perm (Quotient (MulAction.orbitRel (↥G) D))",
+      "type_typed": "{D : Type} →\n  {G : Subgroup (Equiv.Perm D)} →\n    (p : Equiv.Perm D) →\n      (∀ g ∈ G, ∀ (d : D), (p : D → D) ((g : D → D) d) = (g : D → D) ((p : D → D) d)) →\n        Equiv.Perm (Quotient (MulAction.orbitRel (↥G) D))",
+      "value": "fun {D : Type} {G : Subgroup (Equiv.Perm D)} (p : Equiv.Perm D) (hp : ∀ g ∈ G, ∀ (d : D), p (g d) = g (p d)) =>\n  { toFun := Quotient.map' ⇑p ⋯, invFun := Quotient.map' ⇑(Equiv.symm p) ⋯, left_inv := ⋯, right_inv := ⋯ }",
+      "value_typed": "fun {D : Type} {G : Subgroup (Equiv.Perm D)} (p : Equiv.Perm D)\n    (hp : ∀ g ∈ G, ∀ (d : D), (p : D → D) ((g : D → D) d) = (g : D → D) ((p : D → D) d)) =>\n  { toFun := Quotient.map' (⇑p : D → D) ⋯, invFun := Quotient.map' (⇑(Equiv.symm p) : D → D) ⋯, left_inv := ⋯,\n    right_inv := ⋯ }"
+    },
+    {
+      "kind": "def",
+      "name": "RubikCubicMaps.OrientedCubicMap.projC",
+      "type": "{D : Type} →\n  [inst : Fintype D] →\n    [inst_1 : DecidableEq D] → (M : RubikCubicMaps.OrientedCubicMap D) → ↥M.rubikGroup →* Equiv.Perm D",
+      "value": "fun {D : Type} [Fintype D] [DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) =>\n  (MonoidHom.fst (Equiv.Perm D) (Equiv.Perm D)).comp M.rubikGroup.subtype"
+    },
+    {
+      "equations": [
+        {
+          "name": "RubikCubicMaps.OrientedCubicMap.projCE.eq_1",
+          "statement": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D), M.projCE = { toFun := fun (g : ↥M.rubikGroup) => ((↑g : Equiv.Perm D × Equiv.Perm D).1, RubikCubicMaps.OrientedCubicMap.permOnQuot (↑g : Equiv.Perm D × Equiv.Perm D).2 ⋯), map_one' := ⋯, map_mul' := ⋯ }"
+        }
+      ],
+      "kind": "def",
+      "name": "RubikCubicMaps.OrientedCubicMap.projCE",
+      "type": "{D : Type} →\n  [inst : Fintype D] →\n    [inst_1 : DecidableEq D] →\n      (M : RubikCubicMaps.OrientedCubicMap D) → ↥M.rubikGroup →* Equiv.Perm D × Equiv.Perm M.Edge",
+      "value": "fun {D : Type} [Fintype D] [DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) =>\n  have hrev_invol := ⋯;\n  have hfrev := ⋯;\n  have hts := ⋯;\n  have hcomm := ⋯;\n  have hzp := ⋯;\n  { toFun := fun (g : ↥M.rubikGroup) => ((↑g).1, RubikCubicMaps.OrientedCubicMap.permOnQuot (↑g).2 ⋯), map_one' := ⋯,\n    map_mul' := ⋯ }",
+      "value_typed": "fun {D : Type} [Fintype D] [DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) =>\n  have hrev_invol := ⋯;\n  have hfrev := ⋯;\n  have hts := ⋯;\n  have hcomm := ⋯;\n  have hzp := ⋯;\n  {\n    toFun := fun (g : ↥M.rubikGroup) =>\n      ((↑g : Equiv.Perm D × Equiv.Perm D).1,\n        RubikCubicMaps.OrientedCubicMap.permOnQuot (↑g : Equiv.Perm D × Equiv.Perm D).2 ⋯),\n    map_one' := ⋯, map_mul' := ⋯ }"
+    },
+    {
+      "equations": [
+        {
+          "name": "RubikCubicMaps.OrientedCubicMap.projCE_to_C.eq_1",
+          "statement": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D), M.projCE_to_C = { toFun := fun (x : ↥M.R_CE) => ⟨(↑x : Equiv.Perm D × Equiv.Perm M.Edge).1, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ }"
+        }
+      ],
+      "kind": "def",
+      "name": "RubikCubicMaps.OrientedCubicMap.projCE_to_C",
+      "type": "{D : Type} → [inst : Fintype D] → [inst_1 : DecidableEq D] → (M : RubikCubicMaps.OrientedCubicMap D) → ↥M.R_CE →* ↥M.R_C",
+      "value": "fun {D : Type} [Fintype D] [DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) =>\n  { toFun := fun (x : ↥M.R_CE) => ⟨(↑x).1, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ }",
+      "value_typed": "fun {D : Type} [Fintype D] [DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) =>\n  { toFun := fun (x : ↥M.R_CE) => ⟨(↑x : Equiv.Perm D × Equiv.Perm M.Edge).1, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ }"
+    },
+    {
+      "equations": [
+        {
+          "name": "RubikCubicMaps.OrientedCubicMap.projC_to_V.eq_1",
+          "statement": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D), M.projC_to_V = { toFun := fun (x : ↥M.R_C) => ⟨RubikCubicMaps.OrientedCubicMap.permOnQuot (↑x : Equiv.Perm D) ⋯, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ }"
+        }
+      ],
+      "kind": "def",
+      "name": "RubikCubicMaps.OrientedCubicMap.projC_to_V",
+      "type": "{D : Type} → [inst : Fintype D] → [inst_1 : DecidableEq D] → (M : RubikCubicMaps.OrientedCubicMap D) → ↥M.R_C →* ↥M.R_V",
+      "value": "fun {D : Type} [Fintype D] [DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) =>\n  have hcomm := ⋯;\n  have hzp := ⋯;\n  { toFun := fun (x : ↥M.R_C) => ⟨RubikCubicMaps.OrientedCubicMap.permOnQuot ↑x ⋯, ⋯⟩, map_one' := ⋯, map_mul' := ⋯ }",
+      "value_typed": "fun {D : Type} [Fintype D] [DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) =>\n  have hcomm := ⋯;\n  have hzp := ⋯;\n  { toFun := fun (x : ↥M.R_C) => ⟨RubikCubicMaps.OrientedCubicMap.permOnQuot (↑x : Equiv.Perm D) ⋯, ⋯⟩, map_one' := ⋯,\n    map_mul' := ⋯ }"
+    },
+    {
+      "equations": [
+        {
+          "name": "RubikCubicMaps.OrientedCubicMap.projV.eq_1",
+          "statement": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D), M.projV = { toFun := fun (g : ↥M.rubikGroup) => RubikCubicMaps.OrientedCubicMap.permOnQuot (↑g : Equiv.Perm D × Equiv.Perm D).1 ⋯, map_one' := ⋯, map_mul' := ⋯ }"
+        }
+      ],
+      "kind": "def",
+      "name": "RubikCubicMaps.OrientedCubicMap.projV",
+      "type": "{D : Type} →\n  [inst : Fintype D] →\n    [inst_1 : DecidableEq D] → (M : RubikCubicMaps.OrientedCubicMap D) → ↥M.rubikGroup →* Equiv.Perm M.Vertex",
+      "value": "fun {D : Type} [Fintype D] [DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) =>\n  have hmul3 := ⋯;\n  have hrot_symm := ⋯;\n  have hfr := ⋯;\n  have hfr_rs := ⋯;\n  have htc := ⋯;\n  have hcomm := ⋯;\n  have hzp := ⋯;\n  { toFun := fun (g : ↥M.rubikGroup) => RubikCubicMaps.OrientedCubicMap.permOnQuot (↑g).1 ⋯, map_one' := ⋯,\n    map_mul' := ⋯ }",
+      "value_typed": "fun {D : Type} [Fintype D] [DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) =>\n  have hmul3 := ⋯;\n  have hrot_symm := ⋯;\n  have hfr := ⋯;\n  have hfr_rs := ⋯;\n  have htc := ⋯;\n  have hcomm := ⋯;\n  have hzp := ⋯;\n  {\n    toFun := fun (g : ↥M.rubikGroup) =>\n      RubikCubicMaps.OrientedCubicMap.permOnQuot (↑g : Equiv.Perm D × Equiv.Perm D).1 ⋯,\n    map_one' := ⋯, map_mul' := ⋯ }"
+    },
+    {
+      "kind": "def",
+      "name": "RubikCubicMaps.OrientedCubicMap.rot",
+      "type": "{D : Type} → [inst : Fintype D] → [inst_1 : DecidableEq D] → RubikCubicMaps.OrientedCubicMap D → Equiv.Perm D",
+      "value": "fun {D : Type} [Fintype D] [DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) => M.faceNext * M.rev"
+    },
+    {
+      "kind": "def",
+      "name": "RubikCubicMaps.OrientedCubicMap.rubikGroup",
+      "type": "{D : Type} →\n  [inst : Fintype D] →\n    [inst_1 : DecidableEq D] → RubikCubicMaps.OrientedCubicMap D → Subgroup (Equiv.Perm D × Equiv.Perm D)",
+      "value": "fun {D : Type} [Fintype D] [DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) =>\n  Subgroup.closure (Set.range M.faceTurn)"
+    },
+    {
+      "equations": [
+        {
+          "name": "RubikCubicMaps.OrientedCubicMap.turnCorner.eq_1",
+          "statement": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) (F : M.Face), M.turnCorner F = { toFun := M.turnCornerFn F, invFun := M.turnCornerInvFn F, left_inv := ⋯, right_inv := ⋯ }"
+        }
+      ],
+      "kind": "def",
+      "name": "RubikCubicMaps.OrientedCubicMap.turnCorner",
+      "type": "{D : Type} →\n  [inst : Fintype D] → [inst_1 : DecidableEq D] → (M : RubikCubicMaps.OrientedCubicMap D) → M.Face → Equiv.Perm D",
+      "value": "fun {D : Type} [Fintype D] [DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) (F : M.Face) =>\n  have hfn := ⋯;\n  have hfns := ⋯;\n  have hmul3 := ⋯;\n  have hrot_symm := ⋯;\n  have hrot_ss := ⋯;\n  have hfr := ⋯;\n  have hfrs := ⋯;\n  { toFun := M.turnCornerFn F, invFun := M.turnCornerInvFn F, left_inv := ⋯, right_inv := ⋯ }"
+    },
+    {
+      "kind": "def",
+      "name": "RubikCubicMaps.OrientedCubicMap.turnCornerFn",
+      "type": "{D : Type} → [inst : Fintype D] → [inst_1 : DecidableEq D] → (M : RubikCubicMaps.OrientedCubicMap D) → M.Face → D → D",
+      "value": "fun {D : Type} [Fintype D] [DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) (F : M.Face) (d : D) =>\n  if M.faceOf d = F then M.faceNext d\n  else\n    if M.faceOf ((Equiv.symm M.rot) d) = F then M.rot (M.faceNext ((Equiv.symm M.rot) d))\n    else if M.faceOf (M.rot d) = F then (Equiv.symm M.rot) (M.faceNext (M.rot d)) else d",
+      "value_typed": "fun {D : Type} [Fintype D] [DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) (F : M.Face) (d : D) =>\n  if M.faceOf d = F then (M.faceNext : D → D) d\n  else\n    if M.faceOf ((Equiv.symm M.rot : D → D) d) = F then\n      (M.rot : D → D) ((M.faceNext : D → D) ((Equiv.symm M.rot : D → D) d))\n    else\n      if M.faceOf ((M.rot : D → D) d) = F then (Equiv.symm M.rot : D → D) ((M.faceNext : D → D) ((M.rot : D → D) d))\n      else d"
+    },
+    {
+      "kind": "def",
+      "name": "RubikCubicMaps.OrientedCubicMap.turnCornerInvFn",
+      "type": "{D : Type} → [inst : Fintype D] → [inst_1 : DecidableEq D] → (M : RubikCubicMaps.OrientedCubicMap D) → M.Face → D → D",
+      "value": "fun {D : Type} [Fintype D] [DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) (F : M.Face) (d : D) =>\n  if M.faceOf d = F then (Equiv.symm M.faceNext) d\n  else\n    if M.faceOf ((Equiv.symm M.rot) d) = F then M.rot ((Equiv.symm M.faceNext) ((Equiv.symm M.rot) d))\n    else if M.faceOf (M.rot d) = F then (Equiv.symm M.rot) ((Equiv.symm M.faceNext) (M.rot d)) else d",
+      "value_typed": "fun {D : Type} [Fintype D] [DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) (F : M.Face) (d : D) =>\n  if M.faceOf d = F then (Equiv.symm M.faceNext : D → D) d\n  else\n    if M.faceOf ((Equiv.symm M.rot : D → D) d) = F then\n      (M.rot : D → D) ((Equiv.symm M.faceNext : D → D) ((Equiv.symm M.rot : D → D) d))\n    else\n      if M.faceOf ((M.rot : D → D) d) = F then\n        (Equiv.symm M.rot : D → D) ((Equiv.symm M.faceNext : D → D) ((M.rot : D → D) d))\n      else d"
+    },
+    {
+      "equations": [
+        {
+          "name": "RubikCubicMaps.OrientedCubicMap.turnSide.eq_1",
+          "statement": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) (F : M.Face), M.turnSide F = { toFun := M.turnSideFn F, invFun := M.turnSideInvFn F, left_inv := ⋯, right_inv := ⋯ }"
+        }
+      ],
+      "kind": "def",
+      "name": "RubikCubicMaps.OrientedCubicMap.turnSide",
+      "type": "{D : Type} →\n  [inst : Fintype D] → [inst_1 : DecidableEq D] → (M : RubikCubicMaps.OrientedCubicMap D) → M.Face → Equiv.Perm D",
+      "value": "fun {D : Type} [Fintype D] [DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) (F : M.Face) =>\n  have hfn := ⋯;\n  have hfns := ⋯;\n  have hrev_invol := ⋯;\n  have hfrev := ⋯;\n  { toFun := M.turnSideFn F, invFun := M.turnSideInvFn F, left_inv := ⋯, right_inv := ⋯ }"
+    },
+    {
+      "kind": "def",
+      "name": "RubikCubicMaps.OrientedCubicMap.turnSideFn",
+      "type": "{D : Type} → [inst : Fintype D] → [inst_1 : DecidableEq D] → (M : RubikCubicMaps.OrientedCubicMap D) → M.Face → D → D",
+      "value": "fun {D : Type} [Fintype D] [DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) (F : M.Face) (d : D) =>\n  if M.faceOf d = F then M.faceNext d else if M.faceOf (M.rev d) = F then M.rev (M.faceNext (M.rev d)) else d",
+      "value_typed": "fun {D : Type} [Fintype D] [DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) (F : M.Face) (d : D) =>\n  if M.faceOf d = F then (M.faceNext : D → D) d\n  else if M.faceOf ((M.rev : D → D) d) = F then (M.rev : D → D) ((M.faceNext : D → D) ((M.rev : D → D) d)) else d"
+    },
+    {
+      "kind": "def",
+      "name": "RubikCubicMaps.OrientedCubicMap.turnSideInvFn",
+      "type": "{D : Type} → [inst : Fintype D] → [inst_1 : DecidableEq D] → (M : RubikCubicMaps.OrientedCubicMap D) → M.Face → D → D",
+      "value": "fun {D : Type} [Fintype D] [DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) (F : M.Face) (d : D) =>\n  if M.faceOf d = F then (Equiv.symm M.faceNext) d\n  else if M.faceOf (M.rev d) = F then M.rev ((Equiv.symm M.faceNext) (M.rev d)) else d",
+      "value_typed": "fun {D : Type} [Fintype D] [DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) (F : M.Face) (d : D) =>\n  if M.faceOf d = F then (Equiv.symm M.faceNext : D → D) d\n  else\n    if M.faceOf ((M.rev : D → D) d) = F then (M.rev : D → D) ((Equiv.symm M.faceNext : D → D) ((M.rev : D → D) d))\n    else d"
+    },
+    {
+      "kind": "def",
+      "name": "RubikCubicMaps.OrientedCubicMap.vertexOf",
+      "type": "{D : Type} → [inst : Fintype D] → [inst_1 : DecidableEq D] → (M : RubikCubicMaps.OrientedCubicMap D) → D → M.Vertex",
+      "value": "fun {D : Type} [Fintype D] [DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) (d : D) => ⟦d⟧"
+    },
+    {
+      "kind": "def",
+      "name": "RubikCubicMaps.PGL2_7",
+      "type": "Set (Equiv.Perm (Option (ZMod 7)))",
+      "value": "{g : Equiv.Perm (Option (ZMod 7)) |\n  ∃ (a : ZMod 7) (b : ZMod 7) (c : ZMod 7) (d : ZMod 7),\n    a * d - b * c ≠ 0 ∧ ∀ (x : Option (ZMod 7)), g x = RubikCubicMaps.mobiusFn a b c d x}",
+      "value_typed": "{g : Equiv.Perm (Option (ZMod 7)) |\n  ∃ (a : ZMod 7) (b : ZMod 7) (c : ZMod 7) (d : ZMod 7),\n    a * d - b * c ≠ 0 ∧\n      ∀ (x : Option (ZMod 7)), (g : Option (ZMod 7) → Option (ZMod 7)) x = RubikCubicMaps.mobiusFn a b c d x}"
+    },
+    {
+      "equations": [
+        {
+          "name": "RubikCubicMaps.ThreeFaceAllowed.eq_1",
+          "statement": "∀ {k : ℕ} (a b : Equiv.Perm (Fin k)) (c s : Equiv.Perm (Fin 2 × Fin 3 × Fin k)), RubikCubicMaps.ThreeFaceAllowed a b c s = ∃ (u : ↥(Subgroup.closure {a, b})) (w : ↥(Subgroup.closure {a, b})) (exch : Bool) (π : Equiv.Perm (Fin 3)) (y : Fin 3 → ↥(Subgroup.closure {a, b})) (flip : Fin 3 → ZMod 2), ((Equiv.Perm.sign : Equiv.Perm (Fin 3) → ℤˣ) π = if exch = true then -1 else 1) ∧ (∀ (χ : ↥(Subgroup.closure {a, b}) →* Multiplicative (ZMod 3)), (χ : ↥(Subgroup.closure {a, b}) → Multiplicative (ZMod 3)) ⟨a, ⋯⟩ = (Multiplicative.ofAdd : ZMod 3 → Multiplicative (ZMod 3)) 1 → (χ : ↥(Subgroup.closure {a, b}) → Multiplicative (ZMod 3)) ⟨b, ⋯⟩ = (Multiplicative.ofAdd : ZMod 3 → Multiplicative (ZMod 3)) (-1) → π = RubikCubicMaps.threeFaceForcedPi χ u w exch) ∧ ∏ i : Fin 3, (Abelianization.of : ↥(Subgroup.closure {a, b}) → Abelianization ↥(Subgroup.closure {a, b})) (y i) = (Abelianization.of : ↥(Subgroup.closure {a, b}) → Abelianization ↥(Subgroup.closure {a, b})) u * (Abelianization.of : ↥(Subgroup.closure {a, b}) → Abelianization ↥(Subgroup.closure {a, b})) w ∧ ∑ i : Fin 3, flip i = 0 ∧ (∀ (pt : Fin 2) (v : Fin k) (cl : Fin 3), (RubikCubicMaps.threeFaceCornerEquiv a b : Fin 2 × Fin 3 × Fin k → Fin 2 × Fin k × Fin 3) ((c : Fin 2 × Fin 3 × Fin k → Fin 2 × Fin 3 × Fin k) (((RubikCubicMaps.threeFaceCornerEquiv a b).symm : Fin 2 × Fin k × Fin 3 → Fin 2 × Fin 3 × Fin k) (pt, v, cl))) = if exch = true then if pt = 0 then (1, ((↑u : Equiv.Perm (Fin k)) : Fin k → Fin k) v, (π : Fin 3 → Fin 3) cl) else (0, ((↑w : Equiv.Perm (Fin k)) : Fin k → Fin k) v, (π : Fin 3 → Fin 3) cl) else if pt = 0 then (0, ((↑u : Equiv.Perm (Fin k)) : Fin k → Fin k) v, (π : Fin 3 → Fin 3) cl) else (1, ((↑w : Equiv.Perm (Fin k)) : Fin k → Fin k) v, (π : Fin 3 → Fin 3) cl)) ∧ ∀ (sb : Fin 2) (j : Fin 3) (x : Fin k), (s : Fin 2 × Fin 3 × Fin k → Fin 2 × Fin 3 × Fin k) (sb, j, x) = (if flip j = 0 then sb else 1 - sb, (π : Fin 3 → Fin 3) j, ((↑(y j) : Equiv.Perm (Fin k)) : Fin k → Fin k) x)"
+        }
+      ],
+      "kind": "def",
+      "name": "RubikCubicMaps.ThreeFaceAllowed",
+      "type": "{k : ℕ} →\n  Equiv.Perm (Fin k) →\n    Equiv.Perm (Fin k) → Equiv.Perm (Fin 2 × Fin 3 × Fin k) → Equiv.Perm (Fin 2 × Fin 3 × Fin k) → Prop",
+      "value": "fun {k : ℕ} (a b : Equiv.Perm (Fin k)) (c s : Equiv.Perm (Fin 2 × Fin 3 × Fin k)) =>\n  let G := Subgroup.closure {a, b};\n  ∃ (u : ↥G) (w : ↥G) (exch : Bool) (π : Equiv.Perm (Fin 3)) (y : Fin 3 → ↥G) (flip : Fin 3 → ZMod 2),\n    (Equiv.Perm.sign π = if exch = true then -1 else 1) ∧\n      (∀ (χ : ↥G →* Multiplicative (ZMod 3)),\n          χ ⟨a, ⋯⟩ = Multiplicative.ofAdd 1 →\n            χ ⟨b, ⋯⟩ = Multiplicative.ofAdd (-1) → π = RubikCubicMaps.threeFaceForcedPi χ u w exch) ∧\n        ∏ i : Fin 3, Abelianization.of (y i) = Abelianization.of u * Abelianization.of w ∧\n          ∑ i : Fin 3, flip i = 0 ∧\n            (∀ (pt : Fin 2) (v : Fin k) (cl : Fin 3),\n                (RubikCubicMaps.threeFaceCornerEquiv a b)\n                    (c ((RubikCubicMaps.threeFaceCornerEquiv a b).symm (pt, v, cl))) =\n                  if exch = true then if pt = 0 then (1, ↑u v, π cl) else (0, ↑w v, π cl)\n                  else if pt = 0 then (0, ↑u v, π cl) else (1, ↑w v, π cl)) ∧\n              ∀ (sb : Fin 2) (j : Fin 3) (x : Fin k), s (sb, j, x) = (if flip j = 0 then sb else 1 - sb, π j, ↑(y j) x)",
+      "value_typed": "fun {k : ℕ} (a b : Equiv.Perm (Fin k)) (c s : Equiv.Perm (Fin 2 × Fin 3 × Fin k)) =>\n  let G := Subgroup.closure {a, b};\n  ∃ (u : ↥G) (w : ↥G) (exch : Bool) (π : Equiv.Perm (Fin 3)) (y : Fin 3 → ↥G) (flip : Fin 3 → ZMod 2),\n    ((Equiv.Perm.sign : Equiv.Perm (Fin 3) → ℤˣ) π = if exch = true then -1 else 1) ∧\n      (∀ (χ : ↥G →* Multiplicative (ZMod 3)),\n          (χ : ↥G → Multiplicative (ZMod 3)) ⟨a, ⋯⟩ = (Multiplicative.ofAdd : ZMod 3 → Multiplicative (ZMod 3)) 1 →\n            (χ : ↥G → Multiplicative (ZMod 3)) ⟨b, ⋯⟩ = (Multiplicative.ofAdd : ZMod 3 → Multiplicative (ZMod 3)) (-1) →\n              π = RubikCubicMaps.threeFaceForcedPi χ u w exch) ∧\n        ∏ i : Fin 3, (Abelianization.of : ↥G → Abelianization ↥G) (y i) =\n            (Abelianization.of : ↥G → Abelianization ↥G) u * (Abelianization.of : ↥G → Abelianization ↥G) w ∧\n          ∑ i : Fin 3, flip i = 0 ∧\n            (∀ (pt : Fin 2) (v : Fin k) (cl : Fin 3),\n                (RubikCubicMaps.threeFaceCornerEquiv a b : Fin 2 × Fin 3 × Fin k → Fin 2 × Fin k × Fin 3)\n                    ((c : Fin 2 × Fin 3 × Fin k → Fin 2 × Fin 3 × Fin k)\n                      (((RubikCubicMaps.threeFaceCornerEquiv a b).symm : Fin 2 × Fin k × Fin 3 → Fin 2 × Fin 3 × Fin k)\n                        (pt, v, cl))) =\n                  if exch = true then\n                    if pt = 0 then (1, ((↑u : Equiv.Perm (Fin k)) : Fin k → Fin k) v, (π : Fin 3 → Fin 3) cl)\n                    else (0, ((↑w : Equiv.Perm (Fin k)) : Fin k → Fin k) v, (π : Fin 3 → Fin 3) cl)\n                  else\n                    if pt = 0 then (0, ((↑u : Equiv.Perm (Fin k)) : Fin k → Fin k) v, (π : Fin 3 → Fin 3) cl)\n                    else (1, ((↑w : Equiv.Perm (Fin k)) : Fin k → Fin k) v, (π : Fin 3 → Fin 3) cl)) ∧\n              ∀ (sb : Fin 2) (j : Fin 3) (x : Fin k),\n                (s : Fin 2 × Fin 3 × Fin k → Fin 2 × Fin 3 × Fin k) (sb, j, x) =\n                  (if flip j = 0 then sb else 1 - sb, (π : Fin 3 → Fin 3) j,\n                    ((↑(y j) : Equiv.Perm (Fin k)) : Fin k → Fin k) x)"
+    },
+    {
+      "equations": [
+        {
+          "name": "RubikCubicMaps.ZeroSum.eq_1",
+          "statement": "∀ (α : Type u_1) [inst : Fintype α] (r : ℕ), RubikCubicMaps.ZeroSum α r = { carrier := {z : α → Multiplicative (ZMod r) | ∑ i : α, (Multiplicative.toAdd : Multiplicative (ZMod r) → ZMod r) (z i) = 0}, mul_mem' := ⋯, one_mem' := ⋯, inv_mem' := ⋯ }"
+        }
+      ],
+      "kind": "def",
+      "name": "RubikCubicMaps.ZeroSum",
+      "type": "(α : Type u_1) → [Fintype α] → (r : ℕ) → Subgroup (α → Multiplicative (ZMod r))",
+      "value": "fun (α : Type u_1) [Fintype α] (r : ℕ) =>\n  { carrier := {z : α → Multiplicative (ZMod r) | ∑ i : α, Multiplicative.toAdd (z i) = 0}, mul_mem' := ⋯,\n    one_mem' := ⋯, inv_mem' := ⋯ }",
+      "value_typed": "fun (α : Type u_1) [Fintype α] (r : ℕ) =>\n  {\n    carrier :=\n      {z : α → Multiplicative (ZMod r) | ∑ i : α, (Multiplicative.toAdd : Multiplicative (ZMod r) → ZMod r) (z i) = 0},\n    mul_mem' := ⋯, one_mem' := ⋯, inv_mem' := ⋯ }"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ZMod 2"
+      ],
+      "equations": [
+        {
+          "cast_targets": [
+            "Nat.cast : ℕ → ZMod 2"
+          ],
+          "name": "RubikCubicMaps.faceClassParitySubgroup.eq_1",
+          "statement": "∀ {DQ : Type} [inst : Fintype DQ] [inst_1 : DecidableEq DQ] (Q : RubikCubicMaps.OrientedCubicMap DQ) {d : ℕ} (hEdge : DQ → Equiv.Perm (Fin d)), RubikCubicMaps.faceClassParitySubgroup Q hEdge = Subgroup.closure (Set.range fun (F : Q.Face) => (∏ q : DQ with Q.faceOf q = F, (Abelianization.of : ↥(Subgroup.closure (Set.range hEdge)) → Abelianization ↥(Subgroup.closure (Set.range hEdge))) ⟨(hEdge ((Q.rev : DQ → DQ) q))⁻¹ * hEdge q, ⋯⟩, (Multiplicative.ofAdd : ZMod 2 → Multiplicative (ZMod 2)) (↑(Q.faceLength F - 1) : ZMod 2)))"
+        }
+      ],
+      "kind": "def",
+      "name": "RubikCubicMaps.faceClassParitySubgroup",
+      "type": "{DQ : Type} →\n  [inst : Fintype DQ] →\n    [inst_1 : DecidableEq DQ] →\n      RubikCubicMaps.OrientedCubicMap DQ →\n        {d : ℕ} →\n          (hEdge : DQ → Equiv.Perm (Fin d)) →\n            Subgroup (Abelianization ↥(Subgroup.closure (Set.range hEdge)) × Multiplicative (ZMod 2))",
+      "value": "fun {DQ : Type} [Fintype DQ] [DecidableEq DQ] (Q : RubikCubicMaps.OrientedCubicMap DQ) {d : ℕ}\n    (hEdge : DQ → Equiv.Perm (Fin d)) =>\n  Subgroup.closure\n    (Set.range fun (F : Q.Face) =>\n      (∏ q : DQ with Q.faceOf q = F, Abelianization.of ⟨(hEdge (Q.rev q))⁻¹ * hEdge q, ⋯⟩,\n        Multiplicative.ofAdd ↑(Q.faceLength F - 1)))",
+      "value_typed": "fun {DQ : Type} [Fintype DQ] [DecidableEq DQ] (Q : RubikCubicMaps.OrientedCubicMap DQ) {d : ℕ}\n    (hEdge : DQ → Equiv.Perm (Fin d)) =>\n  Subgroup.closure\n    (Set.range fun (F : Q.Face) =>\n      (∏ q : DQ with Q.faceOf q = F,\n          (Abelianization.of :\n              ↥(Subgroup.closure (Set.range hEdge)) → Abelianization ↥(Subgroup.closure (Set.range hEdge)))\n            ⟨(hEdge ((Q.rev : DQ → DQ) q))⁻¹ * hEdge q, ⋯⟩,\n        (Multiplicative.ofAdd : ZMod 2 → Multiplicative (ZMod 2)) (↑(Q.faceLength F - 1) : ZMod 2)))"
+    },
+    {
+      "equations": [
+        {
+          "name": "RubikCubicMaps.mobiusFn.eq_1",
+          "statement": "∀ (a b c d : ZMod 7),\n  RubikCubicMaps.mobiusFn a b c d = fun (x : Option (ZMod 7)) =>\n    match x with\n    | none => if c = 0 then none else some (a / c)\n    | some x => if c * x + d = 0 then none else some ((a * x + b) / (c * x + d))"
+        }
+      ],
+      "kind": "def",
+      "name": "RubikCubicMaps.mobiusFn",
+      "type": "ZMod 7 → ZMod 7 → ZMod 7 → ZMod 7 → Option (ZMod 7) → Option (ZMod 7)",
+      "value": "fun (a b c d : ZMod 7) =>\n  have this := RubikCubicMaps.mobiusFn._proof_1;\n  fun (x : Option (ZMod 7)) =>\n  match x with\n  | none => if c = 0 then none else some (a / c)\n  | some x => if c * x + d = 0 then none else some ((a * x + b) / (c * x + d))"
+    },
+    {
+      "equations": [
+        {
+          "name": "RubikCubicMaps.permAct.eq_1",
+          "statement": "∀ (α : Type u_1) [inst : Fintype α] [inst_1 : DecidableEq α] (G : Type u_2) [inst_2 : Group G], RubikCubicMaps.permAct α G = { toFun := fun (σ : ↥(alternatingGroup α)) => { toFun := fun (x : ↥(RubikCubicMaps.AbelianizationZeroSum α G)) => ⟨fun (i : α) => (↑x : α → G) (((↑σ : Equiv.Perm α)⁻¹ : α → α) i), ⋯⟩, invFun := fun (x : ↥(RubikCubicMaps.AbelianizationZeroSum α G)) => ⟨fun (i : α) => (↑x : α → G) (((↑σ : Equiv.Perm α) : α → α) i), ⋯⟩, left_inv := ⋯, right_inv := ⋯, map_mul' := ⋯ }, map_one' := ⋯, map_mul' := ⋯ }"
+        }
+      ],
+      "kind": "def",
+      "name": "RubikCubicMaps.permAct",
+      "type": "(α : Type u_1) →\n  [inst : Fintype α] →\n    [inst_1 : DecidableEq α] →\n      (G : Type u_2) → [inst_2 : Group G] → ↥(alternatingGroup α) →* MulAut ↥(RubikCubicMaps.AbelianizationZeroSum α G)",
+      "value": "fun (α : Type u_1) [Fintype α] [DecidableEq α] (G : Type u_2) [Group G] =>\n  {\n    toFun := fun (σ : ↥(alternatingGroup α)) =>\n      { toFun := fun (x : ↥(RubikCubicMaps.AbelianizationZeroSum α G)) => ⟨fun (i : α) => ↑x ((↑σ)⁻¹ i), ⋯⟩,\n        invFun := fun (x : ↥(RubikCubicMaps.AbelianizationZeroSum α G)) => ⟨fun (i : α) => ↑x (↑σ i), ⋯⟩, left_inv := ⋯,\n        right_inv := ⋯, map_mul' := ⋯ },\n    map_one' := ⋯, map_mul' := ⋯ }",
+      "value_typed": "fun (α : Type u_1) [Fintype α] [DecidableEq α] (G : Type u_2) [Group G] =>\n  {\n    toFun := fun (σ : ↥(alternatingGroup α)) =>\n      {\n        toFun := fun (x : ↥(RubikCubicMaps.AbelianizationZeroSum α G)) =>\n          ⟨fun (i : α) => (↑x : α → G) (((↑σ : Equiv.Perm α)⁻¹ : α → α) i), ⋯⟩,\n        invFun := fun (x : ↥(RubikCubicMaps.AbelianizationZeroSum α G)) =>\n          ⟨fun (i : α) => (↑x : α → G) (((↑σ : Equiv.Perm α) : α → α) i), ⋯⟩,\n        left_inv := ⋯, right_inv := ⋯, map_mul' := ⋯ },\n    map_one' := ⋯, map_mul' := ⋯ }"
+    },
+    {
+      "equations": [
+        {
+          "name": "RubikCubicMaps.permActFull.eq_1",
+          "statement": "∀ (α : Type u_1) (G : Type u_2) [inst : Group G], RubikCubicMaps.permActFull α G = { toFun := fun (σ : Equiv.Perm α) => { toFun := fun (x : α → G) (i : α) => x ((σ⁻¹ : α → α) i), invFun := fun (x : α → G) (i : α) => x ((σ : α → α) i), left_inv := ⋯, right_inv := ⋯, map_mul' := ⋯ }, map_one' := ⋯, map_mul' := ⋯ }"
+        }
+      ],
+      "kind": "def",
+      "name": "RubikCubicMaps.permActFull",
+      "type": "(α : Type u_1) → (G : Type u_2) → [inst : Group G] → Equiv.Perm α →* MulAut (α → G)",
+      "value": "fun (α : Type u_1) (G : Type u_2) [Group G] =>\n  {\n    toFun := fun (σ : Equiv.Perm α) =>\n      { toFun := fun (x : α → G) (i : α) => x (σ⁻¹ i), invFun := fun (x : α → G) (i : α) => x (σ i), left_inv := ⋯,\n        right_inv := ⋯, map_mul' := ⋯ },\n    map_one' := ⋯, map_mul' := ⋯ }",
+      "value_typed": "fun (α : Type u_1) (G : Type u_2) [Group G] =>\n  {\n    toFun := fun (σ : Equiv.Perm α) =>\n      { toFun := fun (x : α → G) (i : α) => x ((σ⁻¹ : α → α) i), invFun := fun (x : α → G) (i : α) => x ((σ : α → α) i),\n        left_inv := ⋯, right_inv := ⋯, map_mul' := ⋯ },\n    map_one' := ⋯, map_mul' := ⋯ }"
+    },
+    {
+      "kind": "def",
+      "name": "RubikCubicMaps.rhoFin3",
+      "type": "Equiv.Perm (Fin 3)",
+      "value": "Equiv.swap 0 1 * Equiv.swap 1 2"
+    },
+    {
+      "kind": "def",
+      "name": "RubikCubicMaps.signMod2",
+      "type": "{α : Type u_1} → [Fintype α] → [DecidableEq α] → Equiv.Perm α → Multiplicative (ZMod 2)",
+      "value": "fun {α : Type u_1} [Fintype α] [DecidableEq α] (σ : Equiv.Perm α) =>\n  Multiplicative.ofAdd (if Equiv.Perm.sign σ = 1 then 0 else 1)",
+      "value_typed": "fun {α : Type u_1} [Fintype α] [DecidableEq α] (σ : Equiv.Perm α) =>\n  (Multiplicative.ofAdd : ZMod 2 → Multiplicative (ZMod 2))\n    (if (Equiv.Perm.sign : Equiv.Perm α → ℤˣ) σ = 1 then 0 else 1)"
+    },
+    {
+      "equations": [
+        {
+          "name": "RubikCubicMaps.subdividedSubgraph.eq_1",
+          "statement": "∀ {DQ : Type} [inst : Fintype DQ] [inst_1 : DecidableEq DQ] (Q : RubikCubicMaps.OrientedCubicMap DQ) (T_sub : Finset DQ), RubikCubicMaps.subdividedSubgraph Q T_sub = { Adj := fun (u v : Q.Vertex ⊕ Q.Edge) => ∃ q ∈ T_sub, u = Sum.inl (Q.vertexOf q) ∧ v = Sum.inr (Q.edgeOf q) ∨ v = Sum.inl (Q.vertexOf q) ∧ u = Sum.inr (Q.edgeOf q), symm := ⋯, loopless := ⋯ }"
+        }
+      ],
+      "kind": "def",
+      "name": "RubikCubicMaps.subdividedSubgraph",
+      "type": "{DQ : Type} →\n  [inst : Fintype DQ] →\n    [inst_1 : DecidableEq DQ] → (Q : RubikCubicMaps.OrientedCubicMap DQ) → Finset DQ → SimpleGraph (Q.Vertex ⊕ Q.Edge)",
+      "value": "fun {DQ : Type} [Fintype DQ] [DecidableEq DQ] (Q : RubikCubicMaps.OrientedCubicMap DQ) (T_sub : Finset DQ) =>\n  {\n    Adj := fun (u v : Q.Vertex ⊕ Q.Edge) =>\n      ∃ q ∈ T_sub,\n        u = Sum.inl (Q.vertexOf q) ∧ v = Sum.inr (Q.edgeOf q) ∨ v = Sum.inl (Q.vertexOf q) ∧ u = Sum.inr (Q.edgeOf q),\n    symm := ⋯, loopless := ⋯ }"
+    },
+    {
+      "kind": "def",
+      "name": "RubikCubicMaps.t0Fin3",
+      "type": "Equiv.Perm (Fin 3)",
+      "value": "Equiv.swap 0 1"
+    },
+    {
+      "equations": [
+        {
+          "name": "RubikCubicMaps.threeFaceCornerEquiv.eq_1",
+          "statement": "∀ {k : ℕ} (a b : Equiv.Perm (Fin k)),\n  RubikCubicMaps.threeFaceCornerEquiv a b =\n    {\n      toFun := fun (x : Fin 2 × Fin 3 × Fin k) =>\n        match x with\n        | (s, j, x) => if s = 0 then (0, x, j - 1) else (1, (RubikCubicMaps.threeFaceMatching a b j : Fin k → Fin k) x, j + 1),\n      invFun := fun (x : Fin 2 × Fin k × Fin 3) =>\n        match x with\n        | (s, v, c) => if s = 0 then (0, c + 1, v) else (1, c - 1, ((RubikCubicMaps.threeFaceMatching a b (c - 1))⁻¹ : Fin k → Fin k) v),\n      left_inv := ⋯, right_inv := ⋯ }"
+        }
+      ],
+      "kind": "def",
+      "name": "RubikCubicMaps.threeFaceCornerEquiv",
+      "type": "{k : ℕ} → Equiv.Perm (Fin k) → Equiv.Perm (Fin k) → Fin 2 × Fin 3 × Fin k ≃ Fin 2 × Fin k × Fin 3",
+      "value": "fun {k : ℕ} (a b : Equiv.Perm (Fin k)) =>\n  {\n    toFun := fun (x : Fin 2 × Fin 3 × Fin k) =>\n      match x with\n      | (s, j, x) => if s = 0 then (0, x, j - 1) else (1, (RubikCubicMaps.threeFaceMatching a b j) x, j + 1),\n    invFun := fun (x : Fin 2 × Fin k × Fin 3) =>\n      match x with\n      | (s, v, c) => if s = 0 then (0, c + 1, v) else (1, c - 1, (RubikCubicMaps.threeFaceMatching a b (c - 1))⁻¹ v),\n    left_inv := ⋯, right_inv := ⋯ }",
+      "value_typed": "fun {k : ℕ} (a b : Equiv.Perm (Fin k)) =>\n  {\n    toFun := fun (x : Fin 2 × Fin 3 × Fin k) =>\n      match x with\n      | (s, j, x) =>\n        if s = 0 then (0, x, j - 1) else (1, (RubikCubicMaps.threeFaceMatching a b j : Fin k → Fin k) x, j + 1),\n    invFun := fun (x : Fin 2 × Fin k × Fin 3) =>\n      match x with\n      | (s, v, c) =>\n        if s = 0 then (0, c + 1, v)\n        else (1, c - 1, ((RubikCubicMaps.threeFaceMatching a b (c - 1))⁻¹ : Fin k → Fin k) v),\n    left_inv := ⋯, right_inv := ⋯ }"
+    },
+    {
+      "kind": "def",
+      "name": "RubikCubicMaps.threeFaceForcedPi",
+      "type": "{G : Type u_1} → [inst : Group G] → (G →* Multiplicative (ZMod 3)) → G → G → Bool → Equiv.Perm (Fin 3)",
+      "value": "fun {G : Type u_1} [Group G] (χ : G →* Multiplicative (ZMod 3)) (u w : G) (exch : Bool) =>\n  if exch = true then\n    RubikCubicMaps.rhoFin3 ^ (Multiplicative.toAdd (χ u) - Multiplicative.toAdd (χ w) - 1).val * RubikCubicMaps.t0Fin3\n  else RubikCubicMaps.rhoFin3 ^ (Multiplicative.toAdd (χ w) - Multiplicative.toAdd (χ u)).val",
+      "value_typed": "fun {G : Type u_1} [Group G] (χ : G →* Multiplicative (ZMod 3)) (u w : G) (exch : Bool) =>\n  if exch = true then\n    RubikCubicMaps.rhoFin3 ^\n        ((Multiplicative.toAdd : Multiplicative (ZMod 3) → ZMod 3) ((χ : G → Multiplicative (ZMod 3)) u) -\n              (Multiplicative.toAdd : Multiplicative (ZMod 3) → ZMod 3) ((χ : G → Multiplicative (ZMod 3)) w) -\n            1).val *\n      RubikCubicMaps.t0Fin3\n  else\n    RubikCubicMaps.rhoFin3 ^\n      ((Multiplicative.toAdd : Multiplicative (ZMod 3) → ZMod 3) ((χ : G → Multiplicative (ZMod 3)) w) -\n          (Multiplicative.toAdd : Multiplicative (ZMod 3) → ZMod 3) ((χ : G → Multiplicative (ZMod 3)) u)).val"
+    },
+    {
+      "kind": "def",
+      "name": "RubikCubicMaps.threeFaceMatching",
+      "type": "{k : ℕ} → Equiv.Perm (Fin k) → Equiv.Perm (Fin k) → Fin 3 → Equiv.Perm (Fin k)",
+      "value": "fun {k : ℕ} (a b : Equiv.Perm (Fin k)) (x : Fin 3) =>\n  match x with\n  | ⟨0, isLt⟩ => 1\n  | ⟨1, isLt⟩ => a\n  | ⟨2, isLt⟩ => b"
+    },
+    {
+      "equations": [
+        {
+          "name": "RubikCubicMaps.threeFaceNext.eq_1",
+          "statement": "∀ {k : ℕ} (a b : Equiv.Perm (Fin k)),\n  RubikCubicMaps.threeFaceNext a b =\n    {\n      toFun := fun (x : Fin 2 × Fin 3 × Fin k) =>\n        match x with\n        | (s, j, x) => if s = 0 then (1, j + 1, ((RubikCubicMaps.threeFaceMatching a b (j + 1))⁻¹ : Fin k → Fin k) ((RubikCubicMaps.threeFaceMatching a b j : Fin k → Fin k) x)) else (0, j - 1, x),\n      invFun := fun (x : Fin 2 × Fin 3 × Fin k) =>\n        match x with\n        | (s, j, x) => if s = 0 then (1, j + 1, x) else (0, j - 1, ((RubikCubicMaps.threeFaceMatching a b (j - 1))⁻¹ : Fin k → Fin k) ((RubikCubicMaps.threeFaceMatching a b j : Fin k → Fin k) x)),\n      left_inv := ⋯, right_inv := ⋯ }"
+        }
+      ],
+      "kind": "def",
+      "name": "RubikCubicMaps.threeFaceNext",
+      "type": "{k : ℕ} → Equiv.Perm (Fin k) → Equiv.Perm (Fin k) → Equiv.Perm (Fin 2 × Fin 3 × Fin k)",
+      "value": "fun {k : ℕ} (a b : Equiv.Perm (Fin k)) =>\n  {\n    toFun := fun (x : Fin 2 × Fin 3 × Fin k) =>\n      match x with\n      | (s, j, x) =>\n        if s = 0 then\n          (1, j + 1, (RubikCubicMaps.threeFaceMatching a b (j + 1))⁻¹ ((RubikCubicMaps.threeFaceMatching a b j) x))\n        else (0, j - 1, x),\n    invFun := fun (x : Fin 2 × Fin 3 × Fin k) =>\n      match x with\n      | (s, j, x) =>\n        if s = 0 then (1, j + 1, x)\n        else (0, j - 1, (RubikCubicMaps.threeFaceMatching a b (j - 1))⁻¹ ((RubikCubicMaps.threeFaceMatching a b j) x)),\n    left_inv := ⋯, right_inv := ⋯ }",
+      "value_typed": "fun {k : ℕ} (a b : Equiv.Perm (Fin k)) =>\n  {\n    toFun := fun (x : Fin 2 × Fin 3 × Fin k) =>\n      match x with\n      | (s, j, x) =>\n        if s = 0 then\n          (1, j + 1,\n            ((RubikCubicMaps.threeFaceMatching a b (j + 1))⁻¹ : Fin k → Fin k)\n              ((RubikCubicMaps.threeFaceMatching a b j : Fin k → Fin k) x))\n        else (0, j - 1, x),\n    invFun := fun (x : Fin 2 × Fin 3 × Fin k) =>\n      match x with\n      | (s, j, x) =>\n        if s = 0 then (1, j + 1, x)\n        else\n          (0, j - 1,\n            ((RubikCubicMaps.threeFaceMatching a b (j - 1))⁻¹ : Fin k → Fin k)\n              ((RubikCubicMaps.threeFaceMatching a b j : Fin k → Fin k) x)),\n    left_inv := ⋯, right_inv := ⋯ }"
+    },
+    {
+      "equations": [
+        {
+          "name": "RubikCubicMaps.threeFaceRev.eq_1",
+          "statement": "∀ (k : ℕ),\n  RubikCubicMaps.threeFaceRev k =\n    {\n      toFun := fun (x : Fin 2 × Fin 3 × Fin k) =>\n        match x with\n        | (s, j, x) => (1 - s, j, x),\n      invFun := fun (x : Fin 2 × Fin 3 × Fin k) =>\n        match x with\n        | (s, j, x) => (1 - s, j, x),\n      left_inv := ⋯, right_inv := ⋯ }"
+        }
+      ],
+      "kind": "def",
+      "name": "RubikCubicMaps.threeFaceRev",
+      "type": "(k : ℕ) → Equiv.Perm (Fin 2 × Fin 3 × Fin k)",
+      "value": "fun (k : ℕ) =>\n  {\n    toFun := fun (x : Fin 2 × Fin 3 × Fin k) =>\n      match x with\n      | (s, j, x) => (1 - s, j, x),\n    invFun := fun (x : Fin 2 × Fin 3 × Fin k) =>\n      match x with\n      | (s, j, x) => (1 - s, j, x),\n    left_inv := ⋯, right_inv := ⋯ }"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "RubikCubicMaps.FirstLawOfCubology",
+      "details": [
+        "Nat.card"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "RubikCubicMaps.FirstLawOfCubology",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "RubikCubicMaps.IsMapCovering",
+      "details": [
+        "Nat.card"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "RubikCubicMaps.ThreeFaceAllowed",
+      "details": [
+        "HSub.hSub at Fin"
+      ],
+      "kind": "truncating_sub"
+    },
+    {
+      "declaration": "RubikCubicMaps.disproof_first_law_of_cubology",
+      "details": [
+        "Nat.card"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "RubikCubicMaps.disproof_first_law_of_cubology",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "RubikCubicMaps.faceClassParitySubgroup",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at Equiv.Perm"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "RubikCubicMaps.faceClassParitySubgroup",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "RubikCubicMaps.mobiusFn",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at ZMod"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "RubikCubicMaps.permAct",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at Equiv.Perm"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "RubikCubicMaps.permActFull",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at Equiv.Perm"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "RubikCubicMaps.theorem_A_four_or_more_faces",
+      "details": [
+        "Nat.card"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "RubikCubicMaps.theorem_A_four_or_more_faces",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "RubikCubicMaps.theorem_B_extrema",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat",
+        "Inv.inv",
+        "Inv.inv at Equiv.Perm"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "RubikCubicMaps.theorem_B_extrema",
+      "details": [
+        "Nat.card"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "RubikCubicMaps.theorem_B_three_faces",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at Equiv.Perm"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "RubikCubicMaps.theorem_B_three_faces",
+      "details": [
+        "Nat.card"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "RubikCubicMaps.threeFaceCornerEquiv",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at Equiv.Perm"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "RubikCubicMaps.threeFaceCornerEquiv",
+      "details": [
+        "HSub.hSub at Fin"
+      ],
+      "kind": "truncating_sub"
+    },
+    {
+      "declaration": "RubikCubicMaps.threeFaceNext",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at Equiv.Perm"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "RubikCubicMaps.threeFaceNext",
+      "details": [
+        "HSub.hSub at Fin"
+      ],
+      "kind": "truncating_sub"
+    },
+    {
+      "declaration": "RubikCubicMaps.threeFaceRev",
+      "details": [
+        "HSub.hSub at Fin"
+      ],
+      "kind": "truncating_sub"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "RubikCubicMaps.disproof_first_law_of_cubology",
+      "statement": "(∃ (N : ℕ) (M : RubikCubicMaps.OrientedCubicMap (Fin N)), Nat.card M.Face = 3 ∧ ¬Nonempty (↥M.H₁ ≃* (Fin (Nat.card M.Edge - 1) → Multiplicative (ZMod 2))) ∧ ¬Nonempty (↥M.H₂ ≃* ↥(alternatingGroup M.Edge)) ∧ ¬Nonempty (↥M.H₃ ≃* (Fin (Nat.card M.Vertex - 1) → Multiplicative (ZMod 3))) ∧ ¬Nonempty (↥M.R_V ≃* ↥(alternatingGroup M.Vertex)) ∧ ¬Nonempty (↥M.R_V ≃* Equiv.Perm M.Vertex) ∧ ¬RubikCubicMaps.FirstLawOfCubology M) ∧ ∃ (N : ℕ) (M : RubikCubicMaps.OrientedCubicMap (Fin N)), 4 ≤ Nat.card M.Face ∧ ¬Nonempty (↥M.H₁ ≃* (Fin (Nat.card M.Edge - 1) → Multiplicative (ZMod 2))) ∧ ¬Nonempty (↥M.H₂ ≃* ↥(alternatingGroup M.Edge)) ∧ ¬Nonempty (↥M.H₃ ≃* (Fin (Nat.card M.Vertex - 1) → Multiplicative (ZMod 3))) ∧ ¬Nonempty (↥M.R_V ≃* ↥(alternatingGroup M.Vertex)) ∧ ¬Nonempty (↥M.R_V ≃* Equiv.Perm M.Vertex) ∧ ¬RubikCubicMaps.FirstLawOfCubology M",
+      "statement_sha256": "ee042825a76589f99647c81c389dda5cc189cc97fd5b100060ae17b9a59551a9"
+    },
+    {
+      "name": "RubikCubicMaps.theorem_A_four_or_more_faces",
+      "statement": "RubikCubicMaps.JonesCycleTheorem →\n  ∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D),\n    4 ≤ Nat.card M.Face →\n      ∃ (nDarts : ℕ) (d : ℕ) (Q : RubikCubicMaps.OrientedCubicMap (Fin nDarts)) (π : D → Fin nDarts) (eC : D ≃ Q.Vertex × Fin d × ZMod 3) (eS : D ≃ Q.Edge × Fin d × ZMod 2) (hEdge : Fin nDarts → Equiv.Perm (Fin d)) (T_sub : Finset (Fin nDarts)),\n        RubikCubicMaps.IsMapCovering M Q π d ∧\n          (∀ (n' d' : ℕ) (Q' : RubikCubicMaps.OrientedCubicMap (Fin n')) (π' : Fin nDarts → Fin n'), RubikCubicMaps.IsMapCovering Q Q' π' d' → d' = 1) ∧\n            RubikCubicMaps.IsCompatibleCoords M Q π d eC eS ∧\n              (∀ (x : D), (eS x).2.1 = (hEdge (π x)) (eC x).2.1) ∧\n                (RubikCubicMaps.subdividedSubgraph Q T_sub).Connected ∧\n                  T_sub.card + 1 = Nat.card Q.Vertex + Nat.card Q.Edge ∧\n                    (∀ q ∈ T_sub, hEdge q = 1) ∧\n                      4 ≤ Nat.card Q.Vertex ∧\n                        Nat.card M.Vertex = d * Nat.card Q.Vertex ∧\n                          Nat.card M.Edge = d * Nat.card Q.Edge ∧\n                            let G := Subgroup.closure (Set.range hEdge);\n                            have T := RubikCubicMaps.faceClassParitySubgroup Q hEdge;\n                            (∀ (g : Equiv.Perm D × Equiv.Perm D), g ∈ M.rubikGroup ↔ ∃ (σ : Equiv.Perm Q.Vertex) (τ : Equiv.Perm Q.Edge) (x : Q.Vertex → ↥G) (y : Q.Edge → ↥G) (cc : Q.Vertex → ZMod 3) (bb : Q.Edge → ZMod 2), (∀ (i : Q.Vertex) (u : Fin d) (z : ZMod 3), eC (g.1 (eC.symm (i, u, z))) = (σ i, ↑(x i) u, z + cc i)) ∧ (∀ (j : Q.Edge) (u : Fin d) (w : ZMod 2), eS (g.2 (eS.symm (j, u, w))) = (τ j, ↑(y j) u, w + bb j)) ∧ ∑ i : Q.Vertex, cc i = 0 ∧ ∑ j : Q.Edge, bb j = 0 ∧ Equiv.Perm.sign σ = Equiv.Perm.sign τ ∧ ∏ i : Q.Vertex, Abelianization.of (x i) = ∏ j : Q.Edge, Abelianization.of (y j) ∧ (∏ i : Q.Vertex, Abelianization.of (x i), RubikCubicMaps.signMod2 σ) ∈ T) ∧ Nonempty (↥M.H₁ ≃* ↥(RubikCubicMaps.ZeroSum Q.Edge 2)) ∧ Nonempty (↥M.H₂ ≃* ↥(RubikCubicMaps.AbelianizationZeroSum Q.Edge ↥G) ⋊[RubikCubicMaps.permAct Q.Edge ↥G] ↥(alternatingGroup Q.Edge)) ∧ Nonempty (↥M.H₃ ≃* ↥(RubikCubicMaps.ZeroSum Q.Vertex 3)) ∧ 2 * Nat.card (Abelianization ↥G) ∣ (Nat.card Q.Vertex).factorial * Nat.card ↥G ^ Nat.card Q.Vertex * Nat.card ↥T ∧ Nat.card ↥M.R_V * (2 * Nat.card (Abelianization ↥G)) = (Nat.card Q.Vertex).factorial * Nat.card ↥G ^ Nat.card Q.Vertex * Nat.card ↥T ∧ 4 * Nat.card (Abelianization ↥G) ^ 2 ∣ (Nat.card Q.Vertex).factorial * (Nat.card Q.Edge).factorial * Nat.card ↥G ^ (Nat.card Q.Vertex + Nat.card Q.Edge) ∧ Nat.card ↥M.rubikGroup * (4 * Nat.card (Abelianization ↥G) ^ 2) = 2 ^ (Nat.card Q.Edge - 1) * 3 ^ (Nat.card Q.Vertex - 1) * (Nat.card Q.Vertex).factorial * (Nat.card Q.Edge).factorial * Nat.card ↥G ^ (Nat.card Q.Vertex + Nat.card Q.Edge) * Nat.card ↥T",
+      "statement_sha256": "4ca89b1afb4acf9da4b703a6ccf51d297021262acc0430649103b70b7c11de2a",
+      "statement_typed": "RubikCubicMaps.JonesCycleTheorem →\n  ∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D),\n    4 ≤ Nat.card M.Face →\n      ∃ (nDarts : ℕ) (d : ℕ) (Q : RubikCubicMaps.OrientedCubicMap (Fin nDarts)) (π : D → Fin nDarts) (eC : D ≃ Q.Vertex × Fin d × ZMod 3) (eS : D ≃ Q.Edge × Fin d × ZMod 2) (hEdge : Fin nDarts → Equiv.Perm (Fin d)) (T_sub : Finset (Fin nDarts)),\n        RubikCubicMaps.IsMapCovering M Q π d ∧\n          (∀ (n' d' : ℕ) (Q' : RubikCubicMaps.OrientedCubicMap (Fin n')) (π' : Fin nDarts → Fin n'), RubikCubicMaps.IsMapCovering Q Q' π' d' → d' = 1) ∧\n            RubikCubicMaps.IsCompatibleCoords M Q π d eC eS ∧\n              (∀ (x : D), ((eS : D → Q.Edge × Fin d × ZMod 2) x).2.1 = (hEdge (π x) : Fin d → Fin d) ((eC : D → Q.Vertex × Fin d × ZMod 3) x).2.1) ∧\n                (RubikCubicMaps.subdividedSubgraph Q T_sub).Connected ∧\n                  T_sub.card + 1 = Nat.card Q.Vertex + Nat.card Q.Edge ∧\n                    (∀ q ∈ T_sub, hEdge q = 1) ∧\n                      4 ≤ Nat.card Q.Vertex ∧\n                        Nat.card M.Vertex = d * Nat.card Q.Vertex ∧\n                          Nat.card M.Edge = d * Nat.card Q.Edge ∧\n                            let G := Subgroup.closure (Set.range hEdge);\n                            have T := RubikCubicMaps.faceClassParitySubgroup Q hEdge;\n                            (∀ (g : Equiv.Perm D × Equiv.Perm D), g ∈ M.rubikGroup ↔ ∃ (σ : Equiv.Perm Q.Vertex) (τ : Equiv.Perm Q.Edge) (x : Q.Vertex → ↥G) (y : Q.Edge → ↥G) (cc : Q.Vertex → ZMod 3) (bb : Q.Edge → ZMod 2), (∀ (i : Q.Vertex) (u : Fin d) (z : ZMod 3), (eC : D → Q.Vertex × Fin d × ZMod 3) ((g.1 : D → D) ((eC.symm : Q.Vertex × Fin d × ZMod 3 → D) (i, u, z))) = ((σ : Q.Vertex → Q.Vertex) i, ((↑(x i) : Equiv.Perm (Fin d)) : Fin d → Fin d) u, z + cc i)) ∧ (∀ (j : Q.Edge) (u : Fin d) (w : ZMod 2), (eS : D → Q.Edge × Fin d × ZMod 2) ((g.2 : D → D) ((eS.symm : Q.Edge × Fin d × ZMod 2 → D) (j, u, w))) = ((τ : Q.Edge → Q.Edge) j, ((↑(y j) : Equiv.Perm (Fin d)) : Fin d → Fin d) u, w + bb j)) ∧ ∑ i : Q.Vertex, cc i = 0 ∧ ∑ j : Q.Edge, bb j = 0 ∧ (Equiv.Perm.sign : Equiv.Perm Q.Vertex → ℤˣ) σ = (Equiv.Perm.sign : Equiv.Perm Q.Edge → ℤˣ) τ ∧ ∏ i : Q.Vertex, (Abelianization.of : ↥G → Abelianization ↥G) (x i) = ∏ j : Q.Edge, (Abelianization.of : ↥G → Abelianization ↥G) (y j) ∧ (∏ i : Q.Vertex, (Abelianization.of : ↥G → Abelianization ↥G) (x i), RubikCubicMaps.signMod2 σ) ∈ T) ∧ Nonempty (↥M.H₁ ≃* ↥(RubikCubicMaps.ZeroSum Q.Edge 2)) ∧ Nonempty (↥M.H₂ ≃* ↥(RubikCubicMaps.AbelianizationZeroSum Q.Edge ↥G) ⋊[RubikCubicMaps.permAct Q.Edge ↥G] ↥(alternatingGroup Q.Edge)) ∧ Nonempty (↥M.H₃ ≃* ↥(RubikCubicMaps.ZeroSum Q.Vertex 3)) ∧ 2 * Nat.card (Abelianization ↥G) ∣ (Nat.card Q.Vertex).factorial * Nat.card ↥G ^ Nat.card Q.Vertex * Nat.card ↥T ∧ Nat.card ↥M.R_V * (2 * Nat.card (Abelianization ↥G)) = (Nat.card Q.Vertex).factorial * Nat.card ↥G ^ Nat.card Q.Vertex * Nat.card ↥T ∧ 4 * Nat.card (Abelianization ↥G) ^ 2 ∣ (Nat.card Q.Vertex).factorial * (Nat.card Q.Edge).factorial * Nat.card ↥G ^ (Nat.card Q.Vertex + Nat.card Q.Edge) ∧ Nat.card ↥M.rubikGroup * (4 * Nat.card (Abelianization ↥G) ^ 2) = 2 ^ (Nat.card Q.Edge - 1) * 3 ^ (Nat.card Q.Vertex - 1) * (Nat.card Q.Vertex).factorial * (Nat.card Q.Edge).factorial * Nat.card ↥G ^ (Nat.card Q.Vertex + Nat.card Q.Edge) * Nat.card ↥T"
+    },
+    {
+      "name": "RubikCubicMaps.theorem_B_extrema",
+      "statement": "(∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D), Nat.card M.Face = 3 → Nat.card M.Vertex = 2 → Nat.card ↥M.rubikGroup = 24) ∧\n  (∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D), Nat.card M.Face = 3 → Nat.card M.Vertex = 6 → Nat.card ↥M.rubikGroup = 648) ∧\n    ∀ (k : ℕ),\n      Odd k →\n        5 ≤ k →\n          (∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) (a b : Equiv.Perm (Fin k)) (e : D ≃ Fin 2 × Fin 3 × Fin k),\n              RubikCubicMaps.IsThreeFaceIso M k a b e →\n                RubikCubicMaps.IsFullCycle a →\n                  RubikCubicMaps.IsFullCycle b →\n                    RubikCubicMaps.IsFullCycle (b⁻¹ * a) →\n                      have G := Subgroup.closure {a, b};\n                      have minOrd := if 3 ∣ k then 8 * k ^ 4 else 24 * k ^ 4;\n                      have maxOrd := 24 * (k.factorial / 2) ^ 5;\n                      minOrd ≤ Nat.card ↥M.rubikGroup ∧ (Nat.card ↥M.rubikGroup = minOrd ↔ G = Subgroup.zpowers a) ∧ Nat.card ↥M.rubikGroup ≤ maxOrd ∧ (Nat.card ↥M.rubikGroup = maxOrd ↔ G = alternatingGroup (Fin k))) ∧\n            (∃ (M : RubikCubicMaps.OrientedCubicMap (Fin 2 × Fin 3 × Fin k)), Nat.card M.Face = 3 ∧ Nat.card ↥M.rubikGroup = if 3 ∣ k then 8 * k ^ 4 else 24 * k ^ 4) ∧ ∃ (M : RubikCubicMaps.OrientedCubicMap (Fin 2 × Fin 3 × Fin k)), Nat.card M.Face = 3 ∧ Nat.card ↥M.rubikGroup = 24 * (k.factorial / 2) ^ 5",
+      "statement_sha256": "2dbb45dba018506199227b92f811a1882ed7d802ed9b419cc855e3d3b594e935"
+    },
+    {
+      "name": "RubikCubicMaps.theorem_B_three_faces",
+      "statement": "(∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D),\n    Nat.card M.Face = 3 →\n      ∃ (k : ℕ) (_ : Odd k) (a : Equiv.Perm (Fin k)) (b : Equiv.Perm (Fin k)) (e : D ≃ Fin 2 × Fin 3 × Fin k),\n        RubikCubicMaps.IsFullCycle a ∧\n          RubikCubicMaps.IsFullCycle b ∧\n            RubikCubicMaps.IsFullCycle (b⁻¹ * a) ∧\n              RubikCubicMaps.IsThreeFaceIso M k a b e ∧\n                Nat.card M.Vertex = 2 * k ∧\n                  let G := Subgroup.closure {a, b};\n                  have δ := if ∃ (χ : ↥G →* Multiplicative (ZMod 3)), χ ⟨a, ⋯⟩ = Multiplicative.ofAdd 1 ∧ χ ⟨b, ⋯⟩ = Multiplicative.ofAdd (-1) then 1 else 3;\n                  (∀ (g : Equiv.Perm D × Equiv.Perm D), g ∈ M.rubikGroup ↔ RubikCubicMaps.ThreeFaceAllowed a b (e.permCongr g.1) (e.permCongr g.2)) ∧ Nonempty (↥M.R_V ≃* (Fin 2 → ↥G) ⋊[RubikCubicMaps.permActFull (Fin 2) ↥G] Equiv.Perm (Fin 2)) ∧ Nonempty (↥M.H₁ ≃* ↥(RubikCubicMaps.ZeroSum (Fin 3) 2)) ∧ Nonempty (↥M.H₂ ≃* ↥(RubikCubicMaps.AbelianizationZeroSum (Fin 3) ↥G)) ∧ Nonempty (↥M.H₃ ≃* Multiplicative (ZMod δ)) ∧ Nat.card (Abelianization ↥G) ∣ Nat.card ↥G ^ 5 ∧ Nat.card ↥M.rubikGroup * Nat.card (Abelianization ↥G) = 8 * δ * Nat.card ↥G ^ 5) ∧\n  ∀ (k : ℕ), Odd k → ∀ (a b : Equiv.Perm (Fin k)), RubikCubicMaps.IsFullCycle a → RubikCubicMaps.IsFullCycle b → RubikCubicMaps.IsFullCycle (b⁻¹ * a) → ∃ (M : RubikCubicMaps.OrientedCubicMap (Fin 2 × Fin 3 × Fin k)), M.rev = RubikCubicMaps.threeFaceRev k ∧ M.faceNext = RubikCubicMaps.threeFaceNext a b ∧ Nat.card M.Face = 3",
+      "statement_sha256": "8ee2f855b4efeba8da94146f43eb372e381999bdac8ce1297973b036b6f6613c",
+      "statement_typed": "(∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D),\n    Nat.card M.Face = 3 →\n      ∃ (k : ℕ) (_ : Odd k) (a : Equiv.Perm (Fin k)) (b : Equiv.Perm (Fin k)) (e : D ≃ Fin 2 × Fin 3 × Fin k),\n        RubikCubicMaps.IsFullCycle a ∧\n          RubikCubicMaps.IsFullCycle b ∧\n            RubikCubicMaps.IsFullCycle (b⁻¹ * a) ∧\n              RubikCubicMaps.IsThreeFaceIso M k a b e ∧\n                Nat.card M.Vertex = 2 * k ∧\n                  let G := Subgroup.closure {a, b};\n                  have δ := if ∃ (χ : ↥G →* Multiplicative (ZMod 3)), (χ : ↥G → Multiplicative (ZMod 3)) ⟨a, ⋯⟩ = (Multiplicative.ofAdd : ZMod 3 → Multiplicative (ZMod 3)) 1 ∧ (χ : ↥G → Multiplicative (ZMod 3)) ⟨b, ⋯⟩ = (Multiplicative.ofAdd : ZMod 3 → Multiplicative (ZMod 3)) (-1) then 1 else 3;\n                  (∀ (g : Equiv.Perm D × Equiv.Perm D), g ∈ M.rubikGroup ↔ RubikCubicMaps.ThreeFaceAllowed a b ((e.permCongr : Equiv.Perm D → Equiv.Perm (Fin 2 × Fin 3 × Fin k)) g.1) ((e.permCongr : Equiv.Perm D → Equiv.Perm (Fin 2 × Fin 3 × Fin k)) g.2)) ∧ Nonempty (↥M.R_V ≃* (Fin 2 → ↥G) ⋊[RubikCubicMaps.permActFull (Fin 2) ↥G] Equiv.Perm (Fin 2)) ∧ Nonempty (↥M.H₁ ≃* ↥(RubikCubicMaps.ZeroSum (Fin 3) 2)) ∧ Nonempty (↥M.H₂ ≃* ↥(RubikCubicMaps.AbelianizationZeroSum (Fin 3) ↥G)) ∧ Nonempty (↥M.H₃ ≃* Multiplicative (ZMod δ)) ∧ Nat.card (Abelianization ↥G) ∣ Nat.card ↥G ^ 5 ∧ Nat.card ↥M.rubikGroup * Nat.card (Abelianization ↥G) = 8 * δ * Nat.card ↥G ^ 5) ∧\n  ∀ (k : ℕ), Odd k → ∀ (a b : Equiv.Perm (Fin k)), RubikCubicMaps.IsFullCycle a → RubikCubicMaps.IsFullCycle b → RubikCubicMaps.IsFullCycle (b⁻¹ * a) → ∃ (M : RubikCubicMaps.OrientedCubicMap (Fin 2 × Fin 3 × Fin k)), M.rev = RubikCubicMaps.threeFaceRev k ∧ M.faceNext = RubikCubicMaps.threeFaceNext a b ∧ Nat.card M.Face = 3"
+    }
+  ]
+}
