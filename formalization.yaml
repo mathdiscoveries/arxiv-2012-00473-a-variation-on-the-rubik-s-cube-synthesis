@@ -18,12 +18,12 @@ sources:
   - title: "Exact Rubik groups of oriented cubic maps with simple face boundaries"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/arxiv-2012-00473-a-variation-on-the-rubik-s-cube-synthesis"
+    id: "https://doi.org/10.5281/zenodo.25544242"
     type: paper
-    location: "https://mathdiscoveries.org/results/arxiv-2012-00473-a-variation-on-the-rubik-s-cube-synthesis"
+    location: "https://doi.org/10.5281/zenodo.25544242"
     relationship: formalizes
     author_endorsement: participated
-    note: "Companion research destination formalizing all 4 compared theorems (C1-C4): unconditional disproof of Dutour Sikirić's Conjecture 1 for f = 3 and f >= 4 (C1), unconditional three-face classification Theorem B (C2), unconditional sharp three-face extrema for k = 1, 3 and all odd k >= 5 (C3), and exact classification Theorem A for f >= 4 parameterized only by G. A. Jones's atomic cycle-group classification (C4). Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "Companion research destination formalizing all 4 compared theorems (C1-C4): unconditional disproof of Dutour Sikirić's Conjecture 1 for f = 3 and f >= 4 (C1), unconditional three-face classification Theorem B (C2), unconditional sharp three-face extrema for k = 1, 3 and all odd k >= 5 (C3), and exact classification Theorem A for f >= 4 parameterized only by G. A. Jones's atomic cycle-group classification (C4). Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/arxiv-2012-00473-a-variation-on-the-rubik-s-cube-synthesis."
   - title: "A variation on the Rubik's cube"
     authors:
       - "Mathieu Dutour Sikirić"
