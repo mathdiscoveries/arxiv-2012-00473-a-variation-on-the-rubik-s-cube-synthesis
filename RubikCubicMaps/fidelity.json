@@ -11,7 +11,7 @@
     "specification_definitions": 54,
     "compared_theorems": 4,
     "supporting": 366,
-    "note": "axiom_reports counts all 370 explicitly listed #print axioms queries in RubikCubicMaps/Verify.lean covering the full public import closure of RubikCubicMaps (4 compared theorems plus 366 supporting theorems/lemmas), excluding Mathlib and Sanity."
+    "note": "axiom_reports counts the 370 explicitly listed theorem and lemma #print axioms queries in RubikCubicMaps/Verify.lean, comprising 4 compared theorems and 366 supporting results (excluding Mathlib, Sanity, and non-Prop definitions/structures such as OrientedCubicMap and ZeroSum)."
   },
   "open_problems": [],
   "external_hypotheses": [

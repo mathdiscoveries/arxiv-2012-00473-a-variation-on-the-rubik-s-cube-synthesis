@@ -95,16 +95,16 @@
     },
     {
       "path": "RubikCubicMaps/fidelity.json",
-      "source_sha256": "8a1088ea726e19494092cf0d251fb7da1bbff0c1a9c3f5d9283e305e44012751",
+      "source_sha256": "5dc9231656cbd5d271910b0ad5b8ccfd64c8d2f6c0b62499a58a1654ceb43199",
       "source_lines": 836,
-      "reader_sha256": "1940ca78aa8a112895b0ba8c77c27231ce4d4b71e918fc713a8d65ecedfc97c3",
+      "reader_sha256": "29fa2e96aa8801bc12d602559c14171fc69a63c65d06b027b787b3279dd99968",
       "reader_lines": 810,
       "summary": "standalone reader metadata export; shipped source digests recomputed; reader prose normalized"
     },
     {
       "path": "RubikCubicMaps/receipt.json",
-      "source_sha256": "a75c1260b2d1c656382e6a54b6e3e64baf185deb9ba4a8330d58aa68286a0ed5",
-      "source_lines": 5638,
+      "source_sha256": "32e664b0328cf49c583900cd3f31abda6ac22ff091598ca6d05cdee27bedbab9",
+      "source_lines": 5640,
       "reader_sha256": "c517987ebbf8ecefd4b0f174782f829d20305279687f86298495c7514d1faafb",
       "reader_lines": 5127,
       "summary": "standalone reader metadata export"
