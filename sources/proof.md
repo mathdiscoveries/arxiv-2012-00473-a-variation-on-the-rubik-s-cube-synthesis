@@ -174,4 +174,4 @@ Multiplying a full cycle on the left by a three-cycle whose entries occur in tha
 
 Finally \(G\) contains \(t\) and all its translates, whose supports form a connected family of triples since they include every consecutive pair. Three-cycles on connected triples generate the alternating group on their union. To see this, grow the union one meeting triple at a time. From the alternating group on at least three old letters, a triple with two old letters generates all triples using the new one by conjugation and inversion (the old group is transitive on unordered pairs). For a triple with only one old letter, conjugate to replace that letter by another old one. Multiplying one cycle by the other's inverse gives a triple on two old letters and one new one, reducing twice to the previous case. This proves the construction and the extrema.
 
-The finite tests in the accompanying script check examples of both formulas directly. The general argument uses no enumeration of possible monodromy groups.
+The general argument uses no enumeration of possible monodromy groups.
