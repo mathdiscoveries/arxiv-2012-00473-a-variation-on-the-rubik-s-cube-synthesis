@@ -1,0 +1,5638 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "three_face_k1_b0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "three_face_k3_b0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "three_face_k5_b0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "three_face_k5_b1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "three_face_k5_b2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "three_face_k5_b3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "three_face_k5_b4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "three_face_k5_b5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "three_face_k5_b6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "three_face_k5_b7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "census_k1_k3_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "three_face_extra_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "three_face_extra_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "three_face_extra_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "tetra_c1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "tetra_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "tetra_c3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "s4_monodromy_order",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "tetra_s4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "prism3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "digon_base",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "digon_linked_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "torus_d8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cube_exact_match",
+      "ok": true
+    },
+    {
+      "detail": "16 classes",
+      "name": "direct_map_classes_16",
+      "ok": true
+    },
+    {
+      "detail": "class sizes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 3, 5]",
+      "name": "direct_map_class_sizes",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_classes_le_presentations",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "three_face_k1_classes_le_presentations",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "three_face_k3_classes_le_presentations",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "three_face_k5_classes_le_presentations",
+      "ok": true
+    },
+    {
+      "detail": "classes {1: 1, 3: 1, 5: 2}",
+      "name": "census_classes_k1_k3_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_b_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_ba_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_alt_order_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_b_k7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_ba_k7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_alt_order_k7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_b_k9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_ba_k9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_alt_order_k9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_b_k11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_ba_k11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_alt_order_k11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_b_k13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_ba_k13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_b_k15",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_ba_k15",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_b_k17",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_ba_k17",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_b_k19",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_ba_k19",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_b_k21",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_ba_k21",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_b_k23",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_ba_k23",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_b_k25",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_ba_k25",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_b_k27",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_ba_k27",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_b_k29",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_ba_k29",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_b_k31",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_ba_k31",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_b_k33",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_ba_k33",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_b_k35",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_ba_k35",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_b_k37",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_ba_k37",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_b_k39",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_ba_k39",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_b_k41",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_ba_k41",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_b_k43",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_ba_k43",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_b_k45",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_ba_k45",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_b_k47",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_ba_k47",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_b_k49",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_ba_k49",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_b_k51",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_ba_k51",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_b_k53",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_ba_k53",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_b_k55",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_ba_k55",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_b_k57",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_ba_k57",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_b_k59",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_ba_k59",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_b_k61",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_ba_k61",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_b_k63",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_ba_k63",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_b_k65",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_ba_k65",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_b_k67",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_ba_k67",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_b_k69",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_ba_k69",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_b_k71",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_ba_k71",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_b_k73",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_ba_k73",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_b_k75",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_ba_k75",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_b_k77",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_ba_k77",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_b_k79",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_ba_k79",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_b_k81",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_ba_k81",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_b_k83",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_ba_k83",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_b_k85",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_ba_k85",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_b_k87",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_ba_k87",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_b_k89",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_ba_k89",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_b_k91",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_ba_k91",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_b_k93",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_ba_k93",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_b_k95",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_ba_k95",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_b_k97",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_ba_k97",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_b_k99",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_ba_k99",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_b_k101",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycle_ba_k101",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f4_d2_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f4_d2_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f4_d2_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f4_d2_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f4_d3_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f4_d3_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f4_d3_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f4_d3_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f4_d4_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f4_d4_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f4_d4_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f4_d4_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f4_d5_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f4_d5_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f4_d5_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f4_d5_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f4_d6_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f4_d6_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f4_d6_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f4_d6_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f4_d7_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f4_d7_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f4_d7_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f4_d7_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f4_d8_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f4_d8_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f4_d8_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f4_d8_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f4_d9_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f4_d9_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f4_d9_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f4_d9_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f4_d10_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f4_d10_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f4_d10_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f4_d10_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f4_d11_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f4_d11_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f4_d11_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f4_d11_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f5_d2_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f5_d2_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f5_d2_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f5_d2_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f5_d3_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f5_d3_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f5_d3_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f5_d3_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f5_d4_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f5_d4_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f5_d4_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f5_d4_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f5_d5_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f5_d5_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f5_d5_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f5_d5_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f5_d6_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f5_d6_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f5_d6_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f5_d6_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f5_d7_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f5_d7_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f5_d7_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f5_d7_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f5_d8_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f5_d8_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f5_d8_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f5_d8_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f5_d9_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f5_d9_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f5_d9_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f5_d9_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f5_d10_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f5_d10_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f5_d10_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f5_d10_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f5_d11_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f5_d11_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f5_d11_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f5_d11_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f6_d2_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f6_d2_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f6_d2_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f6_d2_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f6_d3_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f6_d3_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f6_d3_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f6_d3_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f6_d4_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f6_d4_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f6_d4_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f6_d4_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f6_d5_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f6_d5_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f6_d5_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f6_d5_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f6_d6_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f6_d6_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f6_d6_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f6_d6_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f6_d7_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f6_d7_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f6_d7_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f6_d7_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f6_d8_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f6_d8_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f6_d8_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f6_d8_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f6_d9_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f6_d9_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f6_d9_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f6_d9_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f6_d10_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f6_d10_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f6_d10_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f6_d10_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f6_d11_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f6_d11_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f6_d11_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f6_d11_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f7_d2_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f7_d2_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f7_d2_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f7_d2_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f7_d3_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f7_d3_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f7_d3_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f7_d3_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f7_d4_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f7_d4_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f7_d4_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f7_d4_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f7_d5_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f7_d5_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f7_d5_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f7_d5_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f7_d6_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f7_d6_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f7_d6_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f7_d6_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f7_d7_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f7_d7_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f7_d7_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f7_d7_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f7_d8_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f7_d8_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f7_d8_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f7_d8_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f7_d9_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f7_d9_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f7_d9_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f7_d9_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f7_d10_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f7_d10_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f7_d10_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f7_d10_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f7_d11_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f7_d11_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f7_d11_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f7_d11_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f8_d2_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f8_d2_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f8_d2_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f8_d2_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f8_d3_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f8_d3_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f8_d3_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f8_d3_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f8_d4_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f8_d4_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f8_d4_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f8_d4_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f8_d5_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f8_d5_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f8_d5_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f8_d5_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f8_d6_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f8_d6_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f8_d6_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f8_d6_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f8_d7_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f8_d7_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f8_d7_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f8_d7_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f8_d8_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f8_d8_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f8_d8_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f8_d8_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f8_d9_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f8_d9_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f8_d9_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f8_d9_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f8_d10_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f8_d10_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f8_d10_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f8_d10_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f8_d11_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f8_d11_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f8_d11_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f8_d11_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f9_d2_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f9_d2_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f9_d2_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f9_d2_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f9_d3_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f9_d3_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f9_d3_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f9_d3_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f9_d4_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f9_d4_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f9_d4_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f9_d4_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f9_d5_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f9_d5_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f9_d5_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f9_d5_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f9_d6_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f9_d6_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f9_d6_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f9_d6_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f9_d7_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f9_d7_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f9_d7_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f9_d7_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f9_d8_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f9_d8_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f9_d8_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f9_d8_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f9_d9_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f9_d9_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f9_d9_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f9_d9_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f9_d10_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f9_d10_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f9_d10_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f9_d10_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f9_d11_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f9_d11_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f9_d11_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f9_d11_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f10_d2_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f10_d2_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f10_d2_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f10_d2_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f10_d3_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f10_d3_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f10_d3_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f10_d3_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f10_d4_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f10_d4_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f10_d4_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f10_d4_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f10_d5_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f10_d5_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f10_d5_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f10_d5_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f10_d6_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f10_d6_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f10_d6_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f10_d6_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f10_d7_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f10_d7_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f10_d7_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f10_d7_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f10_d8_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f10_d8_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f10_d8_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f10_d8_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f10_d9_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f10_d9_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f10_d9_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f10_d9_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f10_d10_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f10_d10_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f10_d10_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f10_d10_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f10_d11_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f10_d11_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f10_d11_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f10_d11_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f11_d2_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f11_d2_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f11_d2_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f11_d2_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f11_d3_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f11_d3_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f11_d3_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f11_d3_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f11_d4_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f11_d4_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f11_d4_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f11_d4_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f11_d5_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f11_d5_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f11_d5_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f11_d5_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f11_d6_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f11_d6_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f11_d6_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f11_d6_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f11_d7_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f11_d7_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f11_d7_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f11_d7_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f11_d8_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f11_d8_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f11_d8_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f11_d8_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f11_d9_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f11_d9_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f11_d9_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f11_d9_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f11_d10_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f11_d10_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f11_d10_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f11_d10_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f11_d11_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f11_d11_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f11_d11_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f11_d11_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f12_d2_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f12_d2_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f12_d2_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f12_d2_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f12_d3_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f12_d3_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f12_d3_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f12_d3_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f12_d4_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f12_d4_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f12_d4_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f12_d4_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f12_d5_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f12_d5_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f12_d5_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f12_d5_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f12_d6_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f12_d6_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f12_d6_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f12_d6_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f12_d7_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f12_d7_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f12_d7_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f12_d7_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f12_d8_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f12_d8_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f12_d8_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f12_d8_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f12_d9_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f12_d9_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f12_d9_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f12_d9_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f12_d10_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f12_d10_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f12_d10_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f12_d10_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f12_d11_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f12_d11_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f12_d11_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f12_d11_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f13_d2_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f13_d2_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f13_d2_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f13_d2_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f13_d3_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f13_d3_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f13_d3_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f13_d3_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f13_d4_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f13_d4_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f13_d4_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f13_d4_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f13_d5_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f13_d5_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f13_d5_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f13_d5_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f13_d6_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f13_d6_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f13_d6_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f13_d6_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f13_d7_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f13_d7_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f13_d7_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f13_d7_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f13_d8_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f13_d8_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f13_d8_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f13_d8_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f13_d9_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f13_d9_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f13_d9_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f13_d9_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f13_d10_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f13_d10_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f13_d10_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f13_d10_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f13_d11_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f13_d11_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f13_d11_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f13_d11_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f14_d2_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f14_d2_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f14_d2_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f14_d2_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f14_d3_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f14_d3_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f14_d3_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f14_d3_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f14_d4_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f14_d4_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f14_d4_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f14_d4_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f14_d5_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f14_d5_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f14_d5_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f14_d5_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f14_d6_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f14_d6_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f14_d6_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f14_d6_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f14_d7_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f14_d7_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f14_d7_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f14_d7_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f14_d8_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f14_d8_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f14_d8_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f14_d8_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f14_d9_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f14_d9_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f14_d9_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f14_d9_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f14_d10_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f14_d10_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f14_d10_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f14_d10_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f14_d11_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f14_d11_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f14_d11_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f14_d11_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f15_d2_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f15_d2_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f15_d2_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f15_d2_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f15_d3_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f15_d3_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f15_d3_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f15_d3_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f15_d4_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f15_d4_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f15_d4_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f15_d4_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f15_d5_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f15_d5_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f15_d5_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f15_d5_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f15_d6_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f15_d6_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f15_d6_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f15_d6_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f15_d7_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f15_d7_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f15_d7_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f15_d7_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f15_d8_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f15_d8_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f15_d8_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f15_d8_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f15_d9_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f15_d9_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f15_d9_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f15_d9_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f15_d10_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f15_d10_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f15_d10_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f15_d10_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f15_d11_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f15_d11_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f15_d11_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f15_d11_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f16_d2_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f16_d2_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f16_d2_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f16_d2_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f16_d3_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f16_d3_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f16_d3_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f16_d3_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f16_d4_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f16_d4_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f16_d4_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f16_d4_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f16_d5_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f16_d5_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f16_d5_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f16_d5_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f16_d6_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f16_d6_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f16_d6_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f16_d6_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f16_d7_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f16_d7_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f16_d7_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f16_d7_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f16_d8_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f16_d8_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f16_d8_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f16_d8_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f16_d9_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f16_d9_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f16_d9_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f16_d9_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f16_d10_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f16_d10_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f16_d10_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f16_d10_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f16_d11_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f16_d11_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f16_d11_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f16_d11_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f17_d2_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f17_d2_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f17_d2_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f17_d2_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f17_d3_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f17_d3_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f17_d3_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f17_d3_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f17_d4_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f17_d4_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f17_d4_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f17_d4_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f17_d5_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f17_d5_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f17_d5_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f17_d5_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f17_d6_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f17_d6_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f17_d6_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f17_d6_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f17_d7_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f17_d7_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f17_d7_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f17_d7_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f17_d8_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f17_d8_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f17_d8_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f17_d8_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f17_d9_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f17_d9_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f17_d9_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f17_d9_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f17_d10_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f17_d10_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f17_d10_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f17_d10_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f17_d11_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f17_d11_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f17_d11_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f17_d11_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f18_d2_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f18_d2_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f18_d2_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f18_d2_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f18_d3_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f18_d3_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f18_d3_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f18_d3_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f18_d4_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f18_d4_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f18_d4_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f18_d4_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f18_d5_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f18_d5_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f18_d5_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f18_d5_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f18_d6_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f18_d6_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f18_d6_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f18_d6_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f18_d7_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f18_d7_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f18_d7_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f18_d7_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f18_d8_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f18_d8_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f18_d8_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f18_d8_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f18_d9_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f18_d9_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f18_d9_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f18_d9_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f18_d10_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f18_d10_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f18_d10_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f18_d10_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f18_d11_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f18_d11_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f18_d11_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f18_d11_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f19_d2_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f19_d2_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f19_d2_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f19_d2_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f19_d3_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f19_d3_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f19_d3_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f19_d3_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f19_d4_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f19_d4_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f19_d4_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f19_d4_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f19_d5_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f19_d5_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f19_d5_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f19_d5_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f19_d6_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f19_d6_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f19_d6_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f19_d6_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f19_d7_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f19_d7_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f19_d7_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f19_d7_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f19_d8_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f19_d8_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f19_d8_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f19_d8_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f19_d9_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f19_d9_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f19_d9_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f19_d9_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f19_d10_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f19_d10_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f19_d10_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f19_d10_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f19_d11_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f19_d11_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f19_d11_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f19_d11_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f20_d2_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f20_d2_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f20_d2_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f20_d2_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f20_d3_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f20_d3_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f20_d3_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f20_d3_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f20_d4_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f20_d4_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f20_d4_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f20_d4_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f20_d5_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f20_d5_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f20_d5_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f20_d5_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f20_d6_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f20_d6_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f20_d6_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f20_d6_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f20_d7_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f20_d7_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f20_d7_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f20_d7_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f20_d8_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f20_d8_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f20_d8_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f20_d8_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f20_d9_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f20_d9_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f20_d9_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f20_d9_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f20_d10_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f20_d10_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f20_d10_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f20_d10_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f20_d11_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f20_d11_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f20_d11_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f20_d11_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f21_d2_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f21_d2_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f21_d2_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f21_d2_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f21_d3_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f21_d3_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f21_d3_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f21_d3_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f21_d4_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f21_d4_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f21_d4_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f21_d4_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f21_d5_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f21_d5_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f21_d5_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f21_d5_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f21_d6_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f21_d6_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f21_d6_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f21_d6_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f21_d7_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f21_d7_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f21_d7_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f21_d7_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f21_d8_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f21_d8_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f21_d8_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f21_d8_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f21_d9_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f21_d9_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f21_d9_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f21_d9_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f21_d10_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f21_d10_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f21_d10_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f21_d10_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f21_d11_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f21_d11_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f21_d11_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f21_d11_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f22_d2_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f22_d2_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f22_d2_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f22_d2_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f22_d3_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f22_d3_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f22_d3_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f22_d3_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f22_d4_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f22_d4_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f22_d4_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f22_d4_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f22_d5_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f22_d5_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f22_d5_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f22_d5_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f22_d6_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f22_d6_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f22_d6_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f22_d6_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f22_d7_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f22_d7_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f22_d7_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f22_d7_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f22_d8_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f22_d8_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f22_d8_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f22_d8_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f22_d9_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f22_d9_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f22_d9_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f22_d9_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f22_d10_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f22_d10_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f22_d10_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f22_d10_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f22_d11_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f22_d11_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f22_d11_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f22_d11_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f23_d2_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f23_d2_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f23_d2_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f23_d2_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f23_d3_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f23_d3_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f23_d3_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f23_d3_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f23_d4_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f23_d4_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f23_d4_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f23_d4_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f23_d5_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f23_d5_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f23_d5_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f23_d5_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f23_d6_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f23_d6_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f23_d6_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f23_d6_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f23_d7_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f23_d7_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f23_d7_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f23_d7_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f23_d8_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f23_d8_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f23_d8_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f23_d8_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f23_d9_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f23_d9_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f23_d9_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f23_d9_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f23_d10_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f23_d10_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f23_d10_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f23_d10_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f23_d11_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f23_d11_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f23_d11_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f23_d11_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f24_d2_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f24_d2_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f24_d2_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f24_d2_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f24_d3_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f24_d3_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f24_d3_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f24_d3_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f24_d4_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f24_d4_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f24_d4_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f24_d4_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f24_d5_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f24_d5_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f24_d5_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f24_d5_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f24_d6_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f24_d6_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f24_d6_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f24_d6_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f24_d7_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f24_d7_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f24_d7_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f24_d7_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f24_d8_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f24_d8_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f24_d8_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f24_d8_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f24_d9_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f24_d9_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f24_d9_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f24_d9_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f24_d10_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f24_d10_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f24_d10_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f24_d10_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f24_d11_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f24_d11_c0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f24_d11_c-2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_f24_d11_c-4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "prism_typo_dup_28",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "k3_ratio_div",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "tet2_ratio_div",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "tet2_conj_equals_cube",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "box1_k3_ord",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "box1_k3_conj_ord",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "box1_tet2_ord",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "box1_cube_ord",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "box1_witness_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "box1_witness_k7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "box1_witness_k9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "box1_witness_k11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "digon2_matches_tet2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "k5_ext_match",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "k5_max_match",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "k7_to_k9_drop",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_2_3_3_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_6_9_3_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_10_15_3_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_10_15_3_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_4_6_4_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_8_12_4_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_8_12_4_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_12_18_4_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_16_24_4_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "euler_8_12_6_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_k1_min_exact_digits",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_k3_min_exact_digits",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_k5_min_exact_digits",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_k7_min_exact_digits",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_k9_min_exact_digits",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_k11_min_exact_digits",
+      "ok": true
+    },
+    {
+      "detail": "approximate cells ['three_face_extrema:k=3:conj', 'three_face_extrema:k=5:conj', 'three_face_extrema:k=7:conj', 'three_face_extrema:k=9:conj', 'three_face_extrema:k=11:conj']",
+      "name": "approx_cells_only_conj",
+      "ok": true
+    }
+  ],
+  "input_params": [
+    {
+      "key": "extrema_group_max_k",
+      "note": "input_param: maximum odd k with exact Schreier-Sims order |<a,b>| = k!/2 verified",
+      "raw": "11"
+    },
+    {
+      "key": "extrema_max_k",
+      "note": "input_param: maximum odd k checked for A_k cycle condition",
+      "raw": "101"
+    }
+  ],
+  "schema": "paper-numbers-v1",
+  "tables": {
+    "map_comparison": "Theta ($f=3, k=1$, sphere) & $(2,3,3)$ & $k=1, G=1, \\delta=3$ & $2$ & $3$ & $1$ & $4$ & Fails (ii) \\\\\nTorus $3$-face ($k=3$) & $(6,9,3)$ & $k=3, G=C_3, \\delta=1$ & $18$ & $1$ & $9$ & $4$ & Fails (i), (ii), (iii), (iv) \\\\\nGenus-$2$ $3$-face min ($k=5$) & $(10,15,3)$ & $k=5, G=C_5, \\delta=3$ & $50$ & $3$ & $25$ & $4$ & Fails (i), (ii), (iii), (iv) \\\\\nGenus-$2$ $3$-face max ($k=5$) & $(10,15,3)$ & $k=5, G=A_5, \\delta=3$ & $7200$ & $3$ & $216{,}000$ & $4$ & Fails (i), (ii), (iii), (iv) \\\\\nTetrahedron ($f=4$, sphere) & $(4,6,4)$ & $d=1, G=1, |T|=1$ & $12$ & $27$ & $360$ & $32$ & Matches Conj.~1 \\\\\nTetrahedron $C_2$ cover (torus) & $(8,12,4)$ & $d=2, G=C_2, |T|=2$ & $192$ & $27$ & $11{,}520$ & $32$ & Fails (i), (ii), (iii), (iv) \\\\\nDigon--square $C_2$ cover (torus) & $(8,12,4)$ & $d=2, G=C_2, |T|=2$ & $192$ & $27$ & $11{,}520$ & $32$ & Fails (i), (ii), (iii), (iv) \\\\\nTetrahedron $C_3$ cover ($g=2$) & $(12,18,4)$ & $d=3, G=C_3, |T|=3$ & $972$ & $27$ & $87{,}480$ & $32$ & Fails (i), (ii), (iii), (iv) \\\\\nTetrahedron $S_4$ cover ($g=3$) & $(16,24,4)$ & $d=4, G=S_4, |T|=2$ & $3{,}981{,}312$ & $27$ & $34{,}398{,}535{,}680$ & $32$ & Fails (i), (ii), (iii), (iv) \\\\\nCube ($f=6$, sphere) & $(8,12,6)$ & $d=1, G=1, |T|=2$ & $40{,}320$ & $2187$ & $239{,}500{,}800$ & $2048$ & Matches Conj.~1 \\\\",
+    "three_face_extrema": "$1$ & $2$ & $0$ & $3$ & $24$ & $24$ & $72$ \\\\\n$3$ & $6$ & $1$ & $1$ & $648$ & $648$ & $\\approx 8.127\\times 10^{12}$ \\\\\n$5$ & $10$ & $2$ & $3$ & $15{,}000$ & $18{,}662{,}400{,}000$ & $\\approx 7.651\\times 10^{26}$ \\\\\n$7$ & $14$ & $3$ & $3$ & $57{,}624$ & $24\\cdot(7!/2)^5$ & $\\approx 3.723\\times 10^{42}$ \\\\\n$9$ & $18$ & $4$ & $1$ & $52{,}488$ & $24\\cdot(9!/2)^5$ & $\\approx 3.021\\times 10^{59}$ \\\\\n$11$ & $22$ & $5$ & $3$ & $351{,}384$ & $24\\cdot(11!/2)^5$ & $\\approx 2.192\\times 10^{77}$ \\\\"
+  },
+  "values": {
+    "approx_cell_count": {
+      "auxiliary": true,
+      "key": "approx_cell_count",
+      "note": "Table cells marked \\approx: three_face_extrema:k=3:conj, three_face_extrema:k=5:conj, three_face_extrema:k=7:conj, three_face_extrema:k=9:conj, three_face_extrema:k=11:conj",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "approx_sig_figs": {
+      "auxiliary": false,
+      "key": "approx_sig_figs",
+      "note": "Significant figures of table cells marked \\approx (rounded half up); numbers.json holds the exact integers",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "cube_ord": {
+      "auxiliary": false,
+      "key": "cube_ord",
+      "note": "Exact |R| for classical 3x3x3 Rubik cube",
+      "ratio": null,
+      "raw": "43252003274489856000",
+      "tex": "43{,}252{,}003{,}274{,}489{,}856{,}000",
+      "word": null
+    },
+    "digon2_h1": {
+      "auxiliary": false,
+      "key": "digon2_h1",
+      "note": "|H_1| for linked-parity digon-square C_2 cover",
+      "ratio": null,
+      "raw": "32",
+      "tex": "32",
+      "word": "thirty-two"
+    },
+    "digon2_h2": {
+      "auxiliary": false,
+      "key": "digon2_h2",
+      "note": "|H_2| for linked-parity digon-square C_2 cover",
+      "ratio": null,
+      "raw": "11520",
+      "tex": "11{,}520",
+      "word": "eleven thousand five hundred twenty"
+    },
+    "digon2_h3": {
+      "auxiliary": false,
+      "key": "digon2_h3",
+      "note": "|H_3| for linked-parity digon-square C_2 cover",
+      "ratio": null,
+      "raw": "27",
+      "tex": "27",
+      "word": "twenty-seven"
+    },
+    "digon2_ord": {
+      "auxiliary": false,
+      "key": "digon2_ord",
+      "note": "Exact |R| for linked-parity digon-square C_2 cover",
+      "ratio": null,
+      "raw": "1911029760",
+      "tex": "1{,}911{,}029{,}760",
+      "word": null
+    },
+    "digon2_rv": {
+      "auxiliary": false,
+      "key": "digon2_rv",
+      "note": "|R_V| for linked-parity digon-square C_2 cover",
+      "ratio": null,
+      "raw": "192",
+      "tex": "192",
+      "word": "one hundred ninety-two"
+    },
+    "direct_map_classes": {
+      "auxiliary": false,
+      "key": "direct_map_classes",
+      "note": "Oriented-map isomorphism classes (dart bijections commuting with faceNext and rev) among the verified presentations; class sizes [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 3, 5]",
+      "ratio": null,
+      "raw": "16",
+      "tex": "16",
+      "word": "sixteen"
+    },
+    "direct_maps_checked": {
+      "auxiliary": false,
+      "key": "direct_maps_checked",
+      "note": "Map presentations verified via exact Schreier-Sims permutation groups (not pairwise non-isomorphic)",
+      "ratio": null,
+      "raw": "22",
+      "tex": "22",
+      "word": "twenty-two"
+    },
+    "ext_k11_conj_ord": {
+      "auxiliary": true,
+      "key": "ext_k11_conj_ord",
+      "note": "Exact Conjecture 1 |R| for v=22, e=33 (Table 2, printed rounded)",
+      "ratio": null,
+      "raw": "219244392314383221306437816624343646583146243769278291202453117337600000000000",
+      "tex": "219{,}244{,}392{,}314{,}383{,}221{,}306{,}437{,}816{,}624{,}343{,}646{,}583{,}146{,}243{,}769{,}278{,}291{,}202{,}453{,}117{,}337{,}600{,}000{,}000{,}000",
+      "word": null
+    },
+    "ext_k11_max": {
+      "auxiliary": true,
+      "key": "ext_k11_max",
+      "note": "Sharp maximum |R| = 24 (11!/2)^5 for 3-face k=11 (Table 2, printed factored)",
+      "ratio": null,
+      "raw": "76004595771220204946467061760000000000",
+      "tex": "76{,}004{,}595{,}771{,}220{,}204{,}946{,}467{,}061{,}760{,}000{,}000{,}000",
+      "word": null
+    },
+    "ext_k11_min": {
+      "auxiliary": false,
+      "key": "ext_k11_min",
+      "note": "Sharp minimum |R| for 3-face k=11 (g=5)",
+      "ratio": null,
+      "raw": "351384",
+      "tex": "351{,}384",
+      "word": "three hundred fifty-one thousand three hundred eighty-four"
+    },
+    "ext_k3_conj_ord": {
+      "auxiliary": true,
+      "key": "ext_k3_conj_ord",
+      "note": "Exact Conjecture 1 |R| for v=6, e=9 (Table 2, printed rounded)",
+      "ratio": null,
+      "raw": "8126654054400",
+      "tex": "8{,}126{,}654{,}054{,}400",
+      "word": null
+    },
+    "ext_k5_conj_ord": {
+      "auxiliary": true,
+      "key": "ext_k5_conj_ord",
+      "note": "Exact Conjecture 1 |R| for v=10, e=15 (Table 2, printed rounded)",
+      "ratio": null,
+      "raw": "765145238727035348582400000",
+      "tex": "765{,}145{,}238{,}727{,}035{,}348{,}582{,}400{,}000",
+      "word": null
+    },
+    "ext_k5_max": {
+      "auxiliary": false,
+      "key": "ext_k5_max",
+      "note": "Sharp maximum |R| for 3-face k=5 (g=2)",
+      "ratio": null,
+      "raw": "18662400000",
+      "tex": "18{,}662{,}400{,}000",
+      "word": null
+    },
+    "ext_k5_min": {
+      "auxiliary": false,
+      "key": "ext_k5_min",
+      "note": "Sharp minimum |R| for 3-face k=5 (g=2)",
+      "ratio": null,
+      "raw": "15000",
+      "tex": "15{,}000",
+      "word": "fifteen thousand"
+    },
+    "ext_k7_conj_ord": {
+      "auxiliary": true,
+      "key": "ext_k7_conj_ord",
+      "note": "Exact Conjecture 1 |R| for v=14, e=21 (Table 2, printed rounded)",
+      "ratio": null,
+      "raw": "3723046775691597836843688874865590272000000",
+      "tex": "3{,}723{,}046{,}775{,}691{,}597{,}836{,}843{,}688{,}874{,}865{,}590{,}272{,}000{,}000",
+      "word": null
+    },
+    "ext_k7_max": {
+      "auxiliary": true,
+      "key": "ext_k7_max",
+      "note": "Sharp maximum |R| = 24 (7!/2)^5 for 3-face k=7 (Table 2, printed factored)",
+      "ratio": null,
+      "raw": "2439012048076800000",
+      "tex": "2{,}439{,}012{,}048{,}076{,}800{,}000",
+      "word": null
+    },
+    "ext_k7_min": {
+      "auxiliary": false,
+      "key": "ext_k7_min",
+      "note": "Sharp minimum |R| for 3-face k=7 (g=3)",
+      "ratio": null,
+      "raw": "57624",
+      "tex": "57{,}624",
+      "word": "fifty-seven thousand six hundred twenty-four"
+    },
+    "ext_k9_conj_ord": {
+      "auxiliary": true,
+      "key": "ext_k9_conj_ord",
+      "note": "Exact Conjecture 1 |R| for v=18, e=27 (Table 2, printed rounded)",
+      "ratio": null,
+      "raw": "302089084521418930235418624127504780775838411915264000000000",
+      "tex": "302{,}089{,}084{,}521{,}418{,}930{,}235{,}418{,}624{,}127{,}504{,}780{,}775{,}838{,}411{,}915{,}264{,}000{,}000{,}000",
+      "word": null
+    },
+    "ext_k9_max": {
+      "auxiliary": true,
+      "key": "ext_k9_max",
+      "note": "Sharp maximum |R| = 24 (9!/2)^5 for 3-face k=9 (Table 2, printed factored)",
+      "ratio": null,
+      "raw": "4719287416484232010137600000",
+      "tex": "4{,}719{,}287{,}416{,}484{,}232{,}010{,}137{,}600{,}000",
+      "word": null
+    },
+    "ext_k9_min": {
+      "auxiliary": false,
+      "key": "ext_k9_min",
+      "note": "Sharp minimum |R| for 3-face k=9 (g=4, drops below k=7)",
+      "ratio": null,
+      "raw": "52488",
+      "tex": "52{,}488",
+      "word": "fifty-two thousand four hundred eighty-eight"
+    },
+    "extrema_group_max_k": {
+      "auxiliary": false,
+      "key": "extrema_group_max_k",
+      "note": "input_param: maximum odd k with exact Schreier-Sims order |<a,b>| = k!/2 verified",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": "eleven"
+    },
+    "extrema_max_k": {
+      "auxiliary": false,
+      "key": "extrema_max_k",
+      "note": "input_param: maximum odd k checked for A_k cycle condition",
+      "ratio": null,
+      "raw": "101",
+      "tex": "101",
+      "word": "one hundred one"
+    },
+    "extrema_odd_count": {
+      "auxiliary": false,
+      "key": "extrema_odd_count",
+      "note": "Odd integers k in [5, 101] checked for b = t a^{-1} cycle condition",
+      "ratio": null,
+      "raw": "49",
+      "tex": "49",
+      "word": "forty-nine"
+    },
+    "k3_collapse_factor": {
+      "auxiliary": false,
+      "key": "k3_collapse_factor",
+      "note": "Exact ratio |R_conj|/|R| for k=3 torus map",
+      "ratio": null,
+      "raw": "12541132800",
+      "tex": "12{,}541{,}132{,}800",
+      "word": null
+    },
+    "k3_conj_h1": {
+      "auxiliary": false,
+      "key": "k3_conj_h1",
+      "note": "Conjecture 1 |H_1| for v=6, e=9",
+      "ratio": null,
+      "raw": "256",
+      "tex": "256",
+      "word": "two hundred fifty-six"
+    },
+    "k3_conj_h2": {
+      "auxiliary": false,
+      "key": "k3_conj_h2",
+      "note": "Conjecture 1 |H_2| for v=6, e=9",
+      "ratio": null,
+      "raw": "181440",
+      "tex": "181{,}440",
+      "word": "one hundred eighty-one thousand four hundred forty"
+    },
+    "k3_conj_h3": {
+      "auxiliary": false,
+      "key": "k3_conj_h3",
+      "note": "Conjecture 1 |H_3| for v=6, e=9",
+      "ratio": null,
+      "raw": "243",
+      "tex": "243",
+      "word": "two hundred forty-three"
+    },
+    "k3_conj_ord": {
+      "auxiliary": false,
+      "key": "k3_conj_ord",
+      "note": "Conjecture 1 |R| for v=6, e=9 even-face map",
+      "ratio": null,
+      "raw": "8126654054400",
+      "tex": "8{,}126{,}654{,}054{,}400",
+      "word": null
+    },
+    "k3_conj_rv": {
+      "auxiliary": false,
+      "key": "k3_conj_rv",
+      "note": "Conjecture 1 |R_V| for v=6, e=9 even-face map",
+      "ratio": null,
+      "raw": "720",
+      "tex": "720",
+      "word": "seven hundred twenty"
+    },
+    "k3_h1": {
+      "auxiliary": false,
+      "key": "k3_h1",
+      "note": "|H_1| for 3-face k=3 torus map",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "k3_h2": {
+      "auxiliary": false,
+      "key": "k3_h2",
+      "note": "|H_2| for 3-face k=3 torus map",
+      "ratio": null,
+      "raw": "9",
+      "tex": "9",
+      "word": "nine"
+    },
+    "k3_h3": {
+      "auxiliary": false,
+      "key": "k3_h3",
+      "note": "|H_3| for 3-face k=3 torus map",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "k3_ord": {
+      "auxiliary": false,
+      "key": "k3_ord",
+      "note": "Exact |R| for 3-face k=3 torus map",
+      "ratio": null,
+      "raw": "648",
+      "tex": "648",
+      "word": "six hundred forty-eight"
+    },
+    "k3_rv": {
+      "auxiliary": false,
+      "key": "k3_rv",
+      "note": "|R_V| for 3-face k=3 torus map",
+      "ratio": null,
+      "raw": "18",
+      "tex": "18",
+      "word": "eighteen"
+    },
+    "prism_ord": {
+      "auxiliary": false,
+      "key": "prism_ord",
+      "note": "Exact |R| for triangular prism",
+      "ratio": null,
+      "raw": "8126654054400",
+      "tex": "8{,}126{,}654{,}054{,}400",
+      "word": null
+    },
+    "prism_typo_dup": {
+      "auxiliary": false,
+      "key": "prism_typo_dup",
+      "note": "Repeated label in arXiv:2012.00473v1 Section 3 generator 2",
+      "ratio": null,
+      "raw": "28",
+      "tex": "28",
+      "word": "twenty-eight"
+    },
+    "prism_typo_missing": {
+      "auxiliary": false,
+      "key": "prism_typo_missing",
+      "note": "Omitted label in arXiv:2012.00473v1 Section 3 generator 2",
+      "ratio": null,
+      "raw": "29",
+      "tex": "29",
+      "word": "twenty-nine"
+    },
+    "tet1_ord": {
+      "auxiliary": false,
+      "key": "tet1_ord",
+      "note": "Exact |R| for sphere tetrahedron",
+      "ratio": null,
+      "raw": "3732480",
+      "tex": "3{,}732{,}480",
+      "word": null
+    },
+    "tet2_collapse_factor": {
+      "auxiliary": false,
+      "key": "tet2_collapse_factor",
+      "note": "Exact ratio |R_conj|/|R| for degree-2 tetrahedron cover",
+      "ratio": null,
+      "raw": "22632825600",
+      "tex": "22{,}632{,}825{,}600",
+      "word": null
+    },
+    "tet2_conj_h1": {
+      "auxiliary": false,
+      "key": "tet2_conj_h1",
+      "note": "Conjecture 1 |H_1| for v=8, e=12",
+      "ratio": null,
+      "raw": "2048",
+      "tex": "2048",
+      "word": "two thousand forty-eight"
+    },
+    "tet2_conj_h2": {
+      "auxiliary": false,
+      "key": "tet2_conj_h2",
+      "note": "Conjecture 1 |H_2| for v=8, e=12",
+      "ratio": null,
+      "raw": "239500800",
+      "tex": "239{,}500{,}800",
+      "word": null
+    },
+    "tet2_conj_h3": {
+      "auxiliary": false,
+      "key": "tet2_conj_h3",
+      "note": "Conjecture 1 |H_3| for v=8, e=12",
+      "ratio": null,
+      "raw": "2187",
+      "tex": "2187",
+      "word": "two thousand one hundred eighty-seven"
+    },
+    "tet2_conj_ord": {
+      "auxiliary": false,
+      "key": "tet2_conj_ord",
+      "note": "Conjecture 1 |R| for v=8, e=12 even-face map",
+      "ratio": null,
+      "raw": "43252003274489856000",
+      "tex": "43{,}252{,}003{,}274{,}489{,}856{,}000",
+      "word": null
+    },
+    "tet2_conj_rv": {
+      "auxiliary": false,
+      "key": "tet2_conj_rv",
+      "note": "Conjecture 1 |R_V| for v=8, e=12 even-face map",
+      "ratio": null,
+      "raw": "40320",
+      "tex": "40{,}320",
+      "word": "forty thousand three hundred twenty"
+    },
+    "tet2_h1": {
+      "auxiliary": false,
+      "key": "tet2_h1",
+      "note": "|H_1| for 4-face degree-2 tetrahedron cover",
+      "ratio": null,
+      "raw": "32",
+      "tex": "32",
+      "word": "thirty-two"
+    },
+    "tet2_h2": {
+      "auxiliary": false,
+      "key": "tet2_h2",
+      "note": "|H_2| for 4-face degree-2 tetrahedron cover",
+      "ratio": null,
+      "raw": "11520",
+      "tex": "11{,}520",
+      "word": "eleven thousand five hundred twenty"
+    },
+    "tet2_h3": {
+      "auxiliary": false,
+      "key": "tet2_h3",
+      "note": "|H_3| for 4-face degree-2 tetrahedron cover",
+      "ratio": null,
+      "raw": "27",
+      "tex": "27",
+      "word": "twenty-seven"
+    },
+    "tet2_ord": {
+      "auxiliary": false,
+      "key": "tet2_ord",
+      "note": "Exact |R| for 4-face degree-2 tetrahedron cover",
+      "ratio": null,
+      "raw": "1911029760",
+      "tex": "1{,}911{,}029{,}760",
+      "word": null
+    },
+    "tet2_rv": {
+      "auxiliary": false,
+      "key": "tet2_rv",
+      "note": "|R_V| for 4-face degree-2 tetrahedron cover",
+      "ratio": null,
+      "raw": "192",
+      "tex": "192",
+      "word": "one hundred ninety-two"
+    },
+    "tet3_ord": {
+      "auxiliary": false,
+      "key": "tet3_ord",
+      "note": "Exact |R| for degree-3 tetrahedron cover",
+      "ratio": null,
+      "raw": "73466403840",
+      "tex": "73{,}466{,}403{,}840",
+      "word": null
+    },
+    "tet_s4_h2": {
+      "auxiliary": false,
+      "key": "tet_s4_h2",
+      "note": "|H_2| for S_4 tetrahedron cover",
+      "ratio": null,
+      "raw": "34398535680",
+      "tex": "34{,}398{,}535{,}680",
+      "word": null
+    },
+    "tet_s4_rv": {
+      "auxiliary": false,
+      "key": "tet_s4_rv",
+      "note": "|R_V| for S_4 tetrahedron cover",
+      "ratio": null,
+      "raw": "3981312",
+      "tex": "3{,}981{,}312",
+      "word": null
+    },
+    "theta_conj_ord": {
+      "auxiliary": false,
+      "key": "theta_conj_ord",
+      "note": "Conjecture 1 predicted |R| for theta map",
+      "ratio": null,
+      "raw": "72",
+      "tex": "72",
+      "word": "seventy-two"
+    },
+    "theta_ord": {
+      "auxiliary": false,
+      "key": "theta_ord",
+      "note": "Exact |R| for 3-face k=1 sphere theta map",
+      "ratio": null,
+      "raw": "24",
+      "tex": "24",
+      "word": "twenty-four"
+    },
+    "three_face_k1_classes": {
+      "auxiliary": false,
+      "key": "three_face_k1_classes",
+      "note": "Oriented-map isomorphism classes among the normalized 3-face presentations at k=1",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "three_face_k1_count": {
+      "auxiliary": false,
+      "key": "three_face_k1_count",
+      "note": "Normalized 3-face presentations at k=1",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "three_face_k3_classes": {
+      "auxiliary": false,
+      "key": "three_face_k3_classes",
+      "note": "Oriented-map isomorphism classes among the normalized 3-face presentations at k=3",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "three_face_k3_count": {
+      "auxiliary": false,
+      "key": "three_face_k3_count",
+      "note": "Normalized 3-face presentations at k=3",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "three_face_k5_classes": {
+      "auxiliary": false,
+      "key": "three_face_k5_classes",
+      "note": "Oriented-map isomorphism classes among the normalized 3-face presentations at k=5",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "three_face_k5_count": {
+      "auxiliary": false,
+      "key": "three_face_k5_count",
+      "note": "Normalized 3-face presentations at k=5",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "torus_d8_h2": {
+      "auxiliary": false,
+      "key": "torus_d8_h2",
+      "note": "|H_2| for D_8 truncated torus cover",
+      "ratio": null,
+      "raw": "4114592413463347200",
+      "tex": "4{,}114{,}592{,}413{,}463{,}347{,}200",
+      "word": null
+    },
+    "torus_d8_rv": {
+      "auxiliary": false,
+      "key": "torus_d8_rv",
+      "note": "|R_V| for D_8 truncated torus cover",
+      "ratio": null,
+      "raw": "169114337280",
+      "tex": "169{,}114{,}337{,}280",
+      "word": null
+    }
+  }
+}
