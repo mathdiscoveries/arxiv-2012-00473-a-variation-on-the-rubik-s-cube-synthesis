@@ -4,7 +4,7 @@ These are the programs of the paper, with the files they read and write. The Lea
 
 | Program | What it does | Named in | Time |
 | --- | --- | --- | --- |
-| `paper/compute.py` | Hermetic zero-dependency exact permutation-group verification for cubic maps. | Sections 1, 4, 5, 6, 7 | 20 s |
+| `paper/compute.py` | Hermetic zero-dependency exact permutation-group verification for cubic maps. | Sections 1, 4, 5, 6, 7 | 19 s |
 | `paper/ouropen_emit.py` | Zero-dependency value emitter for hermetic `compute.py` scripts. | not named in the text | used by `compute.py` |
 
 ## What rests on a program
@@ -16,7 +16,7 @@ The paper's list of its claims ties no statement to a program.
 Go to the folder of a program and start it there with `python3`. The programs with a time were run so, in a fresh copy without their recorded output. They ended without an error and gave the recorded text files here again byte for byte.
 They need Python 3 and no other package.
 
-These files belong to the edition 2026-12-25-v4 of the paper.
+These files belong to the edition 2026-12-27-v5 of the paper.
 
 ## Checksums
 
