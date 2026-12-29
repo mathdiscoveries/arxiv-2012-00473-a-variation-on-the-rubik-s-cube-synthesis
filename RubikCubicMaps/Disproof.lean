@@ -381,7 +381,7 @@ def tetCovMap : OrientedCubicMap (Fin 2 × TetDart) where
       · exact ⟨1, Subgroup.one_mem _, h.symm⟩
       · exact ⟨tetCovRot, hrot, h.symm⟩
       · exact ⟨tetCovRot * tetCovRot, Subgroup.mul_mem _ hrot hrot, h.symm⟩
-    -- Reach every vertex (s, u) from d₀ in ≤ 2 rev-steps
+    -- Reach each vertex (s, u) from d₀ using rotations and at most three reversals.
     have hreach_v : ∀ (s : Fin 2) (u : Fin 4), ∃ (d : TetDart) (g : Equiv.Perm (Fin 2 × TetDart)),
         d.1.1 = u ∧ g ∈ H ∧ g d₀ = (s, d) := by
       intro s u

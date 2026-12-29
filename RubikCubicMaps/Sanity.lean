@@ -705,6 +705,16 @@ lemma sanity_firstLawOfCubology_neg :
     norm_num
   omega
 
+/-- The hypotheses of `minimal_quotient_unique` hold for the theta map and its color-refinement
+quotient, taken twice. -/
+lemma sanity_minimal_quotient_unique_hyp_satisfiable :
+    ∃ (n d : ℕ) (Q : OrientedCubicMap (Fin n)) (π : Fin 2 × Fin 3 × Fin 1 → Fin n),
+      IsMapCovering thetaMap Q π d ∧
+      ∀ (n' d' : ℕ) (Q' : OrientedCubicMap (Fin n')) (π' : Fin n → Fin n'),
+        IsMapCovering Q Q' π' d' → d' = 1 := by
+  rcases exists_colorRefinement_quotient thetaMap with ⟨n, d, Q, π, hcov, _, hmin⟩
+  exact ⟨n, d, Q, π, hcov, hmin⟩
+
 /-! ## 6. Hypothesis-Satisfiability Witnesses for Main and Specification Theorems -/
 
 /-- Hypothesis-satisfiability witness for `theorem_A_four_or_more_faces` (modulo the cited

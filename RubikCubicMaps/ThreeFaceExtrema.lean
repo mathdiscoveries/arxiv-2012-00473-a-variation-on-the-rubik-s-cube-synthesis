@@ -712,7 +712,9 @@ private lemma finShift_sq_isFullCycle {k : ℕ} (hk : Odd k) :
 
 /-! ## Main Theorems (Section 9 of Theorem B) -/
 
-/-- Exact Rubik group order `|R| = 24` for any three-face map with `k = 1` (`|V| = 2`). -/
+/-- Specialize the order formula of Theorem B at `k = 1`. In C3 this independently recovers
+the order 24 for the theta map, the `{2,3}` case of Giovanni Luca Marchetti's Proposition 3.5
+in *Rubik's Abstract Polytopes* (arXiv:2502.13518v2). -/
 theorem threeFace_order_k1 (a b : Equiv.Perm (Fin 1)) (R_ord : ℕ)
     (hord : R_ord * Nat.card (Abelianization (Subgroup.closure ({a, b} : Set (Equiv.Perm (Fin 1))))) =
       8 * threeFaceDelta a b * (Nat.card (Subgroup.closure ({a, b} : Set (Equiv.Perm (Fin 1))))) ^ 5) :
@@ -740,7 +742,7 @@ theorem threeFace_order_k1 (a b : Equiv.Perm (Fin 1)) (R_ord : ℕ)
   rw [hG_card, hB_card, hδ] at hord
   omega
 
-/-- Exact Rubik group order `|R| = 648` for any three-face map with `k = 3` (`|V| = 6`). -/
+/-- Evaluate the three-face order formula in the six-vertex case of C3. -/
 theorem threeFace_order_k3 (a b : Equiv.Perm (Fin 3))
     (ha : IsFullCycle a) (hb : IsFullCycle b) (hba : IsFullCycle (b⁻¹ * a)) (R_ord : ℕ)
     (hord : R_ord * Nat.card (Abelianization (Subgroup.closure ({a, b} : Set (Equiv.Perm (Fin 3))))) =
@@ -782,8 +784,8 @@ theorem threeFace_order_k3 (a b : Equiv.Perm (Fin 3))
   rw [hG_card, hB_card, hδ] at hord
   omega
 
-/-- Sharp lower and upper bounds and exact equality characterizations for three-face Rubik group
-orders for every odd `k ≥ 5`. -/
+/-- Derive the bounds and equality criteria in C3 from the three-face order formula.
+The constructions below supply the permutation pairs used to attain the bounds. -/
 theorem threeFace_extrema_bounds {k : ℕ} (hk : Odd k) (hk5 : 5 ≤ k)
     (a b : Equiv.Perm (Fin k)) (ha : IsFullCycle a) (hb : IsFullCycle b)
     (hba : IsFullCycle (b⁻¹ * a)) (R_ord : ℕ)

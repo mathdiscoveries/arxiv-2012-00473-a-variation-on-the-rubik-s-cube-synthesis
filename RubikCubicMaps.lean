@@ -15,4 +15,5 @@ public import RubikCubicMaps.Quotient
 public import RubikCubicMaps.Transport
 public import RubikCubicMaps.LowerCentral
 public import RubikCubicMaps.Separation
+public import RubikCubicMaps.Refinement
 public import RubikCubicMaps.Main

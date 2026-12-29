@@ -17,9 +17,10 @@ open Classical
 
 /-! ## Section 1: Base Joint Position Group and Alternating Group Helpers -/
 
-/-- The joint position group `P ≤ Perm(V(Q)) × Perm(E(Q))` on the base map `Q`:
-`A_n × A_m` if all faces of `Q` have odd length, and the equal-parity subgroup of
-`S_n × S_m` otherwise. -/
+/-- The candidate group of joint vertex and edge permutations on `Q` is `A_n × A_m` if all
+faces have odd length and the equal-parity subgroup of `S_n × S_m` otherwise.
+For a minimal base with at least four faces, `minimal_quotient_joint_image` identifies
+`jointMoveGroup Q` with this group under `JonesCycleTheorem`. -/
 noncomputable def baseJointGroup {DQ : Type} [Fintype DQ] [DecidableEq DQ]
     (Q : OrientedCubicMap DQ) :
     Subgroup (Equiv.Perm Q.Vertex × Equiv.Perm Q.Edge) :=
@@ -77,7 +78,8 @@ lemma perm_apply_inv {α : Type*} (g : Equiv.Perm α) (x : α) : g (g⁻¹ x) = 
 lemma perm_inv_apply {α : Type*} (g : Equiv.Perm α) (x : α) : g⁻¹ (g x) = x :=
   Equiv.symm_apply_apply g x
 
-/-- The 3-cycle `x ↦ y ↦ z ↦ x` written as `swap x y * swap y z`. -/
+/-- The product `swap x y * swap y z` acts as the 3-cycle `x ↦ y ↦ z ↦ x` when
+`x`, `y` and `z` are pairwise distinct. -/
 def permThreeCycle {α : Type*} [DecidableEq α] (x y z : α) : Equiv.Perm α :=
   Equiv.swap x y * Equiv.swap y z
 
@@ -4108,7 +4110,9 @@ private lemma exists_conj_turn_avoid_E2 (h4 : 4 ≤ Nat.card Q.Vertex)
     have hinv : g⁻¹ j₂ = e₂ := by apply g.injective; rw [perm_apply_inv, hg2]
     rw [hinv, he₂, hg2]
 
-/-- Transporting `baseStab Q PV PE` via `permRestrictEquiv` onto `{v // PV v} × {e // PE e}`. -/
+/-- For the even-face case of stabilizer generation, restrict to the vertices satisfying
+`PV` and the edges satisfying `PE`. This lets us apply the normal generation argument
+to the equal-parity subgroup of the product of the two permutation groups. -/
 private lemma baseAvoid_eq_baseStab_of_even_conj (PV : Q.Vertex → Prop) (PE : Q.Edge → Prop)
     (heven : ∃ F : Q.Face, Even (Q.faceLength F))
     (hU2 : 2 ≤ Nat.card { v : Q.Vertex // PV v })
@@ -6115,8 +6119,8 @@ private lemma all_odd_four_exists_dart_between (Q : OrientedCubicMap DQ) (hV4 : 
   · exact ⟨q₁, hv₁, rfl⟩
   · exact ⟨q₂, hv₂, rfl⟩
 
-/-- On the 4-vertex all-triangle map (`K_4`), the abelianized face monodromies generate all of
-`Abelianization td.G` (`H¹(K_4) = 0`). -/
+/-- Use the four triangular face relations on the tetrahedral base to generate the
+abelianized monodromy group from the face products. -/
 private lemma all_odd_four_face_h_generates (hV4 : Nat.card Q.Vertex = 4)
     (hodd : ∀ F : Q.Face, Odd (Q.faceLength F)) :
     Subgroup.closure (Set.range fun F' : Q.Face =>
@@ -7300,8 +7304,9 @@ theorem kAb_mem_range_of_prod_eq_one (h4 : 4 ≤ Nat.card Q.Vertex) (hf4 : 4 ≤
     Prod.ext (mul_one v) (one_mul e)
   exact heq ▸ hmul
 
-/-- On the 4-vertex all-triangle map (`K_4`), multiplying all four face turns yields an element
-of `M.rubikGroup` whose vertex permutation is a 3-cycle and whose abelianized sheet sum is `1`. -/
+/-- For a tetrahedral base, a product of the four corresponding face turns of `M`
+induces a 3-cycle on `Q.Vertex` with trivial abelianized sheet sum. This supplies the
+extra generator needed for the `A₄` factor. -/
 private lemma all_odd_four_four_turns_prod (hVeq4 : Nat.card Q.Vertex = 4)
     (hodd : ∀ F : Q.Face, Odd (Q.faceLength F)) :
     ∃ (v₁ v₂ v₃ : Q.Vertex) (g : M.rubikGroup),

@@ -1,45 +1,69 @@
 {
   "schema": "reader-checksums-v1",
-  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, `dossier_code_sha256` equals the normalized Lean code SHA-256 of the shipped file under the rule above, and matches `receipt.json` `per_file_code_signatures[path].code_sha256` for audited proof-library files listed in that map (specification files such as `Challenge.lean` are not listed in `per_file_code_signatures` and are verified directly by normalizing the shipped file). In verification receipts and fidelity manifests, `sources_sha256` hashes the shipped `.lean` source files, whereas `source_doc_sha256` (when present) hashes the shipped `source_doc` file itself.",
+  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that an earlier audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does. The two digests of such a file belong to two stages. Audited: `dossier_sha256` is the digest at an earlier audit, before the comments were edited. Shipped: `reader_sha256` is the digest in the commit that holds this list, and `per_file_sha256` in `receipt.json`, which was issued again after those edits, gives the same one for each file it lists. The signature of the Lean code, `dossier_code_sha256`, is the same at both stages. `per_file_sha256` in `receipt.json` lists only Lean files; for the other files named here, this list is the source.",
   "files": [
     {
-      "path": ".zenodo.json",
-      "source_sha256": "515c6dfc041dc163b10dcdfae3f1dd74fd82efe3e03ef351867774e0674fa0de",
-      "source_lines": 39,
-      "reader_sha256": "1b7ceeabe78d9575e55a567e021a87ceba1458bebef94d2bda7669c86ea542f6",
-      "reader_lines": 54,
-      "summary": "standalone reader metadata export"
-    },
-    {
-      "path": "README.md",
-      "source_sha256": "9184b70391adeda6a22cad708fe75d7eedd25d609ccbdf8b239a98577efc331e",
-      "source_lines": 57,
-      "reader_sha256": "a28903948eb30cb0e7bbcd4d5b67e5eb529cf65e8d6efa2b45bb15c243ab2e2d",
-      "reader_lines": 62,
-      "summary": "standalone reader metadata export; reader checksum note added"
-    },
-    {
-      "path": "RubikCubicMaps/Sanity.lean",
-      "source_sha256": "5166468beae5f4a23992c169636b90930a64b4aa3bee1aa5fcad8cb4b47f4e71",
-      "source_lines": 718,
-      "reader_sha256": "5166468beae5f4a23992c169636b90930a64b4aa3bee1aa5fcad8cb4b47f4e71",
-      "reader_lines": 718,
-      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
-      "dossier_sha256": "df4980026a84b921e3180b6cb1ae6508bbef5aeee2b3a6b826d26d27920bb301",
-      "dossier_code_sha256": "695d56e5cb14b3466c4634f0ff51d27a89e877485733190c1336eb103fb19bc1",
+      "path": "Challenge.lean",
+      "source_sha256": "212f1d4b9f622937a9c1f8aa8d403ce66d88a5ec4243074cf0fb50a52b87b1be",
+      "source_lines": 952,
+      "reader_sha256": "212f1d4b9f622937a9c1f8aa8d403ce66d88a5ec4243074cf0fb50a52b87b1be",
+      "reader_lines": 952,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "f2f6844a05033accf685b271adddc7a01dc9d57b8772b035531590c709da916d",
+      "dossier_code_sha256": "3fd27ba40bd235e6fc9df052e2b81b9d0d61dbbfa9766414e04cdc6eb532a9bb",
       "dossier_doc_slots": [
         [
-          2,
+          13,
           false,
           "mod_doc"
         ],
         [
-          4,
+          16,
           false,
-          "mod_doc"
+          "decl_doc"
         ],
         [
-          6,
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
           false,
           "decl_doc"
         ],
@@ -49,37 +73,1481 @@
           "decl_doc"
         ],
         [
-          63,
-          false,
-          "mod_doc"
-        ],
-        [
-          247,
-          false,
-          "mod_doc"
-        ],
-        [
-          331,
-          false,
-          "mod_doc"
-        ],
-        [
-          335,
+          55,
           false,
           "decl_doc"
         ],
         [
-          405,
+          167,
+          false,
+          "decl_doc"
+        ],
+        [
+          171,
+          false,
+          "decl_doc"
+        ],
+        [
+          175,
+          false,
+          "decl_doc"
+        ],
+        [
+          235,
+          false,
+          "decl_doc"
+        ],
+        [
+          237,
+          false,
+          "decl_doc"
+        ],
+        [
+          239,
+          false,
+          "decl_doc"
+        ],
+        [
+          251,
+          false,
+          "decl_doc"
+        ],
+        [
+          324,
+          false,
+          "decl_doc"
+        ],
+        [
+          326,
+          false,
+          "decl_doc"
+        ],
+        [
+          373,
+          false,
+          "decl_doc"
+        ],
+        [
+          374,
+          false,
+          "decl_doc"
+        ],
+        [
+          375,
+          false,
+          "decl_doc"
+        ],
+        [
+          376,
+          false,
+          "decl_doc"
+        ],
+        [
+          380,
+          false,
+          "decl_doc"
+        ],
+        [
+          463,
+          false,
+          "decl_doc"
+        ],
+        [
+          464,
+          false,
+          "decl_doc"
+        ],
+        [
+          465,
+          false,
+          "decl_doc"
+        ],
+        [
+          467,
+          false,
+          "decl_doc"
+        ],
+        [
+          474,
+          false,
+          "decl_doc"
+        ],
+        [
+          485,
+          false,
+          "decl_doc"
+        ],
+        [
+          495,
+          false,
+          "decl_doc"
+        ],
+        [
+          509,
+          false,
+          "decl_doc"
+        ],
+        [
+          511,
+          false,
+          "decl_doc"
+        ],
+        [
+          514,
+          false,
+          "decl_doc"
+        ],
+        [
+          519,
+          false,
+          "decl_doc"
+        ],
+        [
+          521,
+          false,
+          "decl_doc"
+        ],
+        [
+          534,
+          false,
+          "decl_doc"
+        ],
+        [
+          540,
+          false,
+          "decl_doc"
+        ],
+        [
+          544,
+          false,
+          "decl_doc"
+        ],
+        [
+          555,
+          false,
+          "decl_doc"
+        ],
+        [
+          588,
+          false,
+          "decl_doc"
+        ],
+        [
+          592,
+          false,
+          "decl_doc"
+        ],
+        [
+          614,
+          false,
+          "decl_doc"
+        ],
+        [
+          615,
+          false,
+          "decl_doc"
+        ],
+        [
+          616,
+          false,
+          "decl_doc"
+        ],
+        [
+          622,
+          false,
+          "decl_doc"
+        ],
+        [
+          642,
+          false,
+          "decl_doc"
+        ],
+        [
+          652,
+          false,
+          "decl_doc"
+        ],
+        [
+          659,
+          false,
+          "decl_doc"
+        ],
+        [
+          670,
+          false,
+          "decl_doc"
+        ],
+        [
+          679,
+          false,
+          "decl_doc"
+        ],
+        [
+          697,
+          false,
+          "decl_doc"
+        ],
+        [
+          724,
+          false,
+          "decl_doc"
+        ],
+        [
+          748,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "5f5fb9e440554b3d307c009ebc6a8b565d944442f81f96507426ac8c75aa38f6",
+      "source_lines": 59,
+      "reader_sha256": "4c06a1450d87e597d4f023e80dcac304bbbc3a8cf9968917b4fff588b43c794e",
+      "reader_lines": 61,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "RubikCubicMaps/Defs.lean",
+      "source_sha256": "27bedfc2bece20eb85672f0782f323ff57972b95294e6a39c74f9d55746d9876",
+      "source_lines": 807,
+      "reader_sha256": "27bedfc2bece20eb85672f0782f323ff57972b95294e6a39c74f9d55746d9876",
+      "reader_lines": 807,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "ecea336c586e2bb8b219d8778cc06cb2e1b91a09808cfffd0aa11363180401e8",
+      "dossier_code_sha256": "c90383ceba8a923b402c026b18519194b199dba8f87964de3219ba1d8ed5b80d",
+      "dossier_doc_slots": [
+        [
+          13,
           false,
           "mod_doc"
         ],
         [
-          573,
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          55,
+          false,
+          "decl_doc"
+        ],
+        [
+          167,
+          false,
+          "decl_doc"
+        ],
+        [
+          171,
+          false,
+          "decl_doc"
+        ],
+        [
+          175,
+          false,
+          "decl_doc"
+        ],
+        [
+          235,
+          false,
+          "decl_doc"
+        ],
+        [
+          237,
+          false,
+          "decl_doc"
+        ],
+        [
+          239,
+          false,
+          "decl_doc"
+        ],
+        [
+          251,
+          false,
+          "decl_doc"
+        ],
+        [
+          324,
+          false,
+          "decl_doc"
+        ],
+        [
+          326,
+          false,
+          "decl_doc"
+        ],
+        [
+          373,
+          false,
+          "decl_doc"
+        ],
+        [
+          374,
+          false,
+          "decl_doc"
+        ],
+        [
+          375,
+          false,
+          "decl_doc"
+        ],
+        [
+          376,
+          false,
+          "decl_doc"
+        ],
+        [
+          380,
+          false,
+          "decl_doc"
+        ],
+        [
+          463,
+          false,
+          "decl_doc"
+        ],
+        [
+          464,
+          false,
+          "decl_doc"
+        ],
+        [
+          465,
+          false,
+          "decl_doc"
+        ],
+        [
+          467,
+          false,
+          "decl_doc"
+        ],
+        [
+          474,
+          false,
+          "decl_doc"
+        ],
+        [
+          485,
+          false,
+          "decl_doc"
+        ],
+        [
+          495,
+          false,
+          "decl_doc"
+        ],
+        [
+          509,
+          false,
+          "decl_doc"
+        ],
+        [
+          511,
+          false,
+          "decl_doc"
+        ],
+        [
+          514,
+          false,
+          "decl_doc"
+        ],
+        [
+          519,
+          false,
+          "decl_doc"
+        ],
+        [
+          521,
+          false,
+          "decl_doc"
+        ],
+        [
+          534,
+          false,
+          "decl_doc"
+        ],
+        [
+          540,
+          false,
+          "decl_doc"
+        ],
+        [
+          544,
+          false,
+          "decl_doc"
+        ],
+        [
+          555,
+          false,
+          "decl_doc"
+        ],
+        [
+          588,
+          false,
+          "decl_doc"
+        ],
+        [
+          592,
+          false,
+          "decl_doc"
+        ],
+        [
+          614,
+          false,
+          "decl_doc"
+        ],
+        [
+          615,
+          false,
+          "decl_doc"
+        ],
+        [
+          616,
+          false,
+          "decl_doc"
+        ],
+        [
+          622,
+          false,
+          "decl_doc"
+        ],
+        [
+          642,
+          false,
+          "decl_doc"
+        ],
+        [
+          652,
+          false,
+          "decl_doc"
+        ],
+        [
+          659,
+          false,
+          "decl_doc"
+        ],
+        [
+          670,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "RubikCubicMaps/Disproof.lean",
+      "source_sha256": "9c0cb2e14dd314d4593cc483a5c96214667c0c0b8ff3ad58b31f64cfac8c5abe",
+      "source_lines": 926,
+      "reader_sha256": "9c0cb2e14dd314d4593cc483a5c96214667c0c0b8ff3ad58b31f64cfac8c5abe",
+      "reader_lines": 926,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "e22a16d87826a8d9833e7c15d2274016069b6b919eec1eb3fec935f653c59958",
+      "dossier_code_sha256": "a5ce350a4823261a4c247e53b99621da0a03ed71a5b556baa83416cd5048d9ae",
+      "dossier_doc_slots": [
+        [
+          3,
           false,
           "mod_doc"
         ],
         [
-          573,
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          80,
+          false,
+          "mod_doc"
+        ],
+        [
+          113,
+          false,
+          "mod_doc"
+        ],
+        [
+          272,
+          false,
+          "mod_doc"
+        ],
+        [
+          272,
+          false,
+          "decl_doc"
+        ],
+        [
+          273,
+          false,
+          "decl_doc"
+        ],
+        [
+          280,
+          false,
+          "decl_doc"
+        ],
+        [
+          287,
+          false,
+          "decl_doc"
+        ],
+        [
+          289,
+          false,
+          "decl_doc"
+        ],
+        [
+          294,
+          false,
+          "decl_doc"
+        ],
+        [
+          301,
+          false,
+          "decl_doc"
+        ],
+        [
+          302,
+          false,
+          "decl_doc"
+        ],
+        [
+          307,
+          false,
+          "decl_doc"
+        ],
+        [
+          476,
+          false,
+          "decl_doc"
+        ],
+        [
+          841,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "RubikCubicMaps/LowerCentral.lean",
+      "source_sha256": "9d0b90542a669dec7cbadc66435875d026e31ce0f0e46aea4b78a06c090cc4f8",
+      "source_lines": 756,
+      "reader_sha256": "9d0b90542a669dec7cbadc66435875d026e31ce0f0e46aea4b78a06c090cc4f8",
+      "reader_lines": 756,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "b9c4ff943fcd99cade00dd8ab6e5aef1e334edc86b55fe2a6310045d767aa9de",
+      "dossier_code_sha256": "c6bed78faf0716b52d178a2628622d3a98c5f6a1c8cf1eac2145d61ffd471de1",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          75,
+          false,
+          "decl_doc"
+        ],
+        [
+          138,
+          false,
+          "decl_doc"
+        ],
+        [
+          199,
+          false,
+          "decl_doc"
+        ],
+        [
+          256,
+          false,
+          "decl_doc"
+        ],
+        [
+          372,
+          false,
+          "mod_doc"
+        ],
+        [
+          372,
+          false,
+          "decl_doc"
+        ],
+        [
+          632,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "RubikCubicMaps/Main.lean",
+      "source_sha256": "ba5e27203612671797e8dd25926eb0057be8b6ea0576312928ea1a3f96f1b9b9",
+      "source_lines": 198,
+      "reader_sha256": "ba5e27203612671797e8dd25926eb0057be8b6ea0576312928ea1a3f96f1b9b9",
+      "reader_lines": 198,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "009807dc33ca77eb755518655bbcd4abfae5ad40d76678763e7ee5cffb8c5342",
+      "dossier_code_sha256": "af10e39425b9cc30d290f63ce806e8461ca25a15e9db7757b6cf96103c6afbbb",
+      "dossier_doc_slots": [
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          112,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "RubikCubicMaps/Separation.lean",
+      "source_sha256": "a625131dddc0ce8d59cf0bf286b4f13756da8a18eae567ed4dc784f4db8fea3d",
+      "source_lines": 2020,
+      "reader_sha256": "a625131dddc0ce8d59cf0bf286b4f13756da8a18eae567ed4dc784f4db8fea3d",
+      "reader_lines": 2020,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "ebe486bcdee6fc41d29f72d2988ea7b4ba60caca58623fda7fe87dbf7ce0b23e",
+      "dossier_code_sha256": "9f3725018272d428d27b6cc4b76bdc519023864202a852dab22cc8185dd5a859",
+      "dossier_doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          143,
+          false,
+          "decl_doc"
+        ],
+        [
+          169,
+          false,
+          "decl_doc"
+        ],
+        [
+          181,
+          false,
+          "mod_doc"
+        ],
+        [
+          235,
+          false,
+          "decl_doc"
+        ],
+        [
+          489,
+          false,
+          "decl_doc"
+        ],
+        [
+          713,
+          false,
+          "decl_doc"
+        ],
+        [
+          780,
+          false,
+          "decl_doc"
+        ],
+        [
+          846,
+          false,
+          "mod_doc"
+        ],
+        [
+          846,
+          false,
+          "decl_doc"
+        ],
+        [
+          860,
+          false,
+          "decl_doc"
+        ],
+        [
+          976,
+          false,
+          "decl_doc"
+        ],
+        [
+          1043,
+          false,
+          "mod_doc"
+        ],
+        [
+          1043,
+          false,
+          "decl_doc"
+        ],
+        [
+          1159,
+          false,
+          "mod_doc"
+        ],
+        [
+          1293,
+          false,
+          "decl_doc"
+        ],
+        [
+          1351,
+          false,
+          "decl_doc"
+        ],
+        [
+          1423,
+          false,
+          "decl_doc"
+        ],
+        [
+          1563,
+          false,
+          "decl_doc"
+        ],
+        [
+          1785,
+          false,
+          "decl_doc"
+        ],
+        [
+          1850,
+          false,
+          "mod_doc"
+        ],
+        [
+          1850,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "RubikCubicMaps/ThreeFace.lean",
+      "source_sha256": "ab425772f3e312ae2a010bbccd2f89dbd5d15563c4cdc60763918071ddd26084",
+      "source_lines": 2979,
+      "reader_sha256": "ab425772f3e312ae2a010bbccd2f89dbd5d15563c4cdc60763918071ddd26084",
+      "reader_lines": 2979,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "3068e549beef9f82fdef6cc989a8decb49561ffef201afbf605e8dd05e54934b",
+      "dossier_code_sha256": "724c8806746020ad3b0beba3bd9ee48e0649101b45aee03754d252b9eb75b5b7",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          134,
+          false,
+          "decl_doc"
+        ],
+        [
+          143,
+          false,
+          "mod_doc"
+        ],
+        [
+          146,
+          false,
+          "decl_doc"
+        ],
+        [
+          147,
+          false,
+          "decl_doc"
+        ],
+        [
+          149,
+          false,
+          "decl_doc"
+        ],
+        [
+          156,
+          false,
+          "decl_doc"
+        ],
+        [
+          226,
+          false,
+          "decl_doc"
+        ],
+        [
+          282,
+          false,
+          "decl_doc"
+        ],
+        [
+          299,
+          false,
+          "decl_doc"
+        ],
+        [
+          368,
+          false,
+          "decl_doc"
+        ],
+        [
+          424,
+          false,
+          "decl_doc"
+        ],
+        [
+          450,
+          false,
+          "decl_doc"
+        ],
+        [
+          457,
+          false,
+          "mod_doc"
+        ],
+        [
+          653,
+          false,
+          "decl_doc"
+        ],
+        [
+          660,
+          false,
+          "decl_doc"
+        ],
+        [
+          702,
+          false,
+          "decl_doc"
+        ],
+        [
+          921,
+          false,
+          "mod_doc"
+        ],
+        [
+          921,
+          false,
+          "decl_doc"
+        ],
+        [
+          930,
+          false,
+          "decl_doc"
+        ],
+        [
+          937,
+          false,
+          "decl_doc"
+        ],
+        [
+          1077,
+          false,
+          "decl_doc"
+        ],
+        [
+          1463,
+          false,
+          "decl_doc"
+        ],
+        [
+          1577,
+          false,
+          "decl_doc"
+        ],
+        [
+          2422,
+          false,
+          "mod_doc"
+        ],
+        [
+          2544,
+          false,
+          "decl_doc"
+        ],
+        [
+          2643,
+          false,
+          "decl_doc"
+        ],
+        [
+          2799,
+          false,
+          "mod_doc"
+        ],
+        [
+          2799,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "RubikCubicMaps/ThreeFaceExtrema.lean",
+      "source_sha256": "287e3dd6f9d4e795b3ea7eab099380caa9b7398f1738b45097f190a9a5a98de2",
+      "source_lines": 1329,
+      "reader_sha256": "287e3dd6f9d4e795b3ea7eab099380caa9b7398f1738b45097f190a9a5a98de2",
+      "reader_lines": 1329,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "c719b122802fcf175d59c3831f445fc49f1cabcc49b1905e550a6bb131209f1a",
+      "dossier_code_sha256": "fc16e4c5f8e70295868a8723a9795c863db38ff463b98bd76e4b0bdabdb7f97e",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          334,
+          false,
+          "mod_doc"
+        ],
+        [
+          334,
+          false,
+          "decl_doc"
+        ],
+        [
+          586,
+          false,
+          "mod_doc"
+        ],
+        [
+          586,
+          false,
+          "decl_doc"
+        ],
+        [
+          654,
+          false,
+          "mod_doc"
+        ],
+        [
+          654,
+          false,
+          "decl_doc"
+        ],
+        [
+          680,
+          false,
+          "decl_doc"
+        ],
+        [
+          720,
+          false,
+          "decl_doc"
+        ],
+        [
+          891,
+          false,
+          "decl_doc"
+        ],
+        [
+          902,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "RubikCubicMaps/Transport.lean",
+      "source_sha256": "67b16aeed2da48c0afe2f8532830931fd6f038289dc397e29db863b408790017",
+      "source_lines": 7873,
+      "reader_sha256": "67b16aeed2da48c0afe2f8532830931fd6f038289dc397e29db863b408790017",
+      "reader_lines": 7873,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "8cfedb93b681cdc6cc51bec8265ddcf07b1dc38dd464c20373f595fdf92ae01b",
+      "dossier_code_sha256": "630bebd433595ded9e4c4e6cab4c12e396e3bf830ff17168589ea8ce3330aa1e",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "mod_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          1122,
+          false,
+          "mod_doc"
+        ],
+        [
+          1190,
+          false,
+          "decl_doc"
+        ],
+        [
+          1201,
+          false,
+          "decl_doc"
+        ],
+        [
+          1211,
+          false,
+          "decl_doc"
+        ],
+        [
+          1226,
+          false,
+          "decl_doc"
+        ],
+        [
+          1268,
+          false,
+          "decl_doc"
+        ],
+        [
+          1301,
+          false,
+          "decl_doc"
+        ],
+        [
+          1326,
+          false,
+          "decl_doc"
+        ],
+        [
+          1413,
+          false,
+          "decl_doc"
+        ],
+        [
+          1842,
+          false,
+          "mod_doc"
+        ],
+        [
+          1846,
+          false,
+          "decl_doc"
+        ],
+        [
+          1847,
+          false,
+          "decl_doc"
+        ],
+        [
+          1849,
+          false,
+          "decl_doc"
+        ],
+        [
+          1881,
+          false,
+          "decl_doc"
+        ],
+        [
+          1885,
+          false,
+          "decl_doc"
+        ],
+        [
+          1910,
+          false,
+          "decl_doc"
+        ],
+        [
+          1915,
+          false,
+          "decl_doc"
+        ],
+        [
+          2235,
+          false,
+          "decl_doc"
+        ],
+        [
+          2377,
+          false,
+          "decl_doc"
+        ],
+        [
+          2380,
+          false,
+          "decl_doc"
+        ],
+        [
+          2383,
+          false,
+          "decl_doc"
+        ],
+        [
+          2394,
+          false,
+          "decl_doc"
+        ],
+        [
+          2529,
+          false,
+          "decl_doc"
+        ],
+        [
+          2583,
+          false,
+          "decl_doc"
+        ],
+        [
+          2592,
+          false,
+          "decl_doc"
+        ],
+        [
+          2598,
+          false,
+          "decl_doc"
+        ],
+        [
+          2621,
+          false,
+          "decl_doc"
+        ],
+        [
+          2622,
+          false,
+          "decl_doc"
+        ],
+        [
+          2649,
+          false,
+          "decl_doc"
+        ],
+        [
+          2724,
+          false,
+          "mod_doc"
+        ],
+        [
+          2724,
+          false,
+          "decl_doc"
+        ],
+        [
+          2775,
+          false,
+          "decl_doc"
+        ],
+        [
+          2845,
+          false,
+          "decl_doc"
+        ],
+        [
+          2911,
+          false,
+          "decl_doc"
+        ],
+        [
+          2968,
+          false,
+          "decl_doc"
+        ],
+        [
+          3074,
+          false,
+          "decl_doc"
+        ],
+        [
+          3163,
+          false,
+          "mod_doc"
+        ],
+        [
+          3346,
+          false,
+          "mod_doc"
+        ],
+        [
+          3346,
+          false,
+          "decl_doc"
+        ],
+        [
+          3353,
+          false,
+          "decl_doc"
+        ],
+        [
+          3436,
+          false,
+          "decl_doc"
+        ],
+        [
+          3685,
+          false,
+          "decl_doc"
+        ],
+        [
+          3696,
+          false,
+          "decl_doc"
+        ],
+        [
+          3869,
+          false,
+          "decl_doc"
+        ],
+        [
+          4062,
+          false,
+          "decl_doc"
+        ],
+        [
+          4242,
+          false,
+          "decl_doc"
+        ],
+        [
+          4386,
+          false,
+          "decl_doc"
+        ],
+        [
+          4647,
+          false,
+          "decl_doc"
+        ],
+        [
+          4711,
+          false,
+          "mod_doc"
+        ],
+        [
+          4747,
+          false,
+          "decl_doc"
+        ],
+        [
+          4873,
+          false,
+          "decl_doc"
+        ],
+        [
+          4997,
+          false,
+          "mod_doc"
+        ],
+        [
+          4997,
+          false,
+          "decl_doc"
+        ],
+        [
+          5002,
+          false,
+          "decl_doc"
+        ],
+        [
+          5007,
+          false,
+          "decl_doc"
+        ],
+        [
+          5018,
+          false,
+          "decl_doc"
+        ],
+        [
+          5125,
+          false,
+          "decl_doc"
+        ],
+        [
+          5228,
+          false,
+          "decl_doc"
+        ],
+        [
+          5426,
+          false,
+          "decl_doc"
+        ],
+        [
+          5430,
+          false,
+          "decl_doc"
+        ],
+        [
+          5434,
+          false,
+          "decl_doc"
+        ],
+        [
+          5517,
+          false,
+          "decl_doc"
+        ],
+        [
+          5687,
+          false,
+          "mod_doc"
+        ],
+        [
+          5806,
+          false,
+          "decl_doc"
+        ],
+        [
+          6003,
+          false,
+          "decl_doc"
+        ],
+        [
+          6152,
+          false,
+          "mod_doc"
+        ],
+        [
+          6152,
+          false,
+          "decl_doc"
+        ],
+        [
+          6296,
+          false,
+          "decl_doc"
+        ],
+        [
+          6882,
+          false,
+          "decl_doc"
+        ],
+        [
+          6902,
+          false,
+          "decl_doc"
+        ],
+        [
+          6967,
+          false,
+          "decl_doc"
+        ],
+        [
+          7286,
+          false,
+          "decl_doc"
+        ],
+        [
+          7415,
           false,
           "decl_doc"
         ]
@@ -87,34 +1555,34 @@
     },
     {
       "path": "RubikCubicMaps/fidelity-packet-record.json",
-      "source_sha256": "4737d41e08755fa7cb73f71ef08f4cba7ce64db67a40f75411f7958363a4ae83",
+      "source_sha256": "7aab2875b16d951e5ed68551b8b6eefd4fd14934d9b32df1600b1d421d949922",
       "source_lines": 201,
-      "reader_sha256": "0950e6cd991351bfce54a830aa8ba203d573b9c851b0628a5d7816013f1b5d91",
+      "reader_sha256": "e8511c5d2e7e0a1f89cd124e9e8ed0f1b1217d49b01f07ed30d8002b58ebbc07",
       "reader_lines": 196,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "RubikCubicMaps/fidelity.json",
-      "source_sha256": "5dc9231656cbd5d271910b0ad5b8ccfd64c8d2f6c0b62499a58a1654ceb43199",
-      "source_lines": 836,
-      "reader_sha256": "29fa2e96aa8801bc12d602559c14171fc69a63c65d06b027b787b3279dd99968",
-      "reader_lines": 810,
-      "summary": "standalone reader metadata export; shipped source digests recomputed; reader prose normalized"
+      "source_sha256": "95760a25d20311f17ebfcf2907f30bcf1d9dcd684937bc762e8b1ec783748d9d",
+      "source_lines": 232,
+      "reader_sha256": "6c06c3102a36052274f02fc82f6715eba59d8b3d1bdc300f13354f0cebda0f8c",
+      "reader_lines": 214,
+      "summary": "standalone reader metadata export; reader prose normalized"
     },
     {
       "path": "RubikCubicMaps/receipt.json",
-      "source_sha256": "32e664b0328cf49c583900cd3f31abda6ac22ff091598ca6d05cdee27bedbab9",
-      "source_lines": 5640,
-      "reader_sha256": "c517987ebbf8ecefd4b0f174782f829d20305279687f86298495c7514d1faafb",
-      "reader_lines": 5127,
+      "source_sha256": "e11f4746123097a3b9eecbafa41ff6a8f3ef8a5dd4b99459ddc6bb228124680f",
+      "source_lines": 5949,
+      "reader_sha256": "29d417253c210735e294bcbe31e1703825c936d207c4c1341c604f6bf241d7da",
+      "reader_lines": 5368,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "d4bdd58a26d435b883de3930658f6fc961564263a1ed4549c958197ba68026c1",
-      "source_lines": 147,
-      "reader_sha256": "1303ce04e176d34606aa8e3a82879605686480c5d1212cc7e94a57b06e70871d",
-      "reader_lines": 147,
+      "source_sha256": "85f60bf314d8c76c74110b31afd0e90df35f47d6149e261cac53872021c6d77b",
+      "source_lines": 138,
+      "reader_sha256": "716517c8da77dafc98d31b4f68603df2435c4243d057158300ea4f9f7772a8b5",
+      "reader_lines": 138,
       "summary": "standalone reader metadata export"
     }
   ]

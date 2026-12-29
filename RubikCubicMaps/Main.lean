@@ -136,11 +136,13 @@ theorem theorem_B_extrema :
 
 /-- Claim C4 (Theorem A — Four or more faces, parameterized only by atomic `JonesCycleTheorem`):
 existence of a minimal face-preserving quotient `Q` of constant covering degree `d` (every
-further face-preserving covering of `Q` has degree 1), spanning-tree sheet numbering and
+face-preserving covering `Q → Q'` has degree 1), spanning-tree sheet numbering and
 monodromy `G ≤ S_d`, face-class/parity subgroup `T ≤ B × ZMod 2`, exact coordinate
 characterization of `R`, exact kernels `H₁ ≅ W_m(2)`, `H₂ ≅ D_m(G) ⋊ A_m`, `H₃ ≅ W_n(3)`, and
-exact orders `|R_V|` and `|R|`. The statement is existential in `Q`: the paper's construction
-of `Q` by color refinement, and its identification with this `Q`, are not formalized. -/
+exact orders `|R_V|` and `|R|`. The statement is existential in `Q`. The library
+module `RubikCubicMaps/Refinement.lean` proves separately that the vertex fibres of every minimal
+quotient of `M` are the classes of color refinement on `M`, and that any two minimal quotients
+are isomorphic over `M`. -/
 theorem theorem_A_four_or_more_faces (hJones : JonesCycleTheorem)
     {D : Type} [Fintype D] [DecidableEq D] (M : OrientedCubicMap D)
     (hf : 4 ≤ Nat.card M.Face) :

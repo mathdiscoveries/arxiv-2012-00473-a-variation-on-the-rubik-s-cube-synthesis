@@ -1,12 +1,13 @@
 {
   "status": "PASS",
   "verify_file": "RubikCubicMaps/Verify.lean",
-  "print_axioms_statements": 370,
+  "declarations_verified": 398,
+  "axioms_stdout_sha256": "cb9ad12170a73b199fe2b8542fa40d605cbcacdb664948f515fd53979853551f",
   "kernel_bound": true,
   "spec_footguns": [
     {
       "file": "Challenge.lean",
-      "line": 632,
+      "line": 635,
       "kind": "junk_value_api",
       "declaration": "RubikCubicMaps.FirstLawOfCubology",
       "api": "Nat.card",
@@ -21,7 +22,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 632,
+      "line": 635,
       "kind": "nat_truncating_sub",
       "declaration": "RubikCubicMaps.FirstLawOfCubology",
       "snippet": "Nonempty (M.H₁ ≃* (Fin (Nat.card M.Edge - 1) → Multiplicative (ZMod 2))) ∧",
@@ -35,7 +36,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 778,
+      "line": 781,
       "kind": "junk_value_api",
       "declaration": "RubikCubicMaps.IsMapCovering",
       "api": "Nat.card",
@@ -50,7 +51,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 757,
+      "line": 760,
       "kind": "nat_truncating_sub",
       "declaration": "RubikCubicMaps.ThreeFaceAllowed",
       "snippet": "s (sb, j, x) = (if flip j = 0 then sb else 1 - sb, π j, (y j).1 x))",
@@ -74,7 +75,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 810,
+      "line": 813,
       "kind": "junk_value_api",
       "declaration": "RubikCubicMaps.disproof_first_law_of_cubology",
       "api": "Nat.card",
@@ -89,7 +90,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 811,
+      "line": 814,
       "kind": "nat_truncating_sub",
       "declaration": "RubikCubicMaps.disproof_first_law_of_cubology",
       "snippet": "¬ Nonempty (M.H₁ ≃* (Fin (Nat.card M.Edge - 1) → Multiplicative (ZMod 2))) ∧",
@@ -117,7 +118,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 802,
+      "line": 805,
       "kind": "nat_truncating_sub",
       "declaration": "RubikCubicMaps.faceClassParitySubgroup",
       "snippet": "Multiplicative.ofAdd (((Q.faceLength F - 1 : ℕ) : ZMod 2))))",
@@ -131,7 +132,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 607,
+      "line": 610,
       "kind": "division_operator",
       "declaration": "RubikCubicMaps.mobiusFn",
       "snippet": "| none => if c = 0 then none else some (a / c)",
@@ -174,7 +175,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 897,
+      "line": 902,
       "kind": "junk_value_api",
       "declaration": "RubikCubicMaps.theorem_A_four_or_more_faces",
       "api": "Nat.card",
@@ -189,7 +190,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 942,
+      "line": 947,
       "kind": "nat_truncating_sub",
       "declaration": "RubikCubicMaps.theorem_A_four_or_more_faces",
       "snippet": "2 ^ (Nat.card Q.Edge - 1) * 3 ^ (Nat.card Q.Vertex - 1) *",
@@ -203,7 +204,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 875,
+      "line": 878,
       "kind": "division_operator",
       "declaration": "RubikCubicMaps.theorem_B_extrema",
       "snippet": "let maxOrd := 24 * (Nat.factorial k / 2) ^ 5",
@@ -220,7 +221,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 865,
+      "line": 868,
       "kind": "junk_value_api",
       "declaration": "RubikCubicMaps.theorem_B_extrema",
       "api": "Nat.card",
@@ -249,7 +250,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 833,
+      "line": 836,
       "kind": "junk_value_api",
       "declaration": "RubikCubicMaps.theorem_B_three_faces",
       "api": "Nat.card",
@@ -278,7 +279,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 703,
+      "line": 706,
       "kind": "nat_truncating_sub",
       "declaration": "RubikCubicMaps.threeFaceCornerEquiv",
       "snippet": "if s = 0 then (0, x, j - 1) else (1, threeFaceMatching a b j x, j + 1)",
@@ -302,7 +303,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 733,
+      "line": 736,
       "kind": "nat_truncating_sub",
       "declaration": "RubikCubicMaps.threeFaceForcedPi",
       "snippet": "rhoFin3 ^ (Multiplicative.toAdd (χ u) - Multiplicative.toAdd (χ w) - 1).val * t0Fin3",
@@ -327,7 +328,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 661,
+      "line": 664,
       "kind": "nat_truncating_sub",
       "declaration": "RubikCubicMaps.threeFaceNext",
       "snippet": "else (0, j - 1, x)",
@@ -351,7 +352,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 646,
+      "line": 649,
       "kind": "nat_truncating_sub",
       "declaration": "RubikCubicMaps.threeFaceRev",
       "snippet": "toFun := fun ⟨s, j, x⟩ => ⟨1 - s, j, x⟩",
@@ -391,1834 +392,6 @@
     },
     "errors": []
   },
-  "target": "RubikCubicMaps",
-  "spec_file": "Challenge.lean",
-  "sanity_file": "RubikCubicMaps/Sanity.lean",
-  "source_files": 14,
-  "sources_sha256": "a26b61afa9e94a3cfe9a13d26ddd71d57dccbd6f7bbb49af3a3b53195b16c1f1",
-  "per_file_sha256": {
-    "RubikCubicMaps.lean": "f60b3b24ccfd554a5304a818794c21c9cd8dc8df95f5428373e199a00cd3e9d6",
-    "RubikCubicMaps/Basic.lean": "34b51565ae850b1eb948417d72cd50f1f3efdb3697a18db483e2f983dbc7e654",
-    "RubikCubicMaps/Defs.lean": "ecea336c586e2bb8b219d8778cc06cb2e1b91a09808cfffd0aa11363180401e8",
-    "RubikCubicMaps/Disproof.lean": "e22a16d87826a8d9833e7c15d2274016069b6b919eec1eb3fec935f653c59958",
-    "RubikCubicMaps/LowerCentral.lean": "b9c4ff943fcd99cade00dd8ab6e5aef1e334edc86b55fe2a6310045d767aa9de",
-    "RubikCubicMaps/Main.lean": "009807dc33ca77eb755518655bbcd4abfae5ad40d76678763e7ee5cffb8c5342",
-    "RubikCubicMaps/Quotient.lean": "b31af711b807ac7f0cafa24e0947da1d91b8963980125d92ac0d6f85b8ecbcae",
-    "RubikCubicMaps/Sanity.lean": "5166468beae5f4a23992c169636b90930a64b4aa3bee1aa5fcad8cb4b47f4e71",
-    "RubikCubicMaps/Separation.lean": "ebe486bcdee6fc41d29f72d2988ea7b4ba60caca58623fda7fe87dbf7ce0b23e",
-    "RubikCubicMaps/ThreeFace.lean": "3068e549beef9f82fdef6cc989a8decb49561ffef201afbf605e8dd05e54934b",
-    "RubikCubicMaps/ThreeFaceExtrema.lean": "c719b122802fcf175d59c3831f445fc49f1cabcc49b1905e550a6bb131209f1a",
-    "RubikCubicMaps/ThreeFaceModel.lean": "639c41e5996388f91a20a301f82361b3d9dbfb70f9065d5122fc2c5630b23235",
-    "RubikCubicMaps/Transport.lean": "8cfedb93b681cdc6cc51bec8265ddcf07b1dc38dd464c20373f595fdf92ae01b",
-    "RubikCubicMaps/Verify.lean": "8f256bf2816d8e741e2068991a2e8e29c40de77e82bb87c6c83f37842fa1c680"
-  },
-  "inputs_sha256": {
-    "RubikCubicMaps/Verify.lean": "8f256bf2816d8e741e2068991a2e8e29c40de77e82bb87c6c83f37842fa1c680",
-    "RubikCubicMaps.lean": "f60b3b24ccfd554a5304a818794c21c9cd8dc8df95f5428373e199a00cd3e9d6",
-    "RubikCubicMaps/Basic.lean": "34b51565ae850b1eb948417d72cd50f1f3efdb3697a18db483e2f983dbc7e654",
-    "RubikCubicMaps/Defs.lean": "ecea336c586e2bb8b219d8778cc06cb2e1b91a09808cfffd0aa11363180401e8",
-    "RubikCubicMaps/Disproof.lean": "e22a16d87826a8d9833e7c15d2274016069b6b919eec1eb3fec935f653c59958",
-    "RubikCubicMaps/LowerCentral.lean": "b9c4ff943fcd99cade00dd8ab6e5aef1e334edc86b55fe2a6310045d767aa9de",
-    "RubikCubicMaps/Main.lean": "009807dc33ca77eb755518655bbcd4abfae5ad40d76678763e7ee5cffb8c5342",
-    "RubikCubicMaps/Quotient.lean": "b31af711b807ac7f0cafa24e0947da1d91b8963980125d92ac0d6f85b8ecbcae",
-    "RubikCubicMaps/Separation.lean": "ebe486bcdee6fc41d29f72d2988ea7b4ba60caca58623fda7fe87dbf7ce0b23e",
-    "RubikCubicMaps/ThreeFace.lean": "3068e549beef9f82fdef6cc989a8decb49561ffef201afbf605e8dd05e54934b",
-    "RubikCubicMaps/ThreeFaceExtrema.lean": "c719b122802fcf175d59c3831f445fc49f1cabcc49b1905e550a6bb131209f1a",
-    "RubikCubicMaps/ThreeFaceModel.lean": "639c41e5996388f91a20a301f82361b3d9dbfb70f9065d5122fc2c5630b23235",
-    "RubikCubicMaps/Transport.lean": "8cfedb93b681cdc6cc51bec8265ddcf07b1dc38dd464c20373f595fdf92ae01b",
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "d56ca070ee3ece3c557320438ad91b14924007bfff3399be22a0c2e709201995"
-  },
-  "per_file_code_signatures": {
-    "RubikCubicMaps.lean": {
-      "code_sha256": "822ba54ccfa86ed7623cd00e663c0ca356f59269247ed285cf8fafd8b9f5ba2e",
-      "code_lines": 12,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "RubikCubicMaps/Basic.lean": {
-      "code_sha256": "26bb75664d28efd66d32bf5165b3570087cb995b256b01048806bb1653e572b9",
-      "code_lines": 1586,
-      "doc_slots": [
-        [
-          9,
-          false,
-          "mod_doc"
-        ],
-        [
-          12,
-          false,
-          "mod_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ],
-        [
-          344,
-          false,
-          "mod_doc"
-        ],
-        [
-          689,
-          false,
-          "decl_doc"
-        ],
-        [
-          726,
-          false,
-          "decl_doc"
-        ],
-        [
-          753,
-          false,
-          "decl_doc"
-        ],
-        [
-          787,
-          false,
-          "decl_doc"
-        ],
-        [
-          920,
-          false,
-          "decl_doc"
-        ],
-        [
-          930,
-          false,
-          "mod_doc"
-        ],
-        [
-          930,
-          false,
-          "decl_doc"
-        ],
-        [
-          932,
-          false,
-          "decl_doc"
-        ],
-        [
-          1132,
-          false,
-          "mod_doc"
-        ],
-        [
-          1166,
-          false,
-          "mod_doc"
-        ],
-        [
-          1184,
-          false,
-          "decl_doc"
-        ],
-        [
-          1249,
-          false,
-          "mod_doc"
-        ],
-        [
-          1249,
-          false,
-          "decl_doc"
-        ],
-        [
-          1252,
-          false,
-          "decl_doc"
-        ],
-        [
-          1282,
-          false,
-          "decl_doc"
-        ],
-        [
-          1309,
-          false,
-          "decl_doc"
-        ],
-        [
-          1334,
-          false,
-          "decl_doc"
-        ],
-        [
-          1420,
-          false,
-          "decl_doc"
-        ],
-        [
-          1433,
-          false,
-          "decl_doc"
-        ],
-        [
-          1463,
-          false,
-          "decl_doc"
-        ],
-        [
-          1504,
-          false,
-          "decl_doc"
-        ],
-        [
-          1520,
-          false,
-          "decl_doc"
-        ],
-        [
-          1552,
-          false,
-          "decl_doc"
-        ],
-        [
-          1562,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "RubikCubicMaps/Defs.lean": {
-      "code_sha256": "c90383ceba8a923b402c026b18519194b199dba8f87964de3219ba1d8ed5b80d",
-      "code_lines": 680,
-      "doc_slots": [
-        [
-          13,
-          false,
-          "mod_doc"
-        ],
-        [
-          16,
-          false,
-          "decl_doc"
-        ],
-        [
-          33,
-          false,
-          "decl_doc"
-        ],
-        [
-          34,
-          false,
-          "decl_doc"
-        ],
-        [
-          35,
-          false,
-          "decl_doc"
-        ],
-        [
-          36,
-          false,
-          "decl_doc"
-        ],
-        [
-          40,
-          false,
-          "decl_doc"
-        ],
-        [
-          41,
-          false,
-          "decl_doc"
-        ],
-        [
-          42,
-          false,
-          "decl_doc"
-        ],
-        [
-          43,
-          false,
-          "decl_doc"
-        ],
-        [
-          45,
-          false,
-          "decl_doc"
-        ],
-        [
-          50,
-          false,
-          "decl_doc"
-        ],
-        [
-          55,
-          false,
-          "decl_doc"
-        ],
-        [
-          167,
-          false,
-          "decl_doc"
-        ],
-        [
-          171,
-          false,
-          "decl_doc"
-        ],
-        [
-          175,
-          false,
-          "decl_doc"
-        ],
-        [
-          235,
-          false,
-          "decl_doc"
-        ],
-        [
-          237,
-          false,
-          "decl_doc"
-        ],
-        [
-          239,
-          false,
-          "decl_doc"
-        ],
-        [
-          251,
-          false,
-          "decl_doc"
-        ],
-        [
-          324,
-          false,
-          "decl_doc"
-        ],
-        [
-          326,
-          false,
-          "decl_doc"
-        ],
-        [
-          373,
-          false,
-          "decl_doc"
-        ],
-        [
-          374,
-          false,
-          "decl_doc"
-        ],
-        [
-          375,
-          false,
-          "decl_doc"
-        ],
-        [
-          376,
-          false,
-          "decl_doc"
-        ],
-        [
-          380,
-          false,
-          "decl_doc"
-        ],
-        [
-          463,
-          false,
-          "decl_doc"
-        ],
-        [
-          464,
-          false,
-          "decl_doc"
-        ],
-        [
-          465,
-          false,
-          "decl_doc"
-        ],
-        [
-          467,
-          false,
-          "decl_doc"
-        ],
-        [
-          474,
-          false,
-          "decl_doc"
-        ],
-        [
-          485,
-          false,
-          "decl_doc"
-        ],
-        [
-          495,
-          false,
-          "decl_doc"
-        ],
-        [
-          509,
-          false,
-          "decl_doc"
-        ],
-        [
-          511,
-          false,
-          "decl_doc"
-        ],
-        [
-          514,
-          false,
-          "decl_doc"
-        ],
-        [
-          519,
-          false,
-          "decl_doc"
-        ],
-        [
-          521,
-          false,
-          "decl_doc"
-        ],
-        [
-          534,
-          false,
-          "decl_doc"
-        ],
-        [
-          540,
-          false,
-          "decl_doc"
-        ],
-        [
-          544,
-          false,
-          "decl_doc"
-        ],
-        [
-          555,
-          false,
-          "decl_doc"
-        ],
-        [
-          588,
-          false,
-          "decl_doc"
-        ],
-        [
-          592,
-          false,
-          "decl_doc"
-        ],
-        [
-          614,
-          false,
-          "decl_doc"
-        ],
-        [
-          615,
-          false,
-          "decl_doc"
-        ],
-        [
-          616,
-          false,
-          "decl_doc"
-        ],
-        [
-          622,
-          false,
-          "decl_doc"
-        ],
-        [
-          642,
-          false,
-          "decl_doc"
-        ],
-        [
-          652,
-          false,
-          "decl_doc"
-        ],
-        [
-          659,
-          false,
-          "decl_doc"
-        ],
-        [
-          670,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "RubikCubicMaps/Disproof.lean": {
-      "code_sha256": "a5ce350a4823261a4c247e53b99621da0a03ed71a5b556baa83416cd5048d9ae",
-      "code_lines": 860,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          6,
-          false,
-          "mod_doc"
-        ],
-        [
-          6,
-          false,
-          "decl_doc"
-        ],
-        [
-          80,
-          false,
-          "mod_doc"
-        ],
-        [
-          113,
-          false,
-          "mod_doc"
-        ],
-        [
-          272,
-          false,
-          "mod_doc"
-        ],
-        [
-          272,
-          false,
-          "decl_doc"
-        ],
-        [
-          273,
-          false,
-          "decl_doc"
-        ],
-        [
-          280,
-          false,
-          "decl_doc"
-        ],
-        [
-          287,
-          false,
-          "decl_doc"
-        ],
-        [
-          289,
-          false,
-          "decl_doc"
-        ],
-        [
-          294,
-          false,
-          "decl_doc"
-        ],
-        [
-          301,
-          false,
-          "decl_doc"
-        ],
-        [
-          302,
-          false,
-          "decl_doc"
-        ],
-        [
-          307,
-          false,
-          "decl_doc"
-        ],
-        [
-          476,
-          false,
-          "decl_doc"
-        ],
-        [
-          841,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "RubikCubicMaps/LowerCentral.lean": {
-      "code_sha256": "c6bed78faf0716b52d178a2628622d3a98c5f6a1c8cf1eac2145d61ffd471de1",
-      "code_lines": 672,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          5,
-          false,
-          "decl_doc"
-        ],
-        [
-          6,
-          false,
-          "decl_doc"
-        ],
-        [
-          8,
-          false,
-          "decl_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          75,
-          false,
-          "decl_doc"
-        ],
-        [
-          138,
-          false,
-          "decl_doc"
-        ],
-        [
-          199,
-          false,
-          "decl_doc"
-        ],
-        [
-          256,
-          false,
-          "decl_doc"
-        ],
-        [
-          372,
-          false,
-          "mod_doc"
-        ],
-        [
-          372,
-          false,
-          "decl_doc"
-        ],
-        [
-          632,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "RubikCubicMaps/Main.lean": {
-      "code_sha256": "af10e39425b9cc30d290f63ce806e8461ca25a15e9db7757b6cf96103c6afbbb",
-      "code_lines": 164,
-      "doc_slots": [
-        [
-          8,
-          false,
-          "decl_doc"
-        ],
-        [
-          26,
-          false,
-          "decl_doc"
-        ],
-        [
-          53,
-          false,
-          "decl_doc"
-        ],
-        [
-          112,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "RubikCubicMaps/Quotient.lean": {
-      "code_sha256": "8007058f933f5ef3c0a355015d6dd9bc2c33ad2a6f86a1f896cf8ede7241d6ca",
-      "code_lines": 2996,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          7,
-          false,
-          "mod_doc"
-        ],
-        [
-          7,
-          false,
-          "decl_doc"
-        ],
-        [
-          134,
-          false,
-          "decl_doc"
-        ],
-        [
-          164,
-          false,
-          "mod_doc"
-        ],
-        [
-          164,
-          false,
-          "decl_doc"
-        ],
-        [
-          167,
-          false,
-          "decl_doc"
-        ],
-        [
-          170,
-          false,
-          "decl_doc"
-        ],
-        [
-          173,
-          false,
-          "mod_doc"
-        ],
-        [
-          192,
-          false,
-          "decl_doc"
-        ],
-        [
-          356,
-          false,
-          "mod_doc"
-        ],
-        [
-          426,
-          false,
-          "decl_doc"
-        ],
-        [
-          518,
-          false,
-          "mod_doc"
-        ],
-        [
-          560,
-          false,
-          "decl_doc"
-        ],
-        [
-          931,
-          false,
-          "decl_doc"
-        ],
-        [
-          1099,
-          false,
-          "mod_doc"
-        ],
-        [
-          1099,
-          false,
-          "mod_doc"
-        ],
-        [
-          1351,
-          false,
-          "decl_doc"
-        ],
-        [
-          1476,
-          false,
-          "mod_doc"
-        ],
-        [
-          1920,
-          false,
-          "mod_doc"
-        ],
-        [
-          2255,
-          false,
-          "mod_doc"
-        ],
-        [
-          2270,
-          false,
-          "decl_doc"
-        ],
-        [
-          2289,
-          false,
-          "decl_doc"
-        ],
-        [
-          2362,
-          false,
-          "mod_doc"
-        ],
-        [
-          2362,
-          false,
-          "decl_doc"
-        ],
-        [
-          2823,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "RubikCubicMaps/Sanity.lean": {
-      "code_sha256": "695d56e5cb14b3466c4634f0ff51d27a89e877485733190c1336eb103fb19bc1",
-      "code_lines": 579,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          4,
-          false,
-          "mod_doc"
-        ],
-        [
-          6,
-          false,
-          "decl_doc"
-        ],
-        [
-          50,
-          false,
-          "decl_doc"
-        ],
-        [
-          63,
-          false,
-          "mod_doc"
-        ],
-        [
-          247,
-          false,
-          "mod_doc"
-        ],
-        [
-          331,
-          false,
-          "mod_doc"
-        ],
-        [
-          335,
-          false,
-          "decl_doc"
-        ],
-        [
-          405,
-          false,
-          "mod_doc"
-        ],
-        [
-          573,
-          false,
-          "mod_doc"
-        ],
-        [
-          573,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "RubikCubicMaps/Separation.lean": {
-      "code_sha256": "9f3725018272d428d27b6cc4b76bdc519023864202a852dab22cc8185dd5a859",
-      "code_lines": 1915,
-      "doc_slots": [
-        [
-          7,
-          false,
-          "mod_doc"
-        ],
-        [
-          7,
-          false,
-          "mod_doc"
-        ],
-        [
-          143,
-          false,
-          "decl_doc"
-        ],
-        [
-          169,
-          false,
-          "decl_doc"
-        ],
-        [
-          181,
-          false,
-          "mod_doc"
-        ],
-        [
-          235,
-          false,
-          "decl_doc"
-        ],
-        [
-          489,
-          false,
-          "decl_doc"
-        ],
-        [
-          713,
-          false,
-          "decl_doc"
-        ],
-        [
-          780,
-          false,
-          "decl_doc"
-        ],
-        [
-          846,
-          false,
-          "mod_doc"
-        ],
-        [
-          846,
-          false,
-          "decl_doc"
-        ],
-        [
-          860,
-          false,
-          "decl_doc"
-        ],
-        [
-          976,
-          false,
-          "decl_doc"
-        ],
-        [
-          1043,
-          false,
-          "mod_doc"
-        ],
-        [
-          1043,
-          false,
-          "decl_doc"
-        ],
-        [
-          1159,
-          false,
-          "mod_doc"
-        ],
-        [
-          1293,
-          false,
-          "decl_doc"
-        ],
-        [
-          1351,
-          false,
-          "decl_doc"
-        ],
-        [
-          1423,
-          false,
-          "decl_doc"
-        ],
-        [
-          1563,
-          false,
-          "decl_doc"
-        ],
-        [
-          1785,
-          false,
-          "decl_doc"
-        ],
-        [
-          1850,
-          false,
-          "mod_doc"
-        ],
-        [
-          1850,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "RubikCubicMaps/ThreeFace.lean": {
-      "code_sha256": "724c8806746020ad3b0beba3bd9ee48e0649101b45aee03754d252b9eb75b5b7",
-      "code_lines": 2844,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          5,
-          false,
-          "mod_doc"
-        ],
-        [
-          134,
-          false,
-          "decl_doc"
-        ],
-        [
-          143,
-          false,
-          "mod_doc"
-        ],
-        [
-          146,
-          false,
-          "decl_doc"
-        ],
-        [
-          147,
-          false,
-          "decl_doc"
-        ],
-        [
-          149,
-          false,
-          "decl_doc"
-        ],
-        [
-          156,
-          false,
-          "decl_doc"
-        ],
-        [
-          226,
-          false,
-          "decl_doc"
-        ],
-        [
-          282,
-          false,
-          "decl_doc"
-        ],
-        [
-          299,
-          false,
-          "decl_doc"
-        ],
-        [
-          368,
-          false,
-          "decl_doc"
-        ],
-        [
-          424,
-          false,
-          "decl_doc"
-        ],
-        [
-          450,
-          false,
-          "decl_doc"
-        ],
-        [
-          457,
-          false,
-          "mod_doc"
-        ],
-        [
-          653,
-          false,
-          "decl_doc"
-        ],
-        [
-          660,
-          false,
-          "decl_doc"
-        ],
-        [
-          702,
-          false,
-          "decl_doc"
-        ],
-        [
-          921,
-          false,
-          "mod_doc"
-        ],
-        [
-          921,
-          false,
-          "decl_doc"
-        ],
-        [
-          930,
-          false,
-          "decl_doc"
-        ],
-        [
-          937,
-          false,
-          "decl_doc"
-        ],
-        [
-          1077,
-          false,
-          "decl_doc"
-        ],
-        [
-          1463,
-          false,
-          "decl_doc"
-        ],
-        [
-          1577,
-          false,
-          "decl_doc"
-        ],
-        [
-          2422,
-          false,
-          "mod_doc"
-        ],
-        [
-          2544,
-          false,
-          "decl_doc"
-        ],
-        [
-          2643,
-          false,
-          "decl_doc"
-        ],
-        [
-          2799,
-          false,
-          "mod_doc"
-        ],
-        [
-          2799,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "RubikCubicMaps/ThreeFaceExtrema.lean": {
-      "code_sha256": "fc16e4c5f8e70295868a8723a9795c863db38ff463b98bd76e4b0bdabdb7f97e",
-      "code_lines": 1246,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          6,
-          false,
-          "decl_doc"
-        ],
-        [
-          12,
-          false,
-          "mod_doc"
-        ],
-        [
-          334,
-          false,
-          "mod_doc"
-        ],
-        [
-          334,
-          false,
-          "decl_doc"
-        ],
-        [
-          586,
-          false,
-          "mod_doc"
-        ],
-        [
-          586,
-          false,
-          "decl_doc"
-        ],
-        [
-          654,
-          false,
-          "mod_doc"
-        ],
-        [
-          654,
-          false,
-          "decl_doc"
-        ],
-        [
-          680,
-          false,
-          "decl_doc"
-        ],
-        [
-          720,
-          false,
-          "decl_doc"
-        ],
-        [
-          891,
-          false,
-          "decl_doc"
-        ],
-        [
-          902,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "RubikCubicMaps/ThreeFaceModel.lean": {
-      "code_sha256": "c1ef40eabd3ca19376e63b407ee2643ab79563c74efd9bd95ec0e253762c1928",
-      "code_lines": 943,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          6,
-          false,
-          "mod_doc"
-        ],
-        [
-          22,
-          false,
-          "decl_doc"
-        ],
-        [
-          25,
-          false,
-          "decl_doc"
-        ],
-        [
-          102,
-          false,
-          "mod_doc"
-        ],
-        [
-          102,
-          false,
-          "decl_doc"
-        ],
-        [
-          254,
-          false,
-          "decl_doc"
-        ],
-        [
-          272,
-          false,
-          "mod_doc"
-        ],
-        [
-          272,
-          false,
-          "decl_doc"
-        ],
-        [
-          660,
-          false,
-          "mod_doc"
-        ],
-        [
-          660,
-          false,
-          "decl_doc"
-        ],
-        [
-          930,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "RubikCubicMaps/Transport.lean": {
-      "code_sha256": "630bebd433595ded9e4c4e6cab4c12e396e3bf830ff17168589ea8ce3330aa1e",
-      "code_lines": 7520,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          5,
-          false,
-          "mod_doc"
-        ],
-        [
-          5,
-          false,
-          "decl_doc"
-        ],
-        [
-          50,
-          false,
-          "mod_doc"
-        ],
-        [
-          54,
-          false,
-          "decl_doc"
-        ],
-        [
-          1122,
-          false,
-          "mod_doc"
-        ],
-        [
-          1190,
-          false,
-          "decl_doc"
-        ],
-        [
-          1201,
-          false,
-          "decl_doc"
-        ],
-        [
-          1211,
-          false,
-          "decl_doc"
-        ],
-        [
-          1226,
-          false,
-          "decl_doc"
-        ],
-        [
-          1268,
-          false,
-          "decl_doc"
-        ],
-        [
-          1301,
-          false,
-          "decl_doc"
-        ],
-        [
-          1326,
-          false,
-          "decl_doc"
-        ],
-        [
-          1413,
-          false,
-          "decl_doc"
-        ],
-        [
-          1842,
-          false,
-          "mod_doc"
-        ],
-        [
-          1846,
-          false,
-          "decl_doc"
-        ],
-        [
-          1847,
-          false,
-          "decl_doc"
-        ],
-        [
-          1849,
-          false,
-          "decl_doc"
-        ],
-        [
-          1881,
-          false,
-          "decl_doc"
-        ],
-        [
-          1885,
-          false,
-          "decl_doc"
-        ],
-        [
-          1910,
-          false,
-          "decl_doc"
-        ],
-        [
-          1915,
-          false,
-          "decl_doc"
-        ],
-        [
-          2235,
-          false,
-          "decl_doc"
-        ],
-        [
-          2377,
-          false,
-          "decl_doc"
-        ],
-        [
-          2380,
-          false,
-          "decl_doc"
-        ],
-        [
-          2383,
-          false,
-          "decl_doc"
-        ],
-        [
-          2394,
-          false,
-          "decl_doc"
-        ],
-        [
-          2529,
-          false,
-          "decl_doc"
-        ],
-        [
-          2583,
-          false,
-          "decl_doc"
-        ],
-        [
-          2592,
-          false,
-          "decl_doc"
-        ],
-        [
-          2598,
-          false,
-          "decl_doc"
-        ],
-        [
-          2621,
-          false,
-          "decl_doc"
-        ],
-        [
-          2622,
-          false,
-          "decl_doc"
-        ],
-        [
-          2649,
-          false,
-          "decl_doc"
-        ],
-        [
-          2724,
-          false,
-          "mod_doc"
-        ],
-        [
-          2724,
-          false,
-          "decl_doc"
-        ],
-        [
-          2775,
-          false,
-          "decl_doc"
-        ],
-        [
-          2845,
-          false,
-          "decl_doc"
-        ],
-        [
-          2911,
-          false,
-          "decl_doc"
-        ],
-        [
-          2968,
-          false,
-          "decl_doc"
-        ],
-        [
-          3074,
-          false,
-          "decl_doc"
-        ],
-        [
-          3163,
-          false,
-          "mod_doc"
-        ],
-        [
-          3346,
-          false,
-          "mod_doc"
-        ],
-        [
-          3346,
-          false,
-          "decl_doc"
-        ],
-        [
-          3353,
-          false,
-          "decl_doc"
-        ],
-        [
-          3436,
-          false,
-          "decl_doc"
-        ],
-        [
-          3685,
-          false,
-          "decl_doc"
-        ],
-        [
-          3696,
-          false,
-          "decl_doc"
-        ],
-        [
-          3869,
-          false,
-          "decl_doc"
-        ],
-        [
-          4062,
-          false,
-          "decl_doc"
-        ],
-        [
-          4242,
-          false,
-          "decl_doc"
-        ],
-        [
-          4386,
-          false,
-          "decl_doc"
-        ],
-        [
-          4647,
-          false,
-          "decl_doc"
-        ],
-        [
-          4711,
-          false,
-          "mod_doc"
-        ],
-        [
-          4747,
-          false,
-          "decl_doc"
-        ],
-        [
-          4873,
-          false,
-          "decl_doc"
-        ],
-        [
-          4997,
-          false,
-          "mod_doc"
-        ],
-        [
-          4997,
-          false,
-          "decl_doc"
-        ],
-        [
-          5002,
-          false,
-          "decl_doc"
-        ],
-        [
-          5007,
-          false,
-          "decl_doc"
-        ],
-        [
-          5018,
-          false,
-          "decl_doc"
-        ],
-        [
-          5125,
-          false,
-          "decl_doc"
-        ],
-        [
-          5228,
-          false,
-          "decl_doc"
-        ],
-        [
-          5426,
-          false,
-          "decl_doc"
-        ],
-        [
-          5430,
-          false,
-          "decl_doc"
-        ],
-        [
-          5434,
-          false,
-          "decl_doc"
-        ],
-        [
-          5517,
-          false,
-          "decl_doc"
-        ],
-        [
-          5687,
-          false,
-          "mod_doc"
-        ],
-        [
-          5806,
-          false,
-          "decl_doc"
-        ],
-        [
-          6003,
-          false,
-          "decl_doc"
-        ],
-        [
-          6152,
-          false,
-          "mod_doc"
-        ],
-        [
-          6152,
-          false,
-          "decl_doc"
-        ],
-        [
-          6296,
-          false,
-          "decl_doc"
-        ],
-        [
-          6882,
-          false,
-          "decl_doc"
-        ],
-        [
-          6902,
-          false,
-          "decl_doc"
-        ],
-        [
-          6967,
-          false,
-          "decl_doc"
-        ],
-        [
-          7286,
-          false,
-          "decl_doc"
-        ],
-        [
-          7415,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "RubikCubicMaps/Verify.lean": {
-      "code_sha256": "d6f3ae866f97a330babe0cdc5564cfcccaf5544340146757c57db73badb87fd4",
-      "code_lines": 372,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    }
-  },
-  "config_sha256": {
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "d56ca070ee3ece3c557320438ad91b14924007bfff3399be22a0c2e709201995",
-    "lakefile.toml": "9a37a7d6548990ebab5b3a637bfd712173f06c35d29719f54cf280b7324b003d"
-  },
-  "allow_native_decide": false,
-  "audit": {
-    "ok": true
-  },
-  "sanity": {
-    "ok": true,
-    "file": "Sanity.lean",
-    "spec_file": "Challenge.lean",
-    "theorems": [
-      "RubikCubicMaps.sanity_isCompatibleCoords_neg",
-      "RubikCubicMaps.sanity_permOnQuot_neg",
-      "RubikCubicMaps.sanity_threeFaceNext_pos",
-      "RubikCubicMaps.sanity_H2_pos",
-      "RubikCubicMaps.sanity_faceOf_neg",
-      "RubikCubicMaps.sanity_permOnQuot_pos",
-      "RubikCubicMaps.sanity_turnSideFn_neg",
-      "RubikCubicMaps.sanity_faceClassParitySubgroup_neg",
-      "RubikCubicMaps.sanity_projV_pos",
-      "RubikCubicMaps.sanity_threeFaceCornerEquiv_neg",
-      "RubikCubicMaps.sanity_turnSideInvFn_neg",
-      "RubikCubicMaps.sanity_subdividedSubgraph_neg",
-      "RubikCubicMaps.sanity_rubikGroup_neg",
-      "RubikCubicMaps.sanity_R_CE_pos",
-      "RubikCubicMaps.sanity_firstLawOfCubology_pos",
-      "RubikCubicMaps.sanity_firstLawOfCubology_neg",
-      "RubikCubicMaps.sanity_projCE_neg",
-      "RubikCubicMaps.sanity_H2_neg",
-      "RubikCubicMaps.sanity_isThreeFaceIso_pos",
-      "RubikCubicMaps.sanity_turnCornerFn_neg",
-      "RubikCubicMaps.sanity_t0Fin3_neg",
-      "RubikCubicMaps.sanity_t0Fin3_pos",
-      "RubikCubicMaps.sanity_pgl2_7_neg",
-      "RubikCubicMaps.sanity_turnCorner_neg",
-      "RubikCubicMaps.sanity_R_C_pos",
-      "RubikCubicMaps.sanity_isThreeFaceIso_neg",
-      "RubikCubicMaps.fin1_fullCycle",
-      "RubikCubicMaps.sanity_projCE_to_C_pos",
-      "RubikCubicMaps.sanity_H1_pos",
-      "RubikCubicMaps.sanity_threeFaceAllowed_pos",
-      "RubikCubicMaps.sanity_turnCornerInvFn_pos",
-      "RubikCubicMaps.sanity_orientedCubicMap_neg",
-      "RubikCubicMaps.sanity_rhoFin3_neg",
-      "RubikCubicMaps.sanity_thetaMap_rubik_card",
-      "RubikCubicMaps.sanity_permActFull_pos",
-      "RubikCubicMaps.sanity_R_V_neg",
-      "RubikCubicMaps.sanity_H3_pos",
-      "RubikCubicMaps.sanity_threeFaceK3Map_order",
-      "RubikCubicMaps.sanity_threeFaceNext_neg",
-      "RubikCubicMaps.sanity_isCompatibleCoords_pos",
-      "RubikCubicMaps.sanity_projC_to_V_pos",
-      "RubikCubicMaps.sanity_isFullCycle_neg",
-      "RubikCubicMaps.sanity_turnCornerFn_pos",
-      "RubikCubicMaps.sanity_vertexOf_neg",
-      "RubikCubicMaps.sanity_abZeroSum_neg",
-      "RubikCubicMaps.sanity_projV_neg",
-      "RubikCubicMaps.sanity_threeFaceAllowed_neg",
-      "RubikCubicMaps.sanity_vertexOf_pos",
-      "RubikCubicMaps.sanity_tetCovMap_nonempty",
-      "RubikCubicMaps.sanity_zeroSum_pos",
-      "RubikCubicMaps.sanity_threeFaceRev_pos",
-      "RubikCubicMaps.rhoFin3_fullCycle",
-      "RubikCubicMaps.sanity_mobiusFn_pos",
-      "RubikCubicMaps.sanity_threeFaceCornerEquiv_pos",
-      "RubikCubicMaps.sanity_rot_neg",
-      "RubikCubicMaps.sanity_edgeOf_neg",
-      "RubikCubicMaps.sanity_isMapCovering_pos",
-      "RubikCubicMaps.sanity_turnSideInvFn_pos",
-      "RubikCubicMaps.sanity_zeroSum_neg",
-      "RubikCubicMaps.sanity_threeFaceRev_neg",
-      "RubikCubicMaps.rhoFin3_sq_fullCycle",
-      "RubikCubicMaps.sanity_isFullCycle_pos",
-      "RubikCubicMaps.sanity_theorem_A_hyp_satisfiable",
-      "RubikCubicMaps.sanity_pgl2_7_pos",
-      "RubikCubicMaps.sanity_faceOf_pos",
-      "RubikCubicMaps.sanity_projCE_to_C_neg",
-      "RubikCubicMaps.sanity_threeFaceMatching_pos",
-      "RubikCubicMaps.sanity_H3_neg",
-      "RubikCubicMaps.sanity_threeFaceForcedPi_pos",
-      "RubikCubicMaps.sanity_subdividedSubgraph_pos",
-      "RubikCubicMaps.sanity_projCE_pos",
-      "RubikCubicMaps.sanity_permActFull_neg",
-      "RubikCubicMaps.sanity_faceClassParitySubgroup_pos",
-      "RubikCubicMaps.sanity_faceLength_neg",
-      "RubikCubicMaps.sanity_isMapCovering_neg",
-      "RubikCubicMaps.sanity_thetaMap_counts",
-      "RubikCubicMaps.sanity_edgeOf_pos",
-      "RubikCubicMaps.sanity_mobiusFn_neg",
-      "RubikCubicMaps.sanity_faceTurn_pos",
-      "RubikCubicMaps.sanity_permAct_neg",
-      "RubikCubicMaps.sanity_faceLength_pos",
-      "RubikCubicMaps.sanity_turnSide_neg",
-      "RubikCubicMaps.sanity_abZeroSum_pos",
-      "RubikCubicMaps.sanity_turnCornerInvFn_neg",
-      "RubikCubicMaps.sanity_signMod2_neg",
-      "RubikCubicMaps.sanity_R_C_neg",
-      "RubikCubicMaps.sanity_projC_to_V_neg",
-      "RubikCubicMaps.sanity_permAct_pos",
-      "RubikCubicMaps.sanity_turnCorner_pos",
-      "RubikCubicMaps.sanity_R_CE_neg",
-      "RubikCubicMaps.sanity_faceTurn_neg",
-      "RubikCubicMaps.sanity_R_V_pos",
-      "RubikCubicMaps.sanity_H1_neg",
-      "RubikCubicMaps.sanity_rot_pos",
-      "RubikCubicMaps.sanity_projC_neg",
-      "RubikCubicMaps.sanity_projC_pos",
-      "RubikCubicMaps.sanity_signMod2_pos",
-      "RubikCubicMaps.sanity_turnSideFn_pos",
-      "RubikCubicMaps.sanity_threeFaceMatching_neg",
-      "RubikCubicMaps.sanity_threeFaceForcedPi_neg",
-      "RubikCubicMaps.sanity_turnSide_pos"
-    ],
-    "nonvacuous_witnesses": 1,
-    "positive_tests": 52,
-    "negative_tests": 48,
-    "errors": []
-  },
-  "declarations_verified": 370,
-  "axioms_stdout_sha256": "399d2b2d326c70c017bb7f7ee67a57663c278ccf4e02c5011c38262d62c748a2",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -2301,15 +474,24 @@
       "RubikCubicMaps.CoveringTransportData.zC_rot": "∀ {D DQ : Type} [inst : Fintype D] [inst_1 : DecidableEq D] [inst_2 : Fintype DQ] [inst_3 : DecidableEq DQ]   {M : RubikCubicMaps.OrientedCubicMap D} {Q : RubikCubicMaps.OrientedCubicMap DQ} {π : D → DQ} {d : Nat}   (td : RubikCubicMaps.CoveringTransportData M Q π d) (q : DQ),   Eq (td.zC (EquivLike.toFunLike.coe Q.rot q)) (instHAdd.hAdd (td.zC q) 1)",
       "RubikCubicMaps.CoveringTransportData.zC_rot_symm": "∀ {D DQ : Type} [inst : Fintype D] [inst_1 : DecidableEq D] [inst_2 : Fintype DQ] [inst_3 : DecidableEq DQ]   {M : RubikCubicMaps.OrientedCubicMap D} {Q : RubikCubicMaps.OrientedCubicMap DQ} {π : D → DQ} {d : Nat}   (td : RubikCubicMaps.CoveringTransportData M Q π d) (q : DQ),   Eq (td.zC (EquivLike.toFunLike.coe (Equiv.symm Q.rot) q)) (instHSub.hSub (td.zC q) 1)",
       "RubikCubicMaps.CoveringTransportData.zS_rev": "∀ {D DQ : Type} [inst : Fintype D] [inst_1 : DecidableEq D] [inst_2 : Fintype DQ] [inst_3 : DecidableEq DQ]   {M : RubikCubicMaps.OrientedCubicMap D} {Q : RubikCubicMaps.OrientedCubicMap DQ} {π : D → DQ} {d : Nat}   (td : RubikCubicMaps.CoveringTransportData M Q π d) (q : DQ),   Eq (td.zS (EquivLike.toFunLike.coe Q.rev q)) (instHAdd.hAdd (td.zS q) 1)",
+      "RubikCubicMaps.IsMapCovering.apply_eq_iff": "∀ {D DQ : Type} [inst : Fintype D] [inst_1 : DecidableEq D] [inst_2 : Fintype DQ] [inst_3 : DecidableEq DQ]   {M : RubikCubicMaps.OrientedCubicMap D} {Q : RubikCubicMaps.OrientedCubicMap DQ} {π : D → DQ} {d : Nat}   (hcov : RubikCubicMaps.IsMapCovering M Q π d) (x y : D),   Iff (Eq (π x) (π y)) (And (hcov.fiberPartition.r (M.vertexOf x) (M.vertexOf y)) (Eq (M.faceOf x) (M.faceOf y)))",
       "RubikCubicMaps.IsMapCovering.card_darts": "∀ {D DQ : Type} [inst : Fintype D] [inst_1 : DecidableEq D] [inst_2 : Fintype DQ] [inst_3 : DecidableEq DQ]   {M : RubikCubicMaps.OrientedCubicMap D} {Q : RubikCubicMaps.OrientedCubicMap DQ} {π : D → DQ} {d : Nat},   RubikCubicMaps.IsMapCovering M Q π d → Eq (Nat.card D) (instHMul.hMul d (Nat.card DQ))",
       "RubikCubicMaps.IsMapCovering.card_edge": "∀ {D DQ : Type} [inst : Fintype D] [inst_1 : DecidableEq D] [inst_2 : Fintype DQ] [inst_3 : DecidableEq DQ]   {M : RubikCubicMaps.OrientedCubicMap D} {Q : RubikCubicMaps.OrientedCubicMap DQ} {π : D → DQ} {d : Nat},   RubikCubicMaps.IsMapCovering M Q π d → Eq (Nat.card M.Edge) (instHMul.hMul d (Nat.card Q.Edge))",
+      "RubikCubicMaps.IsMapCovering.card_fiberPartition_class": "∀ {D DQ : Type} [inst : Fintype D] [inst_1 : DecidableEq D] [inst_2 : Fintype DQ] [inst_3 : DecidableEq DQ]   {M : RubikCubicMaps.OrientedCubicMap D} {Q : RubikCubicMaps.OrientedCubicMap DQ} {π : D → DQ} {d : Nat}   (hcov : RubikCubicMaps.IsMapCovering M Q π d) (w : M.Vertex),   Eq (Finset.filter (fun v => hcov.fiberPartition.r v w) Finset.univ).card d",
       "RubikCubicMaps.IsMapCovering.card_vertex": "∀ {D DQ : Type} [inst : Fintype D] [inst_1 : DecidableEq D] [inst_2 : Fintype DQ] [inst_3 : DecidableEq DQ]   {M : RubikCubicMaps.OrientedCubicMap D} {Q : RubikCubicMaps.OrientedCubicMap DQ} {π : D → DQ} {d : Nat},   RubikCubicMaps.IsMapCovering M Q π d → Eq (Nat.card M.Vertex) (instHMul.hMul d (Nat.card Q.Vertex))",
       "RubikCubicMaps.IsMapCovering.comp": "∀ {D₁ D₂ D₃ : Type} [inst : Fintype D₁] [inst_1 : DecidableEq D₁] [inst_2 : Fintype D₂] [inst_3 : DecidableEq D₂]   [inst_4 : Fintype D₃] [inst_5 : DecidableEq D₃] {M₁ : RubikCubicMaps.OrientedCubicMap D₁}   {M₂ : RubikCubicMaps.OrientedCubicMap D₂} {M₃ : RubikCubicMaps.OrientedCubicMap D₃} {π₁ : D₁ → D₂} {π₂ : D₂ → D₃}   {d₁ d₂ : Nat},   RubikCubicMaps.IsMapCovering M₁ M₂ π₁ d₁ →     RubikCubicMaps.IsMapCovering M₂ M₃ π₂ d₂ →       RubikCubicMaps.IsMapCovering M₁ M₃ (Function.comp π₂ π₁) (instHMul.hMul d₁ d₂)",
+      "RubikCubicMaps.IsMapCovering.degree_eq_one_iff": "∀ {D DQ : Type} [inst : Fintype D] [inst_1 : DecidableEq D] [inst_2 : Fintype DQ] [inst_3 : DecidableEq DQ]   {M : RubikCubicMaps.OrientedCubicMap D} {Q : RubikCubicMaps.OrientedCubicMap DQ} {π : D → DQ} {d : Nat}   (hcov : RubikCubicMaps.IsMapCovering M Q π d), Iff (Eq d 1) (Eq hcov.fiberPartition Setoid.completeLattice.bot)",
+      "RubikCubicMaps.IsMapCovering.exists_dart_over": "∀ {D DQ : Type} [inst : Fintype D] [inst_1 : DecidableEq D] [inst_2 : Fintype DQ] [inst_3 : DecidableEq DQ]   {M : RubikCubicMaps.OrientedCubicMap D} {Q : RubikCubicMaps.OrientedCubicMap DQ} {π : D → DQ} {d : Nat}   (hcov : RubikCubicMaps.IsMapCovering M Q π d) {v : M.Vertex} {y : DQ},   Eq (hcov.projV v) (Q.vertexOf y) → Exists fun x => And (Eq (M.vertexOf x) v) (Eq (π x) y)",
+      "RubikCubicMaps.IsMapCovering.exists_iso_of_fiberPartition_eq": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] {M : RubikCubicMaps.OrientedCubicMap D} {DQ DQ' : Type}   [inst_2 : Fintype DQ] [inst_3 : DecidableEq DQ] [inst_4 : Fintype DQ'] [inst_5 : DecidableEq DQ']   {Q : RubikCubicMaps.OrientedCubicMap DQ} {Q' : RubikCubicMaps.OrientedCubicMap DQ'} {π : D → DQ} {π' : D → DQ'}   {d d' : Nat} (hcov : RubikCubicMaps.IsMapCovering M Q π d) (hcov' : RubikCubicMaps.IsMapCovering M Q' π' d'),   Eq hcov.fiberPartition hcov'.fiberPartition →     Exists fun e => And (RubikCubicMaps.IsMapIso Q Q' e) (∀ (x : D), Eq (EquivLike.toFunLike.coe e (π x)) (π' x))",
       "RubikCubicMaps.IsMapCovering.faceEquiv_faceOf": "∀ {D DQ : Type} [inst : Fintype D] [inst_1 : DecidableEq D] [inst_2 : Fintype DQ] [inst_3 : DecidableEq DQ]   {M : RubikCubicMaps.OrientedCubicMap D} {Q : RubikCubicMaps.OrientedCubicMap DQ} {π : D → DQ} {d : Nat}   (hcov : RubikCubicMaps.IsMapCovering M Q π d) (x : D),   Eq (EquivLike.toFunLike.coe hcov.faceEquiv (M.faceOf x)) (Q.faceOf (π x))",
       "RubikCubicMaps.IsMapCovering.faceNext_symm": "∀ {D DQ : Type} [inst : Fintype D] [inst_1 : DecidableEq D] [inst_2 : Fintype DQ] [inst_3 : DecidableEq DQ]   {M : RubikCubicMaps.OrientedCubicMap D} {Q : RubikCubicMaps.OrientedCubicMap DQ} {π : D → DQ} {d : Nat},   RubikCubicMaps.IsMapCovering M Q π d →     ∀ (x : D),       Eq (π (EquivLike.toFunLike.coe (Equiv.symm M.faceNext) x)) (EquivLike.toFunLike.coe (Equiv.symm Q.faceNext) (π x))",
       "RubikCubicMaps.IsMapCovering.faceOf_eq_iff": "∀ {D DQ : Type} [inst : Fintype D] [inst_1 : DecidableEq D] [inst_2 : Fintype DQ] [inst_3 : DecidableEq DQ]   {M : RubikCubicMaps.OrientedCubicMap D} {Q : RubikCubicMaps.OrientedCubicMap DQ} {π : D → DQ} {d : Nat}   (hcov : RubikCubicMaps.IsMapCovering M Q π d) (x : D) (F : M.Face),   Iff (Eq (M.faceOf x) F) (Eq (Q.faceOf (π x)) (EquivLike.toFunLike.coe hcov.faceEquiv F))",
+      "RubikCubicMaps.IsMapCovering.fiberPartition_isStablePartition": "∀ {D DQ : Type} [inst : Fintype D] [inst_1 : DecidableEq D] [inst_2 : Fintype DQ] [inst_3 : DecidableEq DQ]   {M : RubikCubicMaps.OrientedCubicMap D} {Q : RubikCubicMaps.OrientedCubicMap DQ} {π : D → DQ} {d : Nat}   (hcov : RubikCubicMaps.IsMapCovering M Q π d), M.IsStablePartition hcov.fiberPartition",
+      "RubikCubicMaps.IsMapCovering.minimal_iff_fiberPartition_eq_colorRefinement": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] {M : RubikCubicMaps.OrientedCubicMap D} {DQ : Type}   [inst_2 : Fintype DQ] [inst_3 : DecidableEq DQ] {Q : RubikCubicMaps.OrientedCubicMap DQ} {π : D → DQ} {d : Nat}   (hcov : RubikCubicMaps.IsMapCovering M Q π d),   Iff     (∀ (n' d' : Nat) (Q' : RubikCubicMaps.OrientedCubicMap (Fin n')) (π' : DQ → Fin n'),       RubikCubicMaps.IsMapCovering Q Q' π' d' → Eq d' 1)     (Eq hcov.fiberPartition M.colorRefinement)",
       "RubikCubicMaps.IsMapCovering.of_isMapIso": "∀ {D DQ : Type} [inst : Fintype D] [inst_1 : DecidableEq D] [inst_2 : Fintype DQ] [inst_3 : DecidableEq DQ]   {M : RubikCubicMaps.OrientedCubicMap D} {Q : RubikCubicMaps.OrientedCubicMap DQ} {e : Equiv D DQ},   RubikCubicMaps.IsMapIso M Q e → RubikCubicMaps.IsMapCovering M Q (EquivLike.toFunLike.coe e) 1",
       "RubikCubicMaps.IsMapCovering.projF_surjective": "∀ {D DQ : Type} [inst : Fintype D] [inst_1 : DecidableEq D] [inst_2 : Fintype DQ] [inst_3 : DecidableEq DQ]   {M : RubikCubicMaps.OrientedCubicMap D} {Q : RubikCubicMaps.OrientedCubicMap DQ} {π : D → DQ} {d : Nat}   (hcov : RubikCubicMaps.IsMapCovering M Q π d), Function.Surjective hcov.projF",
+      "RubikCubicMaps.IsMapCovering.projV_turnVertex": "∀ {D DQ : Type} [inst : Fintype D] [inst_1 : DecidableEq D] [inst_2 : Fintype DQ] [inst_3 : DecidableEq DQ]   {M : RubikCubicMaps.OrientedCubicMap D} {Q : RubikCubicMaps.OrientedCubicMap DQ} {π : D → DQ} {d : Nat}   (hcov : RubikCubicMaps.IsMapCovering M Q π d) (F : M.Face) (v : M.Vertex),   Eq (hcov.projV (EquivLike.toFunLike.coe (M.turnVertex F) v))     (EquivLike.toFunLike.coe (Q.turnVertex (EquivLike.toFunLike.coe hcov.faceEquiv F)) (hcov.projV v))",
+      "RubikCubicMaps.IsMapCovering.projV_vertexOf": "∀ {D DQ : Type} [inst : Fintype D] [inst_1 : DecidableEq D] [inst_2 : Fintype DQ] [inst_3 : DecidableEq DQ]   {M : RubikCubicMaps.OrientedCubicMap D} {Q : RubikCubicMaps.OrientedCubicMap DQ} {π : D → DQ} {d : Nat}   (hcov : RubikCubicMaps.IsMapCovering M Q π d) (x : D), Eq (hcov.projV (M.vertexOf x)) (Q.vertexOf (π x))",
       "RubikCubicMaps.IsMapCovering.rot": "∀ {D DQ : Type} [inst : Fintype D] [inst_1 : DecidableEq D] [inst_2 : Fintype DQ] [inst_3 : DecidableEq DQ]   {M : RubikCubicMaps.OrientedCubicMap D} {Q : RubikCubicMaps.OrientedCubicMap DQ} {π : D → DQ} {d : Nat},   RubikCubicMaps.IsMapCovering M Q π d →     ∀ (x : D), Eq (π (EquivLike.toFunLike.coe M.rot x)) (EquivLike.toFunLike.coe Q.rot (π x))",
       "RubikCubicMaps.IsMapCovering.rot_symm": "∀ {D DQ : Type} [inst : Fintype D] [inst_1 : DecidableEq D] [inst_2 : Fintype DQ] [inst_3 : DecidableEq DQ]   {M : RubikCubicMaps.OrientedCubicMap D} {Q : RubikCubicMaps.OrientedCubicMap DQ} {π : D → DQ} {d : Nat},   RubikCubicMaps.IsMapCovering M Q π d →     ∀ (x : D), Eq (π (EquivLike.toFunLike.coe (Equiv.symm M.rot) x)) (EquivLike.toFunLike.coe (Equiv.symm Q.rot) (π x))",
       "RubikCubicMaps.IsMapCovering.surjective": "∀ {D DQ : Type} [inst : Fintype D] [inst_1 : DecidableEq D] [inst_2 : Fintype DQ] [inst_3 : DecidableEq DQ]   {M : RubikCubicMaps.OrientedCubicMap D} {Q : RubikCubicMaps.OrientedCubicMap DQ} {π : D → DQ} {d : Nat},   RubikCubicMaps.IsMapCovering M Q π d → Function.Surjective π",
@@ -2322,6 +504,11 @@
       "RubikCubicMaps.IsMapIso.turnCorner_conj": "∀ {D₁ D₂ : Type} [inst : Fintype D₁] [inst_1 : DecidableEq D₁] [inst_2 : Fintype D₂] [inst_3 : DecidableEq D₂]   {M₁ : RubikCubicMaps.OrientedCubicMap D₁} {M₂ : RubikCubicMaps.OrientedCubicMap D₂} {e : Equiv D₁ D₂}   (h : RubikCubicMaps.IsMapIso M₁ M₂ e) (F : M₁.Face),   Eq (EquivLike.toFunLike.coe e.permCongr (M₁.turnCorner F)) (M₂.turnCorner (EquivLike.toFunLike.coe h.faceEquiv F))",
       "RubikCubicMaps.IsMapIso.turnSide_conj": "∀ {D₁ D₂ : Type} [inst : Fintype D₁] [inst_1 : DecidableEq D₁] [inst_2 : Fintype D₂] [inst_3 : DecidableEq D₂]   {M₁ : RubikCubicMaps.OrientedCubicMap D₁} {M₂ : RubikCubicMaps.OrientedCubicMap D₂} {e : Equiv D₁ D₂}   (h : RubikCubicMaps.IsMapIso M₁ M₂ e) (F : M₁.Face),   Eq (EquivLike.toFunLike.coe e.permCongr (M₁.turnSide F)) (M₂.turnSide (EquivLike.toFunLike.coe h.faceEquiv F))",
       "RubikCubicMaps.IsMapIso.zpow_faceNext": "∀ {D₁ D₂ : Type} [inst : Fintype D₁] [inst_1 : DecidableEq D₁] [inst_2 : Fintype D₂] [inst_3 : DecidableEq D₂]   {M₁ : RubikCubicMaps.OrientedCubicMap D₁} {M₂ : RubikCubicMaps.OrientedCubicMap D₂} {e : Equiv D₁ D₂},   RubikCubicMaps.IsMapIso M₁ M₂ e →     ∀ (k : Int) (d : D₁),       Eq (EquivLike.toFunLike.coe e (EquivLike.toFunLike.coe (instHPow.hPow M₁.faceNext k) d))         (EquivLike.toFunLike.coe (instHPow.hPow M₂.faceNext k) (EquivLike.toFunLike.coe e d))",
+      "RubikCubicMaps.OrientedCubicMap.IsStablePartition.exists_covering": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] {M : RubikCubicMaps.OrientedCubicMap D} {r : Setoid M.Vertex},   M.IsStablePartition r →     Exists fun n => Exists fun d => Exists fun Q => Exists fun π => Exists fun hcov => Eq hcov.fiberPartition r",
+      "RubikCubicMaps.OrientedCubicMap.IsStablePartition.le_colorRefinement": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] {M : RubikCubicMaps.OrientedCubicMap D} {r : Setoid M.Vertex},   M.IsStablePartition r → Setoid.instLE_mathlib.le r M.colorRefinement",
+      "RubikCubicMaps.OrientedCubicMap.IsStablePartition.le_coloringRound": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] {M : RubikCubicMaps.OrientedCubicMap D} {r : Setoid M.Vertex},   M.IsStablePartition r → ∀ (n : Nat), Setoid.instLE_mathlib.le r (M.coloringRound n)",
+      "RubikCubicMaps.OrientedCubicMap.SameFaceTriple.exists_dart": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) {d : D} {w : M.Vertex},   M.SameFaceTriple (M.vertexOf d) w → Exists fun d' => And (Eq (M.vertexOf d') w) (Eq (M.faceOf d') (M.faceOf d))",
+      "RubikCubicMaps.OrientedCubicMap.SameFaceTriple.faceOf_rot": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) {d₁ d₂ : D},   M.SameFaceTriple (M.vertexOf d₁) (M.vertexOf d₂) →     Eq (M.faceOf d₁) (M.faceOf d₂) →       Eq (M.faceOf (EquivLike.toFunLike.coe M.rot d₁)) (M.faceOf (EquivLike.toFunLike.coe M.rot d₂))",
       "RubikCubicMaps.OrientedCubicMap.card_darts_eq_three_mul_vertex": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D),   Eq (Nat.card D) (instHMul.hMul 3 (Nat.card M.Vertex))",
       "RubikCubicMaps.OrientedCubicMap.card_darts_eq_two_mul_edge": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D),   Eq (Nat.card D) (instHMul.hMul 2 (Nat.card M.Edge))",
       "RubikCubicMaps.OrientedCubicMap.card_edge_fiber": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) (e : M.Edge),   Eq (Finset.filter (fun d => Eq (M.edgeOf d) e) Finset.univ).card 2",
@@ -2331,6 +518,9 @@
       "RubikCubicMaps.OrientedCubicMap.card_support_turnEdge": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) (F : M.Face),   Eq (M.turnEdge F).support.card (M.faceLength F)",
       "RubikCubicMaps.OrientedCubicMap.card_support_turnVertex": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) (F : M.Face),   Eq (M.turnVertex F).support.card (M.faceLength F)",
       "RubikCubicMaps.OrientedCubicMap.card_vertex_fiber": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) (v : M.Vertex),   Eq (Finset.filter (fun d => Eq (M.vertexOf d) v) Finset.univ).card 3",
+      "RubikCubicMaps.OrientedCubicMap.colorRefinement_isStablePartition": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D),   M.IsStablePartition M.colorRefinement",
+      "RubikCubicMaps.OrientedCubicMap.coloringRound_le_initialColoring": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) (n : Nat),   Setoid.instLE_mathlib.le (M.coloringRound n) M.initialColoring",
+      "RubikCubicMaps.OrientedCubicMap.coloringRound_succ_le": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) (n : Nat),   Setoid.instLE_mathlib.le (M.coloringRound (instHAdd.hAdd n 1)) (M.coloringRound n)",
       "RubikCubicMaps.OrientedCubicMap.comm_zpowers": "∀ {D : Type} {a p : Equiv.Perm D},   (∀ (d : D),       Eq (EquivLike.toFunLike.coe p (EquivLike.toFunLike.coe a d))         (EquivLike.toFunLike.coe a (EquivLike.toFunLike.coe p d))) →     ∀ (g : Equiv.Perm D),       SetLike.instMembership.mem (Subgroup.zpowers a) g →         ∀ (d : D),           Eq (EquivLike.toFunLike.coe p (EquivLike.toFunLike.coe g d))             (EquivLike.toFunLike.coe g (EquivLike.toFunLike.coe p d))",
       "RubikCubicMaps.OrientedCubicMap.cubic_euler": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D),   And (instLENat.le (instHMul.hMul 2 (Nat.card M.Face)) (instHAdd.hAdd (Nat.card M.Vertex) 4))     (Nat.instDvd.dvd 4 (instHSub.hSub (instHAdd.hAdd (Nat.card M.Vertex) 4) (instHMul.hMul 2 (Nat.card M.Face))))",
       "RubikCubicMaps.OrientedCubicMap.distinct_edge_face'": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) (d : D),   Ne (M.faceOf (EquivLike.toFunLike.coe M.rev d)) (M.faceOf d)",
@@ -2345,18 +535,25 @@
       "RubikCubicMaps.OrientedCubicMap.euler_ineq": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D),   instLENat.le (instHAdd.hAdd (Nat.card M.Vertex) (Nat.card M.Face)) (instHAdd.hAdd (Nat.card M.Edge) 2)",
       "RubikCubicMaps.OrientedCubicMap.euler_parity": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D),   Even (instHAdd.hAdd (instHAdd.hAdd (Nat.card M.Vertex) (Nat.card M.Edge)) (Nat.card M.Face))",
       "RubikCubicMaps.OrientedCubicMap.even_card_vertex": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D),   Even (Nat.card M.Vertex)",
+      "RubikCubicMaps.OrientedCubicMap.exists_coloringRound_succ_eq": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D),   Exists fun n => Eq (M.coloringRound (instHAdd.hAdd n 1)) (M.coloringRound n)",
       "RubikCubicMaps.OrientedCubicMap.faceNext_eq_rot_mul_rev": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D),   Eq M.faceNext (instHMul.hMul M.rot M.rev)",
       "RubikCubicMaps.OrientedCubicMap.faceOf_eq_iff": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) (d₁ d₂ : D),   Iff (Eq (M.faceOf d₁) (M.faceOf d₂)) (Exists fun k => Eq (EquivLike.toFunLike.coe (instHPow.hPow M.faceNext k) d₁) d₂)",
       "RubikCubicMaps.OrientedCubicMap.faceOf_faceNext'": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) (d : D),   Eq (M.faceOf (EquivLike.toFunLike.coe M.faceNext d)) (M.faceOf d)",
       "RubikCubicMaps.OrientedCubicMap.faceOf_faceNext_symm'": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) (d : D),   Eq (M.faceOf (EquivLike.toFunLike.coe (Equiv.symm M.faceNext) d)) (M.faceOf d)",
+      "RubikCubicMaps.OrientedCubicMap.faceOf_rot_ne": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) (d : D),   Ne (M.faceOf (EquivLike.toFunLike.coe M.rot d)) (M.faceOf d)",
+      "RubikCubicMaps.OrientedCubicMap.faceOf_rot_rot_ne": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) (d : D),   Ne (M.faceOf (EquivLike.toFunLike.coe M.rot (EquivLike.toFunLike.coe M.rot d))) (M.faceOf d)",
       "RubikCubicMaps.OrientedCubicMap.faceOf_zpow_faceNext": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) (k : Int) (d : D),   Eq (M.faceOf (EquivLike.toFunLike.coe (instHPow.hPow M.faceNext k) d)) (M.faceOf d)",
       "RubikCubicMaps.OrientedCubicMap.four_le_card_vertex_of_four_le_face": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D),   instLENat.le 4 (Nat.card M.Face) → instLENat.le 4 (Nat.card M.Vertex)",
       "RubikCubicMaps.OrientedCubicMap.isMapIso_transportEquiv": "∀ {D D' : Type} [inst : Fintype D] [inst_1 : DecidableEq D] [inst_2 : Fintype D'] [inst_3 : DecidableEq D']   (M : RubikCubicMaps.OrientedCubicMap D) (e : Equiv D D'), RubikCubicMaps.IsMapIso M (M.transportEquiv e) e",
+      "RubikCubicMaps.OrientedCubicMap.isStablePartition_bot": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] {M : RubikCubicMaps.OrientedCubicMap D},   M.IsStablePartition Setoid.completeLattice.bot",
       "RubikCubicMaps.OrientedCubicMap.nonempty_edge": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D), Nonempty M.Edge",
       "RubikCubicMaps.OrientedCubicMap.nonempty_face": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D), Nonempty M.Face",
       "RubikCubicMaps.OrientedCubicMap.nonempty_vertex": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D), Nonempty M.Vertex",
+      "RubikCubicMaps.OrientedCubicMap.not_isStablePartition_top": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] {M : RubikCubicMaps.OrientedCubicMap D},   Not (M.IsStablePartition Setoid.completeLattice.top)",
+      "RubikCubicMaps.OrientedCubicMap.not_sameFaceTriple_rev": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) (d : D),   Not (M.SameFaceTriple (M.vertexOf d) (M.vertexOf (EquivLike.toFunLike.coe M.rev d)))",
       "RubikCubicMaps.OrientedCubicMap.projCE_to_C_surjective": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D),   Function.Surjective (MonoidHom.instFunLike.coe M.projCE_to_C)",
       "RubikCubicMaps.OrientedCubicMap.projC_to_V_surjective": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D),   Function.Surjective (MonoidHom.instFunLike.coe M.projC_to_V)",
+      "RubikCubicMaps.OrientedCubicMap.refineColoring_iff_successors": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) {r : Setoid M.Vertex},   Setoid.instLE_mathlib.le r M.initialColoring →     ∀ (v w : M.Vertex),       Iff ((M.refineColoring r).r v w)         (And (r.r v w)           (∀ (x y : D),             Eq (M.vertexOf x) v →               Eq (M.vertexOf y) w →                 Eq (M.faceOf x) (M.faceOf y) →                   r.r (M.vertexOf (EquivLike.toFunLike.coe M.faceNext x))                     (M.vertexOf (EquivLike.toFunLike.coe M.faceNext y))))",
       "RubikCubicMaps.OrientedCubicMap.rev_apply_rev": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D) (d : D),   Eq (EquivLike.toFunLike.coe M.rev (EquivLike.toFunLike.coe M.rev d)) d",
       "RubikCubicMaps.OrientedCubicMap.rev_inv_eq": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D),   Eq (Equiv.Perm.instInv.inv M.rev) M.rev",
       "RubikCubicMaps.OrientedCubicMap.rev_symm_eq": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D),   Eq (Equiv.symm M.rev) M.rev",
@@ -2446,10 +643,12 @@
       "RubikCubicMaps.exists_alternating_map1": "∀ {α : Type u_1} [inst : Fintype α] [inst_1 : DecidableEq α],   instLENat.le 3 (Fintype.card α) →     ∀ (x y : α),       Exists fun g => And (SetLike.instMembership.mem (alternatingGroup α) g) (Eq (EquivLike.toFunLike.coe g x) y)",
       "RubikCubicMaps.exists_alternating_map2": "∀ {α : Type u_1} [inst : Fintype α] [inst_1 : DecidableEq α],   instLENat.le 4 (Fintype.card α) →     ∀ {x₁ x₂ y₁ y₂ : α},       Ne x₁ x₂ →         Ne y₁ y₂ →           Exists fun g =>             And (SetLike.instMembership.mem (alternatingGroup α) g)               (And (Eq (EquivLike.toFunLike.coe g x₁) y₁) (Eq (EquivLike.toFunLike.coe g x₂) y₂))",
       "RubikCubicMaps.exists_alternating_map3": "∀ {α : Type u_1} [inst : Fintype α] [inst_1 : DecidableEq α],   instLENat.le 5 (Fintype.card α) →     ∀ {x₁ x₂ x₃ y₁ y₂ y₃ : α},       Ne x₁ x₂ →         Ne x₁ x₃ →           Ne x₂ x₃ →             Ne y₁ y₂ →               Ne y₁ y₃ →                 Ne y₂ y₃ →                   Exists fun g =>                     And (SetLike.instMembership.mem (alternatingGroup α) g)                       (And (Eq (EquivLike.toFunLike.coe g x₁) y₁)                         (And (Eq (EquivLike.toFunLike.coe g x₂) y₂) (Eq (EquivLike.toFunLike.coe g x₃) y₃)))",
+      "RubikCubicMaps.exists_colorRefinement_quotient": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] (M : RubikCubicMaps.OrientedCubicMap D),   Exists fun n =>     Exists fun d =>       Exists fun Q =>         Exists fun π =>           Exists fun hcov =>             And (Eq hcov.fiberPartition M.colorRefinement)               (∀ (n' d' : Nat) (Q' : RubikCubicMaps.OrientedCubicMap (Fin n')) (π' : Fin n → Fin n'),                 RubikCubicMaps.IsMapCovering Q Q' π' d' → Eq d' 1)",
       "RubikCubicMaps.exists_commutator_ne_one_of_ne_one": "∀ {α : Type u_1} [inst : Fintype α] [inst_1 : DecidableEq α],   instLENat.le 4 (Fintype.card α) →     ∀ {σ : Equiv.Perm α},       Ne σ 1 →         Exists fun a =>           And (SetLike.instMembership.mem (alternatingGroup α) a)             (Ne               (instHMul.hMul (instHMul.hMul (instHMul.hMul σ a) (Equiv.Perm.instInv.inv σ)) (Equiv.Perm.instInv.inv a))               1)",
       "RubikCubicMaps.exists_commutator_threeCycle_card3": "∀ {α : Type u_1} [inst : Fintype α] [inst_1 : DecidableEq α],   Eq (Fintype.card α) 3 →     ∀ {σ : Equiv.Perm α},       Eq (MonoidHom.instFunLike.coe Equiv.Perm.sign σ) (-1) →         Exists fun c =>           Exists fun x =>             Exists fun y =>               Exists fun z =>                 And (SetLike.instMembership.mem (alternatingGroup α) c)                   (And (Ne x y)                     (And (Ne y z)                       (And (Ne x z)                         (Eq                           (instHMul.hMul (instHMul.hMul (instHMul.hMul σ c) (Equiv.Perm.instInv.inv σ))                             (Equiv.Perm.instInv.inv c))                           (RubikCubicMaps.permThreeCycle x y z)))))",
       "RubikCubicMaps.exists_commutator_threeCycle_card4": "∀ {α : Type u_1} [inst : Fintype α] [inst_1 : DecidableEq α],   Eq (Fintype.card α) 4 →     ∀ {σ : Equiv.Perm α},       Eq (MonoidHom.instFunLike.coe Equiv.Perm.sign σ) (-1) →         Exists fun c =>           Exists fun x =>             Exists fun y =>               Exists fun z =>                 And (SetLike.instMembership.mem (alternatingGroup α) c)                   (And (Ne x y)                     (And (Ne y z)                       (And (Ne x z)                         (Eq                           (instHMul.hMul (instHMul.hMul (instHMul.hMul σ c) (Equiv.Perm.instInv.inv σ))                             (Equiv.Perm.instInv.inv c))                           (RubikCubicMaps.permThreeCycle x y z)))))",
       "RubikCubicMaps.exists_covering_of_dart_setoid": "∀ {DQ : Type} [inst : Fintype DQ] [inst_1 : DecidableEq DQ] (Q : RubikCubicMaps.OrientedCubicMap DQ) (rD : Setoid DQ)   (d' : Nat),   instLTNat.lt 0 d' →     (∀ (d₁ d₂ : DQ), rD.r d₁ d₂ → Eq (Q.faceOf d₁) (Q.faceOf d₂)) →       (∀ (d₁ d₂ : DQ), rD.r d₁ d₂ → rD.r (EquivLike.toFunLike.coe Q.rev d₁) (EquivLike.toFunLike.coe Q.rev d₂)) →         (∀ (d₁ d₂ : DQ),             rD.r d₁ d₂ → rD.r (EquivLike.toFunLike.coe Q.faceNext d₁) (EquivLike.toFunLike.coe Q.faceNext d₂)) →           (∀ (d : DQ), Not (rD.r (EquivLike.toFunLike.coe Q.faceNext d) d)) →             (∀ (d₀ : DQ), Eq (Finset.filter (fun d => rD.r d d₀) Finset.univ).card d') →               Exists fun n' => Exists fun Q' => Exists fun π' => RubikCubicMaps.IsMapCovering Q Q' π' d'",
+      "RubikCubicMaps.exists_covering_of_dart_setoid_fibers": "∀ {DQ : Type} [inst : Fintype DQ] [inst_1 : DecidableEq DQ] (Q : RubikCubicMaps.OrientedCubicMap DQ) (rD : Setoid DQ)   (d' : Nat),   instLTNat.lt 0 d' →     (∀ (d₁ d₂ : DQ), rD.r d₁ d₂ → Eq (Q.faceOf d₁) (Q.faceOf d₂)) →       (∀ (d₁ d₂ : DQ), rD.r d₁ d₂ → rD.r (EquivLike.toFunLike.coe Q.rev d₁) (EquivLike.toFunLike.coe Q.rev d₂)) →         (∀ (d₁ d₂ : DQ),             rD.r d₁ d₂ → rD.r (EquivLike.toFunLike.coe Q.faceNext d₁) (EquivLike.toFunLike.coe Q.faceNext d₂)) →           (∀ (d : DQ), Not (rD.r (EquivLike.toFunLike.coe Q.faceNext d) d)) →             (∀ (d₀ : DQ), Eq (Finset.filter (fun d => rD.r d d₀) Finset.univ).card d') →               Exists fun n' =>                 Exists fun Q' =>                   Exists fun π' =>                     And (RubikCubicMaps.IsMapCovering Q Q' π' d')                       (∀ (d₁ d₂ : DQ), Iff (Eq (π' d₁) (π' d₂)) (rD.r d₁ d₂))",
       "RubikCubicMaps.exists_covering_transport": "∀ {D DQ : Type} [inst : Fintype D] [inst_1 : DecidableEq D] [inst_2 : Fintype DQ] [inst_3 : DecidableEq DQ]   (M : RubikCubicMaps.OrientedCubicMap D) (Q : RubikCubicMaps.OrientedCubicMap DQ) (π : D → DQ) (d : Nat),   RubikCubicMaps.IsMapCovering M Q π d → Nonempty (RubikCubicMaps.CoveringTransportData M Q π d)",
       "RubikCubicMaps.exists_even_face_miss_two": "∀ {DQ : Type} [inst : Fintype DQ] [inst_1 : DecidableEq DQ] (Q : RubikCubicMaps.OrientedCubicMap DQ),   instLENat.le 4 (Nat.card Q.Face) →     (Exists fun F => Even (Q.faceLength F)) →       Exists fun F₀ =>         And (Even (Q.faceLength F₀)) (instLENat.le (instHAdd.hAdd (Q.faceLength F₀) 2) (Nat.card Q.Vertex))",
       "RubikCubicMaps.exists_max_threeFace_pair": "∀ {k : Nat},   Odd k →     instLENat.le 5 k →       Exists fun a =>         Exists fun b =>           And (RubikCubicMaps.IsFullCycle a)             (And (RubikCubicMaps.IsFullCycle b)               (And (RubikCubicMaps.IsFullCycle (instHMul.hMul (Equiv.Perm.instInv.inv b) a))                 (Eq (Subgroup.closure (Set.instInsert.insert a (Set.instSingletonSet.singleton b)))                   (alternatingGroup (Fin k)))))",
@@ -2485,7 +684,9 @@
       "RubikCubicMaps.mem_baseJointGroup_of_exists_even": "∀ {DQ : Type} [inst : Fintype DQ] [inst_1 : DecidableEq DQ] (Q : RubikCubicMaps.OrientedCubicMap DQ),   (Exists fun F => Even (Q.faceLength F)) →     ∀ (p : Prod (Equiv.Perm Q.Vertex) (Equiv.Perm Q.Edge)),       Iff (SetLike.instMembership.mem (RubikCubicMaps.baseJointGroup Q) p)         (Eq (MonoidHom.instFunLike.coe Equiv.Perm.sign p.fst) (MonoidHom.instFunLike.coe Equiv.Perm.sign p.snd))",
       "RubikCubicMaps.mem_normal_of_abelian_quotient": "∀ {G : Type u_1} [inst : Group G] (N : Subgroup G) [inst_1 : N.Normal],   (∀ (a b : QuotientGroup.instHasQuotientSubgroup.Quotient G N), Eq (instHMul.hMul a b) (instHMul.hMul b a)) →     ∀ {g : G}, Eq (MonoidHom.instFunLike.coe Abelianization.of g) 1 → SetLike.instMembership.mem N g",
       "RubikCubicMaps.mem_normal_of_two_gen_comm": "∀ {G : Type u_1} [inst : Group G] (x y : G),   Eq (Subgroup.closure (Set.instInsert.insert x (Set.instSingletonSet.singleton y))) Subgroup.instTop.top →     ∀ (N : Subgroup G) [N.Normal],       SetLike.instMembership.mem N           (instHMul.hMul (instHMul.hMul (instHMul.hMul x y) (DivisionMonoid.toDivInvOneMonoid.toInvOneClass.inv x))             (DivisionMonoid.toDivInvOneMonoid.toInvOneClass.inv y)) →         ∀ {g : G}, Eq (MonoidHom.instFunLike.coe Abelianization.of g) 1 → SetLike.instMembership.mem N g",
+      "RubikCubicMaps.minimal_iff_stablePartition_eq_bot": "∀ {DQ : Type} [inst : Fintype DQ] [inst_1 : DecidableEq DQ] (Q : RubikCubicMaps.OrientedCubicMap DQ),   Iff     (∀ (n' d' : Nat) (Q' : RubikCubicMaps.OrientedCubicMap (Fin n')) (π' : DQ → Fin n'),       RubikCubicMaps.IsMapCovering Q Q' π' d' → Eq d' 1)     (∀ (r : Setoid Q.Vertex), Q.IsStablePartition r → Eq r Setoid.completeLattice.bot)",
       "RubikCubicMaps.minimal_quotient_joint_image": "RubikCubicMaps.JonesCycleTheorem →   ∀ {DQ : Type} [inst : Fintype DQ] [inst_1 : DecidableEq DQ] (Q : RubikCubicMaps.OrientedCubicMap DQ),     instLENat.le 4 (Nat.card Q.Face) →       (∀ (n' d' : Nat) (Q' : RubikCubicMaps.OrientedCubicMap (Fin n')) (π' : DQ → Fin n'),           RubikCubicMaps.IsMapCovering Q Q' π' d' → Eq d' 1) →         And           ((∀ (F : Q.Face), Odd (Q.faceLength F)) →             Eq (RubikCubicMaps.jointMoveGroup Q) ((alternatingGroup Q.Vertex).prod (alternatingGroup Q.Edge)))           (Not (∀ (F : Q.Face), Odd (Q.faceLength F)) →             Eq (RubikCubicMaps.jointMoveGroup Q) (RubikCubicMaps.quotEqualParitySubgroup Q.Vertex Q.Edge))",
+      "RubikCubicMaps.minimal_quotient_unique": "∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] {M : RubikCubicMaps.OrientedCubicMap D} {DQ DQ' : Type}   [inst_2 : Fintype DQ] [inst_3 : DecidableEq DQ] [inst_4 : Fintype DQ'] [inst_5 : DecidableEq DQ']   {Q : RubikCubicMaps.OrientedCubicMap DQ} {Q' : RubikCubicMaps.OrientedCubicMap DQ'} {π : D → DQ} {π' : D → DQ'}   {d d' : Nat},   RubikCubicMaps.IsMapCovering M Q π d →     RubikCubicMaps.IsMapCovering M Q' π' d' →       (∀ (n₁ d₁ : Nat) (Q₁ : RubikCubicMaps.OrientedCubicMap (Fin n₁)) (π₁ : DQ → Fin n₁),           RubikCubicMaps.IsMapCovering Q Q₁ π₁ d₁ → Eq d₁ 1) →         (∀ (n₁ d₁ : Nat) (Q₁ : RubikCubicMaps.OrientedCubicMap (Fin n₁)) (π₁ : DQ' → Fin n₁),             RubikCubicMaps.IsMapCovering Q' Q₁ π₁ d₁ → Eq d₁ 1) →           And (Eq d d')             (Exists fun e =>               And (RubikCubicMaps.IsMapIso Q Q' e) (∀ (x : D), Eq (EquivLike.toFunLike.coe e (π x)) (π' x)))",
       "RubikCubicMaps.mkThreeFaceMap_card_face": "∀ {k : Nat} (hk : Odd k) {a b : Equiv.Perm (Fin k)} (ha : RubikCubicMaps.IsFullCycle a)   (hb : RubikCubicMaps.IsFullCycle b) (hba : RubikCubicMaps.IsFullCycle (instHMul.hMul (Equiv.Perm.instInv.inv b) a)),   Eq (Nat.card (RubikCubicMaps.mkThreeFaceMap k hk a b ha hb hba).Face) 3",
       "RubikCubicMaps.mkThreeFaceMap_faceEquiv_faceOf": "∀ {k : Nat} (hk : Odd k) {a b : Equiv.Perm (Fin k)} (ha : RubikCubicMaps.IsFullCycle a)   (hb : RubikCubicMaps.IsFullCycle b) (hba : RubikCubicMaps.IsFullCycle (instHMul.hMul (Equiv.Perm.instInv.inv b) a))   (d : Prod (Fin 2) (Prod (Fin 3) (Fin k))),   Eq     (EquivLike.toFunLike.coe (RubikCubicMaps.mkThreeFaceMap_faceEquiv hk ha hb hba)       ((RubikCubicMaps.mkThreeFaceMap k hk a b ha hb hba).faceOf d))     (RubikCubicMaps.tfFaceIdx d)",
       "RubikCubicMaps.mkThreeFaceMap_faceOf_eq_iff": "∀ {k : Nat} (hk : Odd k) {a b : Equiv.Perm (Fin k)} (ha : RubikCubicMaps.IsFullCycle a)   (hb : RubikCubicMaps.IsFullCycle b) (hba : RubikCubicMaps.IsFullCycle (instHMul.hMul (Equiv.Perm.instInv.inv b) a))   (d₁ d₂ : Prod (Fin 2) (Prod (Fin 3) (Fin k))),   Iff     (Eq ((RubikCubicMaps.mkThreeFaceMap k hk a b ha hb hba).faceOf d₁)       ((RubikCubicMaps.mkThreeFaceMap k hk a b ha hb hba).faceOf d₂))     (Eq (RubikCubicMaps.tfFaceIdx d₁) (RubikCubicMaps.tfFaceIdx d₂))",
@@ -2593,7 +794,7 @@
       "RubikCubicMaps.vertexMoveGroup_ge_alternating": "RubikCubicMaps.JonesCycleTheorem →   ∀ {DQ : Type} [inst : Fintype DQ] [inst_1 : DecidableEq DQ] (Q : RubikCubicMaps.OrientedCubicMap DQ),     instLENat.le 4 (Nat.card Q.Face) →       (∀ (n' d' : Nat) (Q' : RubikCubicMaps.OrientedCubicMap (Fin n')) (π' : DQ → Fin n'),           RubikCubicMaps.IsMapCovering Q Q' π' d' → Eq d' 1) →         Subgroup.instPartialOrder.le (alternatingGroup Q.Vertex) (RubikCubicMaps.vertexMoveGroup Q)",
       "RubikCubicMaps.vertexMoveGroup_pretransitive": "∀ {DQ : Type} [inst : Fintype DQ] [inst_1 : DecidableEq DQ] (Q : RubikCubicMaps.OrientedCubicMap DQ),   MulAction.IsPretransitive (Subtype fun x => SetLike.instMembership.mem (RubikCubicMaps.vertexMoveGroup Q) x) Q.Vertex"
     },
-    "verify_axiom_queries_count": 370,
+    "verify_axiom_queries_count": 398,
     "trusted_definition_surface": [
       "RubikCubicMaps.AbelianizationZeroSum (RubikCubicMaps.Defs)",
       "RubikCubicMaps.AbelianizationZeroSum._proof_1 (RubikCubicMaps.Defs)",
@@ -2647,8 +848,11 @@
       "RubikCubicMaps.IsMapCovering (RubikCubicMaps.Defs)",
       "RubikCubicMaps.IsMapCovering.faceEquiv (RubikCubicMaps.Transport)",
       "RubikCubicMaps.IsMapCovering.faceEquiv._proof_2 (RubikCubicMaps.Transport)",
+      "RubikCubicMaps.IsMapCovering.fiberPartition (RubikCubicMaps.Refinement)",
       "RubikCubicMaps.IsMapCovering.projF (RubikCubicMaps.Transport)",
       "RubikCubicMaps.IsMapCovering.projF._proof_1 (RubikCubicMaps.Transport)",
+      "RubikCubicMaps.IsMapCovering.projV (RubikCubicMaps.Transport)",
+      "RubikCubicMaps.IsMapCovering.projV._proof_1 (RubikCubicMaps.Transport)",
       "RubikCubicMaps.IsMapIso (RubikCubicMaps.Basic)",
       "RubikCubicMaps.IsMapIso.faceEquiv (RubikCubicMaps.Basic)",
       "RubikCubicMaps.IsMapIso.faceEquiv._proof_1 (RubikCubicMaps.Basic)",
@@ -2663,10 +867,16 @@
       "RubikCubicMaps.OrientedCubicMap.H₁ (RubikCubicMaps.Defs)",
       "RubikCubicMaps.OrientedCubicMap.H₂ (RubikCubicMaps.Defs)",
       "RubikCubicMaps.OrientedCubicMap.H₃ (RubikCubicMaps.Defs)",
+      "RubikCubicMaps.OrientedCubicMap.IsStablePartition (RubikCubicMaps.Refinement)",
       "RubikCubicMaps.OrientedCubicMap.R_C (RubikCubicMaps.Defs)",
       "RubikCubicMaps.OrientedCubicMap.R_CE (RubikCubicMaps.Defs)",
       "RubikCubicMaps.OrientedCubicMap.R_V (RubikCubicMaps.Defs)",
+      "RubikCubicMaps.OrientedCubicMap.SameFaceTriple (RubikCubicMaps.Refinement)",
       "RubikCubicMaps.OrientedCubicMap.Vertex (RubikCubicMaps.Defs)",
+      "RubikCubicMaps.OrientedCubicMap.colorRefinement (RubikCubicMaps.Refinement)",
+      "RubikCubicMaps.OrientedCubicMap.coloringRound (RubikCubicMaps.Refinement)",
+      "RubikCubicMaps.OrientedCubicMap.coloringRound._f (RubikCubicMaps.Refinement)",
+      "RubikCubicMaps.OrientedCubicMap.coloringRound.match_1 (RubikCubicMaps.Refinement)",
       "RubikCubicMaps.OrientedCubicMap.edgeOf (RubikCubicMaps.Defs)",
       "RubikCubicMaps.OrientedCubicMap.edgeRevOn (RubikCubicMaps.Basic)",
       "RubikCubicMaps.OrientedCubicMap.edgeRevOn._proof_1 (RubikCubicMaps.Basic)",
@@ -2675,6 +885,8 @@
       "RubikCubicMaps.OrientedCubicMap.faceNext (RubikCubicMaps.Defs)",
       "RubikCubicMaps.OrientedCubicMap.faceOf (RubikCubicMaps.Defs)",
       "RubikCubicMaps.OrientedCubicMap.faceTurn (RubikCubicMaps.Defs)",
+      "RubikCubicMaps.OrientedCubicMap.initialColoring (RubikCubicMaps.Refinement)",
+      "RubikCubicMaps.OrientedCubicMap.initialColoring._proof_1 (RubikCubicMaps.Refinement)",
       "RubikCubicMaps.OrientedCubicMap.instFintypeEdge (RubikCubicMaps.Defs)",
       "RubikCubicMaps.OrientedCubicMap.instFintypeEdge._proof_1 (RubikCubicMaps.Defs)",
       "RubikCubicMaps.OrientedCubicMap.instFintypeFace (RubikCubicMaps.Defs)",
@@ -2727,6 +939,8 @@
       "RubikCubicMaps.OrientedCubicMap.projV._proof_7 (RubikCubicMaps.Defs)",
       "RubikCubicMaps.OrientedCubicMap.projV._proof_8 (RubikCubicMaps.Defs)",
       "RubikCubicMaps.OrientedCubicMap.projV._proof_9 (RubikCubicMaps.Defs)",
+      "RubikCubicMaps.OrientedCubicMap.refineColoring (RubikCubicMaps.Refinement)",
+      "RubikCubicMaps.OrientedCubicMap.refineColoring._proof_1 (RubikCubicMaps.Refinement)",
       "RubikCubicMaps.OrientedCubicMap.rev (RubikCubicMaps.Defs)",
       "RubikCubicMaps.OrientedCubicMap.rot (RubikCubicMaps.Defs)",
       "RubikCubicMaps.OrientedCubicMap.rubikGroup (RubikCubicMaps.Defs)",
@@ -3003,10 +1217,17 @@
       "RubikCubicMaps.transportMap._proof_9 (RubikCubicMaps.Disproof)",
       "RubikCubicMaps.vertexMoveGroup (RubikCubicMaps.Quotient)"
     ],
-    "custom_definition_count": 407,
-    "spec_comparator_checked": 65,
+    "custom_definition_count": 420,
+    "spec_comparator_checked": 194,
     "spec_comparator_theorems_checked": 4,
-    "spec_comparator_definitions_checked": 61,
+    "spec_comparator_definitions_checked": 190,
+    "spec_helpers_compared": [
+      "RubikCubicMaps.OrientedCubicMap.distinct_edge_face",
+      "RubikCubicMaps.OrientedCubicMap.distinct_vertex_face",
+      "RubikCubicMaps.OrientedCubicMap.rev_sq",
+      "RubikCubicMaps.OrientedCubicMap.rot_cube",
+      "RubikCubicMaps.OrientedCubicMap.rot_ne"
+    ],
     "spec_mismatches": []
   },
   "kernel_fidelity": {
@@ -4751,6 +2972,22 @@
           "Quot.sound"
         ],
         "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "RubikCubicMaps.OrientedCubicMap",
+          "RubikCubicMaps.IsMapCovering",
+          "RubikCubicMaps.thetaMap"
+        ],
+        "name": "RubikCubicMaps.sanity_minimal_quotient_unique_hyp_satisfiable",
+        "statement": "∃ (n : ℕ) (d : ℕ) (Q : RubikCubicMaps.OrientedCubicMap (Fin n)) (π : Fin 2 × Fin 3 × Fin 1 → Fin n), RubikCubicMaps.IsMapCovering RubikCubicMaps.thetaMap Q π d ∧ ∀ (n' d' : ℕ) (Q' : RubikCubicMaps.OrientedCubicMap (Fin n')) (π' : Fin n → Fin n'), RubikCubicMaps.IsMapCovering Q Q' π' d' → d' = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
         "class": "negative",
         "constants": [
           "RubikCubicMaps.OrientedCubicMap.R_C",
@@ -5031,6 +3268,7 @@
         "RubikCubicMaps.sanity_isFullCycle_pos",
         "RubikCubicMaps.sanity_isMapCovering_pos",
         "RubikCubicMaps.sanity_isThreeFaceIso_pos",
+        "RubikCubicMaps.sanity_minimal_quotient_unique_hyp_satisfiable",
         "RubikCubicMaps.sanity_mobiusFn_pos",
         "RubikCubicMaps.sanity_permActFull_pos",
         "RubikCubicMaps.sanity_permAct_pos",
@@ -5123,5 +3361,2008 @@
         "hJones"
       ]
     }
+  },
+  "target": "RubikCubicMaps",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "RubikCubicMaps/Sanity.lean",
+  "source_files": 15,
+  "sources_sha256": "3ce05af63359b67579b49418eca9ba05743a38b1c9d6f9bab8381524d18f83af",
+  "per_file_sha256": {
+    "RubikCubicMaps.lean": "37944cc1636453d43f076aa3f27e526a9d82f0b76ca11ceee90abf035b97d144",
+    "RubikCubicMaps/Basic.lean": "34b51565ae850b1eb948417d72cd50f1f3efdb3697a18db483e2f983dbc7e654",
+    "RubikCubicMaps/Defs.lean": "27bedfc2bece20eb85672f0782f323ff57972b95294e6a39c74f9d55746d9876",
+    "RubikCubicMaps/Disproof.lean": "9c0cb2e14dd314d4593cc483a5c96214667c0c0b8ff3ad58b31f64cfac8c5abe",
+    "RubikCubicMaps/LowerCentral.lean": "9d0b90542a669dec7cbadc66435875d026e31ce0f0e46aea4b78a06c090cc4f8",
+    "RubikCubicMaps/Main.lean": "ba5e27203612671797e8dd25926eb0057be8b6ea0576312928ea1a3f96f1b9b9",
+    "RubikCubicMaps/Quotient.lean": "ae04ba98beb0fe3abf65b75925add69b0a219b24a77b3afab3ef88532efab074",
+    "RubikCubicMaps/Refinement.lean": "09f3c0f5f243ab70c1f1b61eb598310c84ebcc9717e82789e7553f65aa2e8ae1",
+    "RubikCubicMaps/Sanity.lean": "f2cb5a29921005138ef290a1468150a429cc1b5b6bf734347b9e70af4d4929f8",
+    "RubikCubicMaps/Separation.lean": "a625131dddc0ce8d59cf0bf286b4f13756da8a18eae567ed4dc784f4db8fea3d",
+    "RubikCubicMaps/ThreeFace.lean": "ab425772f3e312ae2a010bbccd2f89dbd5d15563c4cdc60763918071ddd26084",
+    "RubikCubicMaps/ThreeFaceExtrema.lean": "287e3dd6f9d4e795b3ea7eab099380caa9b7398f1738b45097f190a9a5a98de2",
+    "RubikCubicMaps/ThreeFaceModel.lean": "639c41e5996388f91a20a301f82361b3d9dbfb70f9065d5122fc2c5630b23235",
+    "RubikCubicMaps/Transport.lean": "67b16aeed2da48c0afe2f8532830931fd6f038289dc397e29db863b408790017",
+    "RubikCubicMaps/Verify.lean": "6a39d425c70cf43eb3feee14a0dc59382333796fb6c68f4907b9ce4bc21bb72f"
+  },
+  "inputs_sha256": {
+    "RubikCubicMaps/Verify.lean": "6a39d425c70cf43eb3feee14a0dc59382333796fb6c68f4907b9ce4bc21bb72f",
+    "RubikCubicMaps.lean": "37944cc1636453d43f076aa3f27e526a9d82f0b76ca11ceee90abf035b97d144",
+    "RubikCubicMaps/Basic.lean": "34b51565ae850b1eb948417d72cd50f1f3efdb3697a18db483e2f983dbc7e654",
+    "RubikCubicMaps/Defs.lean": "27bedfc2bece20eb85672f0782f323ff57972b95294e6a39c74f9d55746d9876",
+    "RubikCubicMaps/Disproof.lean": "9c0cb2e14dd314d4593cc483a5c96214667c0c0b8ff3ad58b31f64cfac8c5abe",
+    "RubikCubicMaps/LowerCentral.lean": "9d0b90542a669dec7cbadc66435875d026e31ce0f0e46aea4b78a06c090cc4f8",
+    "RubikCubicMaps/Main.lean": "ba5e27203612671797e8dd25926eb0057be8b6ea0576312928ea1a3f96f1b9b9",
+    "RubikCubicMaps/Quotient.lean": "ae04ba98beb0fe3abf65b75925add69b0a219b24a77b3afab3ef88532efab074",
+    "RubikCubicMaps/Refinement.lean": "09f3c0f5f243ab70c1f1b61eb598310c84ebcc9717e82789e7553f65aa2e8ae1",
+    "RubikCubicMaps/Separation.lean": "a625131dddc0ce8d59cf0bf286b4f13756da8a18eae567ed4dc784f4db8fea3d",
+    "RubikCubicMaps/ThreeFace.lean": "ab425772f3e312ae2a010bbccd2f89dbd5d15563c4cdc60763918071ddd26084",
+    "RubikCubicMaps/ThreeFaceExtrema.lean": "287e3dd6f9d4e795b3ea7eab099380caa9b7398f1738b45097f190a9a5a98de2",
+    "RubikCubicMaps/ThreeFaceModel.lean": "639c41e5996388f91a20a301f82361b3d9dbfb70f9065d5122fc2c5630b23235",
+    "RubikCubicMaps/Transport.lean": "67b16aeed2da48c0afe2f8532830931fd6f038289dc397e29db863b408790017",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "d56ca070ee3ece3c557320438ad91b14924007bfff3399be22a0c2e709201995"
+  },
+  "per_file_code_signatures": {
+    "RubikCubicMaps.lean": {
+      "code_sha256": "fb546bd39f56558d0eb14d0746d14e06da6be3fa61c80f709923b0465cd1a94a",
+      "code_lines": 13,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "RubikCubicMaps/Basic.lean": {
+      "code_sha256": "26bb75664d28efd66d32bf5165b3570087cb995b256b01048806bb1653e572b9",
+      "code_lines": 1586,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          344,
+          false,
+          "mod_doc"
+        ],
+        [
+          689,
+          false,
+          "decl_doc"
+        ],
+        [
+          726,
+          false,
+          "decl_doc"
+        ],
+        [
+          753,
+          false,
+          "decl_doc"
+        ],
+        [
+          787,
+          false,
+          "decl_doc"
+        ],
+        [
+          920,
+          false,
+          "decl_doc"
+        ],
+        [
+          930,
+          false,
+          "mod_doc"
+        ],
+        [
+          930,
+          false,
+          "decl_doc"
+        ],
+        [
+          932,
+          false,
+          "decl_doc"
+        ],
+        [
+          1132,
+          false,
+          "mod_doc"
+        ],
+        [
+          1166,
+          false,
+          "mod_doc"
+        ],
+        [
+          1184,
+          false,
+          "decl_doc"
+        ],
+        [
+          1249,
+          false,
+          "mod_doc"
+        ],
+        [
+          1249,
+          false,
+          "decl_doc"
+        ],
+        [
+          1252,
+          false,
+          "decl_doc"
+        ],
+        [
+          1282,
+          false,
+          "decl_doc"
+        ],
+        [
+          1309,
+          false,
+          "decl_doc"
+        ],
+        [
+          1334,
+          false,
+          "decl_doc"
+        ],
+        [
+          1420,
+          false,
+          "decl_doc"
+        ],
+        [
+          1433,
+          false,
+          "decl_doc"
+        ],
+        [
+          1463,
+          false,
+          "decl_doc"
+        ],
+        [
+          1504,
+          false,
+          "decl_doc"
+        ],
+        [
+          1520,
+          false,
+          "decl_doc"
+        ],
+        [
+          1552,
+          false,
+          "decl_doc"
+        ],
+        [
+          1562,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "RubikCubicMaps/Defs.lean": {
+      "code_sha256": "c90383ceba8a923b402c026b18519194b199dba8f87964de3219ba1d8ed5b80d",
+      "code_lines": 680,
+      "doc_slots": [
+        [
+          13,
+          false,
+          "mod_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          55,
+          false,
+          "decl_doc"
+        ],
+        [
+          167,
+          false,
+          "decl_doc"
+        ],
+        [
+          171,
+          false,
+          "decl_doc"
+        ],
+        [
+          175,
+          false,
+          "decl_doc"
+        ],
+        [
+          235,
+          false,
+          "decl_doc"
+        ],
+        [
+          237,
+          false,
+          "decl_doc"
+        ],
+        [
+          239,
+          false,
+          "decl_doc"
+        ],
+        [
+          251,
+          false,
+          "decl_doc"
+        ],
+        [
+          324,
+          false,
+          "decl_doc"
+        ],
+        [
+          326,
+          false,
+          "decl_doc"
+        ],
+        [
+          373,
+          false,
+          "decl_doc"
+        ],
+        [
+          374,
+          false,
+          "decl_doc"
+        ],
+        [
+          375,
+          false,
+          "decl_doc"
+        ],
+        [
+          376,
+          false,
+          "decl_doc"
+        ],
+        [
+          380,
+          false,
+          "decl_doc"
+        ],
+        [
+          463,
+          false,
+          "decl_doc"
+        ],
+        [
+          464,
+          false,
+          "decl_doc"
+        ],
+        [
+          465,
+          false,
+          "decl_doc"
+        ],
+        [
+          467,
+          false,
+          "decl_doc"
+        ],
+        [
+          474,
+          false,
+          "decl_doc"
+        ],
+        [
+          485,
+          false,
+          "decl_doc"
+        ],
+        [
+          495,
+          false,
+          "decl_doc"
+        ],
+        [
+          509,
+          false,
+          "decl_doc"
+        ],
+        [
+          511,
+          false,
+          "decl_doc"
+        ],
+        [
+          514,
+          false,
+          "decl_doc"
+        ],
+        [
+          519,
+          false,
+          "decl_doc"
+        ],
+        [
+          521,
+          false,
+          "decl_doc"
+        ],
+        [
+          534,
+          false,
+          "decl_doc"
+        ],
+        [
+          540,
+          false,
+          "decl_doc"
+        ],
+        [
+          544,
+          false,
+          "decl_doc"
+        ],
+        [
+          555,
+          false,
+          "decl_doc"
+        ],
+        [
+          588,
+          false,
+          "decl_doc"
+        ],
+        [
+          592,
+          false,
+          "decl_doc"
+        ],
+        [
+          614,
+          false,
+          "decl_doc"
+        ],
+        [
+          615,
+          false,
+          "decl_doc"
+        ],
+        [
+          616,
+          false,
+          "decl_doc"
+        ],
+        [
+          622,
+          false,
+          "decl_doc"
+        ],
+        [
+          642,
+          false,
+          "decl_doc"
+        ],
+        [
+          652,
+          false,
+          "decl_doc"
+        ],
+        [
+          659,
+          false,
+          "decl_doc"
+        ],
+        [
+          670,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "RubikCubicMaps/Disproof.lean": {
+      "code_sha256": "a5ce350a4823261a4c247e53b99621da0a03ed71a5b556baa83416cd5048d9ae",
+      "code_lines": 860,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          80,
+          false,
+          "mod_doc"
+        ],
+        [
+          113,
+          false,
+          "mod_doc"
+        ],
+        [
+          272,
+          false,
+          "mod_doc"
+        ],
+        [
+          272,
+          false,
+          "decl_doc"
+        ],
+        [
+          273,
+          false,
+          "decl_doc"
+        ],
+        [
+          280,
+          false,
+          "decl_doc"
+        ],
+        [
+          287,
+          false,
+          "decl_doc"
+        ],
+        [
+          289,
+          false,
+          "decl_doc"
+        ],
+        [
+          294,
+          false,
+          "decl_doc"
+        ],
+        [
+          301,
+          false,
+          "decl_doc"
+        ],
+        [
+          302,
+          false,
+          "decl_doc"
+        ],
+        [
+          307,
+          false,
+          "decl_doc"
+        ],
+        [
+          476,
+          false,
+          "decl_doc"
+        ],
+        [
+          841,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "RubikCubicMaps/LowerCentral.lean": {
+      "code_sha256": "c6bed78faf0716b52d178a2628622d3a98c5f6a1c8cf1eac2145d61ffd471de1",
+      "code_lines": 672,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          75,
+          false,
+          "decl_doc"
+        ],
+        [
+          138,
+          false,
+          "decl_doc"
+        ],
+        [
+          199,
+          false,
+          "decl_doc"
+        ],
+        [
+          256,
+          false,
+          "decl_doc"
+        ],
+        [
+          372,
+          false,
+          "mod_doc"
+        ],
+        [
+          372,
+          false,
+          "decl_doc"
+        ],
+        [
+          632,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "RubikCubicMaps/Main.lean": {
+      "code_sha256": "af10e39425b9cc30d290f63ce806e8461ca25a15e9db7757b6cf96103c6afbbb",
+      "code_lines": 164,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          112,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "RubikCubicMaps/Quotient.lean": {
+      "code_sha256": "a4178466590f909ef636946faf7f908e55eee5f2ec4b1417dbafa01f79d4e4ee",
+      "code_lines": 3010,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          134,
+          false,
+          "decl_doc"
+        ],
+        [
+          164,
+          false,
+          "mod_doc"
+        ],
+        [
+          164,
+          false,
+          "decl_doc"
+        ],
+        [
+          167,
+          false,
+          "decl_doc"
+        ],
+        [
+          170,
+          false,
+          "decl_doc"
+        ],
+        [
+          173,
+          false,
+          "mod_doc"
+        ],
+        [
+          192,
+          false,
+          "decl_doc"
+        ],
+        [
+          357,
+          false,
+          "decl_doc"
+        ],
+        [
+          370,
+          false,
+          "mod_doc"
+        ],
+        [
+          440,
+          false,
+          "decl_doc"
+        ],
+        [
+          532,
+          false,
+          "mod_doc"
+        ],
+        [
+          574,
+          false,
+          "decl_doc"
+        ],
+        [
+          945,
+          false,
+          "decl_doc"
+        ],
+        [
+          1113,
+          false,
+          "mod_doc"
+        ],
+        [
+          1113,
+          false,
+          "mod_doc"
+        ],
+        [
+          1365,
+          false,
+          "decl_doc"
+        ],
+        [
+          1490,
+          false,
+          "mod_doc"
+        ],
+        [
+          1934,
+          false,
+          "mod_doc"
+        ],
+        [
+          2269,
+          false,
+          "mod_doc"
+        ],
+        [
+          2284,
+          false,
+          "decl_doc"
+        ],
+        [
+          2303,
+          false,
+          "decl_doc"
+        ],
+        [
+          2376,
+          false,
+          "mod_doc"
+        ],
+        [
+          2376,
+          false,
+          "decl_doc"
+        ],
+        [
+          2837,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "RubikCubicMaps/Refinement.lean": {
+      "code_sha256": "e3a38432ac4b83d7378fb0253a751dfd0a8176527ae92440a1672b93965392d8",
+      "code_lines": 416,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "mod_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ],
+        [
+          76,
+          false,
+          "decl_doc"
+        ],
+        [
+          105,
+          false,
+          "decl_doc"
+        ],
+        [
+          110,
+          false,
+          "decl_doc"
+        ],
+        [
+          119,
+          false,
+          "decl_doc"
+        ],
+        [
+          121,
+          false,
+          "decl_doc"
+        ],
+        [
+          126,
+          false,
+          "decl_doc"
+        ],
+        [
+          132,
+          false,
+          "decl_doc"
+        ],
+        [
+          137,
+          false,
+          "decl_doc"
+        ],
+        [
+          146,
+          false,
+          "decl_doc"
+        ],
+        [
+          150,
+          false,
+          "mod_doc"
+        ],
+        [
+          153,
+          false,
+          "decl_doc"
+        ],
+        [
+          157,
+          false,
+          "decl_doc"
+        ],
+        [
+          176,
+          false,
+          "decl_doc"
+        ],
+        [
+          181,
+          false,
+          "decl_doc"
+        ],
+        [
+          194,
+          false,
+          "decl_doc"
+        ],
+        [
+          228,
+          false,
+          "mod_doc"
+        ],
+        [
+          228,
+          false,
+          "decl_doc"
+        ],
+        [
+          296,
+          false,
+          "mod_doc"
+        ],
+        [
+          296,
+          false,
+          "decl_doc"
+        ],
+        [
+          312,
+          false,
+          "decl_doc"
+        ],
+        [
+          366,
+          false,
+          "decl_doc"
+        ],
+        [
+          391,
+          false,
+          "decl_doc"
+        ],
+        [
+          407,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "RubikCubicMaps/Sanity.lean": {
+      "code_sha256": "45e7c37916e11309ba51f16bf42f768fc6e298fd152e20c1ea8b418e95440e29",
+      "code_lines": 586,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "mod_doc"
+        ],
+        [
+          247,
+          false,
+          "mod_doc"
+        ],
+        [
+          331,
+          false,
+          "mod_doc"
+        ],
+        [
+          335,
+          false,
+          "decl_doc"
+        ],
+        [
+          405,
+          false,
+          "mod_doc"
+        ],
+        [
+          573,
+          false,
+          "decl_doc"
+        ],
+        [
+          580,
+          false,
+          "mod_doc"
+        ],
+        [
+          580,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "RubikCubicMaps/Separation.lean": {
+      "code_sha256": "9f3725018272d428d27b6cc4b76bdc519023864202a852dab22cc8185dd5a859",
+      "code_lines": 1915,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          143,
+          false,
+          "decl_doc"
+        ],
+        [
+          169,
+          false,
+          "decl_doc"
+        ],
+        [
+          181,
+          false,
+          "mod_doc"
+        ],
+        [
+          235,
+          false,
+          "decl_doc"
+        ],
+        [
+          489,
+          false,
+          "decl_doc"
+        ],
+        [
+          713,
+          false,
+          "decl_doc"
+        ],
+        [
+          780,
+          false,
+          "decl_doc"
+        ],
+        [
+          846,
+          false,
+          "mod_doc"
+        ],
+        [
+          846,
+          false,
+          "decl_doc"
+        ],
+        [
+          860,
+          false,
+          "decl_doc"
+        ],
+        [
+          976,
+          false,
+          "decl_doc"
+        ],
+        [
+          1043,
+          false,
+          "mod_doc"
+        ],
+        [
+          1043,
+          false,
+          "decl_doc"
+        ],
+        [
+          1159,
+          false,
+          "mod_doc"
+        ],
+        [
+          1293,
+          false,
+          "decl_doc"
+        ],
+        [
+          1351,
+          false,
+          "decl_doc"
+        ],
+        [
+          1423,
+          false,
+          "decl_doc"
+        ],
+        [
+          1563,
+          false,
+          "decl_doc"
+        ],
+        [
+          1785,
+          false,
+          "decl_doc"
+        ],
+        [
+          1850,
+          false,
+          "mod_doc"
+        ],
+        [
+          1850,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "RubikCubicMaps/ThreeFace.lean": {
+      "code_sha256": "724c8806746020ad3b0beba3bd9ee48e0649101b45aee03754d252b9eb75b5b7",
+      "code_lines": 2844,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          134,
+          false,
+          "decl_doc"
+        ],
+        [
+          143,
+          false,
+          "mod_doc"
+        ],
+        [
+          146,
+          false,
+          "decl_doc"
+        ],
+        [
+          147,
+          false,
+          "decl_doc"
+        ],
+        [
+          149,
+          false,
+          "decl_doc"
+        ],
+        [
+          156,
+          false,
+          "decl_doc"
+        ],
+        [
+          226,
+          false,
+          "decl_doc"
+        ],
+        [
+          282,
+          false,
+          "decl_doc"
+        ],
+        [
+          299,
+          false,
+          "decl_doc"
+        ],
+        [
+          368,
+          false,
+          "decl_doc"
+        ],
+        [
+          424,
+          false,
+          "decl_doc"
+        ],
+        [
+          450,
+          false,
+          "decl_doc"
+        ],
+        [
+          457,
+          false,
+          "mod_doc"
+        ],
+        [
+          653,
+          false,
+          "decl_doc"
+        ],
+        [
+          660,
+          false,
+          "decl_doc"
+        ],
+        [
+          702,
+          false,
+          "decl_doc"
+        ],
+        [
+          921,
+          false,
+          "mod_doc"
+        ],
+        [
+          921,
+          false,
+          "decl_doc"
+        ],
+        [
+          930,
+          false,
+          "decl_doc"
+        ],
+        [
+          937,
+          false,
+          "decl_doc"
+        ],
+        [
+          1077,
+          false,
+          "decl_doc"
+        ],
+        [
+          1463,
+          false,
+          "decl_doc"
+        ],
+        [
+          1577,
+          false,
+          "decl_doc"
+        ],
+        [
+          2422,
+          false,
+          "mod_doc"
+        ],
+        [
+          2544,
+          false,
+          "decl_doc"
+        ],
+        [
+          2643,
+          false,
+          "decl_doc"
+        ],
+        [
+          2799,
+          false,
+          "mod_doc"
+        ],
+        [
+          2799,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "RubikCubicMaps/ThreeFaceExtrema.lean": {
+      "code_sha256": "fc16e4c5f8e70295868a8723a9795c863db38ff463b98bd76e4b0bdabdb7f97e",
+      "code_lines": 1246,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          334,
+          false,
+          "mod_doc"
+        ],
+        [
+          334,
+          false,
+          "decl_doc"
+        ],
+        [
+          586,
+          false,
+          "mod_doc"
+        ],
+        [
+          586,
+          false,
+          "decl_doc"
+        ],
+        [
+          654,
+          false,
+          "mod_doc"
+        ],
+        [
+          654,
+          false,
+          "decl_doc"
+        ],
+        [
+          680,
+          false,
+          "decl_doc"
+        ],
+        [
+          720,
+          false,
+          "decl_doc"
+        ],
+        [
+          891,
+          false,
+          "decl_doc"
+        ],
+        [
+          902,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "RubikCubicMaps/ThreeFaceModel.lean": {
+      "code_sha256": "c1ef40eabd3ca19376e63b407ee2643ab79563c74efd9bd95ec0e253762c1928",
+      "code_lines": 943,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          102,
+          false,
+          "mod_doc"
+        ],
+        [
+          102,
+          false,
+          "decl_doc"
+        ],
+        [
+          254,
+          false,
+          "decl_doc"
+        ],
+        [
+          272,
+          false,
+          "mod_doc"
+        ],
+        [
+          272,
+          false,
+          "decl_doc"
+        ],
+        [
+          660,
+          false,
+          "mod_doc"
+        ],
+        [
+          660,
+          false,
+          "decl_doc"
+        ],
+        [
+          930,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "RubikCubicMaps/Transport.lean": {
+      "code_sha256": "630bebd433595ded9e4c4e6cab4c12e396e3bf830ff17168589ea8ce3330aa1e",
+      "code_lines": 7520,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "mod_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          1122,
+          false,
+          "mod_doc"
+        ],
+        [
+          1190,
+          false,
+          "decl_doc"
+        ],
+        [
+          1201,
+          false,
+          "decl_doc"
+        ],
+        [
+          1211,
+          false,
+          "decl_doc"
+        ],
+        [
+          1226,
+          false,
+          "decl_doc"
+        ],
+        [
+          1268,
+          false,
+          "decl_doc"
+        ],
+        [
+          1301,
+          false,
+          "decl_doc"
+        ],
+        [
+          1326,
+          false,
+          "decl_doc"
+        ],
+        [
+          1413,
+          false,
+          "decl_doc"
+        ],
+        [
+          1842,
+          false,
+          "mod_doc"
+        ],
+        [
+          1846,
+          false,
+          "decl_doc"
+        ],
+        [
+          1847,
+          false,
+          "decl_doc"
+        ],
+        [
+          1849,
+          false,
+          "decl_doc"
+        ],
+        [
+          1881,
+          false,
+          "decl_doc"
+        ],
+        [
+          1885,
+          false,
+          "decl_doc"
+        ],
+        [
+          1910,
+          false,
+          "decl_doc"
+        ],
+        [
+          1915,
+          false,
+          "decl_doc"
+        ],
+        [
+          2235,
+          false,
+          "decl_doc"
+        ],
+        [
+          2377,
+          false,
+          "decl_doc"
+        ],
+        [
+          2380,
+          false,
+          "decl_doc"
+        ],
+        [
+          2383,
+          false,
+          "decl_doc"
+        ],
+        [
+          2394,
+          false,
+          "decl_doc"
+        ],
+        [
+          2529,
+          false,
+          "decl_doc"
+        ],
+        [
+          2583,
+          false,
+          "decl_doc"
+        ],
+        [
+          2592,
+          false,
+          "decl_doc"
+        ],
+        [
+          2598,
+          false,
+          "decl_doc"
+        ],
+        [
+          2621,
+          false,
+          "decl_doc"
+        ],
+        [
+          2622,
+          false,
+          "decl_doc"
+        ],
+        [
+          2649,
+          false,
+          "decl_doc"
+        ],
+        [
+          2724,
+          false,
+          "mod_doc"
+        ],
+        [
+          2724,
+          false,
+          "decl_doc"
+        ],
+        [
+          2775,
+          false,
+          "decl_doc"
+        ],
+        [
+          2845,
+          false,
+          "decl_doc"
+        ],
+        [
+          2911,
+          false,
+          "decl_doc"
+        ],
+        [
+          2968,
+          false,
+          "decl_doc"
+        ],
+        [
+          3074,
+          false,
+          "decl_doc"
+        ],
+        [
+          3163,
+          false,
+          "mod_doc"
+        ],
+        [
+          3346,
+          false,
+          "mod_doc"
+        ],
+        [
+          3346,
+          false,
+          "decl_doc"
+        ],
+        [
+          3353,
+          false,
+          "decl_doc"
+        ],
+        [
+          3436,
+          false,
+          "decl_doc"
+        ],
+        [
+          3685,
+          false,
+          "decl_doc"
+        ],
+        [
+          3696,
+          false,
+          "decl_doc"
+        ],
+        [
+          3869,
+          false,
+          "decl_doc"
+        ],
+        [
+          4062,
+          false,
+          "decl_doc"
+        ],
+        [
+          4242,
+          false,
+          "decl_doc"
+        ],
+        [
+          4386,
+          false,
+          "decl_doc"
+        ],
+        [
+          4647,
+          false,
+          "decl_doc"
+        ],
+        [
+          4711,
+          false,
+          "mod_doc"
+        ],
+        [
+          4747,
+          false,
+          "decl_doc"
+        ],
+        [
+          4873,
+          false,
+          "decl_doc"
+        ],
+        [
+          4997,
+          false,
+          "mod_doc"
+        ],
+        [
+          4997,
+          false,
+          "decl_doc"
+        ],
+        [
+          5002,
+          false,
+          "decl_doc"
+        ],
+        [
+          5007,
+          false,
+          "decl_doc"
+        ],
+        [
+          5018,
+          false,
+          "decl_doc"
+        ],
+        [
+          5125,
+          false,
+          "decl_doc"
+        ],
+        [
+          5228,
+          false,
+          "decl_doc"
+        ],
+        [
+          5426,
+          false,
+          "decl_doc"
+        ],
+        [
+          5430,
+          false,
+          "decl_doc"
+        ],
+        [
+          5434,
+          false,
+          "decl_doc"
+        ],
+        [
+          5517,
+          false,
+          "decl_doc"
+        ],
+        [
+          5687,
+          false,
+          "mod_doc"
+        ],
+        [
+          5806,
+          false,
+          "decl_doc"
+        ],
+        [
+          6003,
+          false,
+          "decl_doc"
+        ],
+        [
+          6152,
+          false,
+          "mod_doc"
+        ],
+        [
+          6152,
+          false,
+          "decl_doc"
+        ],
+        [
+          6296,
+          false,
+          "decl_doc"
+        ],
+        [
+          6882,
+          false,
+          "decl_doc"
+        ],
+        [
+          6902,
+          false,
+          "decl_doc"
+        ],
+        [
+          6967,
+          false,
+          "decl_doc"
+        ],
+        [
+          7286,
+          false,
+          "decl_doc"
+        ],
+        [
+          7415,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "RubikCubicMaps/Verify.lean": {
+      "code_sha256": "9c9d08108b7b17c89c9df5a99a996fa08ab099022c2bb4a8d0266befe0eaee88",
+      "code_lines": 400,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "d56ca070ee3ece3c557320438ad91b14924007bfff3399be22a0c2e709201995",
+    "lakefile.toml": "9a37a7d6548990ebab5b3a637bfd712173f06c35d29719f54cf280b7324b003d"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "RubikCubicMaps.sanity_isCompatibleCoords_neg",
+      "RubikCubicMaps.sanity_permOnQuot_neg",
+      "RubikCubicMaps.sanity_threeFaceNext_pos",
+      "RubikCubicMaps.sanity_H2_pos",
+      "RubikCubicMaps.sanity_faceOf_neg",
+      "RubikCubicMaps.sanity_permOnQuot_pos",
+      "RubikCubicMaps.sanity_turnSideFn_neg",
+      "RubikCubicMaps.sanity_faceClassParitySubgroup_neg",
+      "RubikCubicMaps.sanity_projV_pos",
+      "RubikCubicMaps.sanity_threeFaceCornerEquiv_neg",
+      "RubikCubicMaps.sanity_turnSideInvFn_neg",
+      "RubikCubicMaps.sanity_subdividedSubgraph_neg",
+      "RubikCubicMaps.sanity_rubikGroup_neg",
+      "RubikCubicMaps.sanity_R_CE_pos",
+      "RubikCubicMaps.sanity_firstLawOfCubology_pos",
+      "RubikCubicMaps.sanity_firstLawOfCubology_neg",
+      "RubikCubicMaps.sanity_projCE_neg",
+      "RubikCubicMaps.sanity_H2_neg",
+      "RubikCubicMaps.sanity_isThreeFaceIso_pos",
+      "RubikCubicMaps.sanity_turnCornerFn_neg",
+      "RubikCubicMaps.sanity_t0Fin3_neg",
+      "RubikCubicMaps.sanity_t0Fin3_pos",
+      "RubikCubicMaps.sanity_pgl2_7_neg",
+      "RubikCubicMaps.sanity_turnCorner_neg",
+      "RubikCubicMaps.sanity_R_C_pos",
+      "RubikCubicMaps.sanity_isThreeFaceIso_neg",
+      "RubikCubicMaps.fin1_fullCycle",
+      "RubikCubicMaps.sanity_projCE_to_C_pos",
+      "RubikCubicMaps.sanity_H1_pos",
+      "RubikCubicMaps.sanity_threeFaceAllowed_pos",
+      "RubikCubicMaps.sanity_turnCornerInvFn_pos",
+      "RubikCubicMaps.sanity_orientedCubicMap_neg",
+      "RubikCubicMaps.sanity_rhoFin3_neg",
+      "RubikCubicMaps.sanity_thetaMap_rubik_card",
+      "RubikCubicMaps.sanity_permActFull_pos",
+      "RubikCubicMaps.sanity_R_V_neg",
+      "RubikCubicMaps.sanity_H3_pos",
+      "RubikCubicMaps.sanity_threeFaceK3Map_order",
+      "RubikCubicMaps.sanity_threeFaceNext_neg",
+      "RubikCubicMaps.sanity_isCompatibleCoords_pos",
+      "RubikCubicMaps.sanity_projC_to_V_pos",
+      "RubikCubicMaps.sanity_isFullCycle_neg",
+      "RubikCubicMaps.sanity_turnCornerFn_pos",
+      "RubikCubicMaps.sanity_vertexOf_neg",
+      "RubikCubicMaps.sanity_abZeroSum_neg",
+      "RubikCubicMaps.sanity_projV_neg",
+      "RubikCubicMaps.sanity_threeFaceAllowed_neg",
+      "RubikCubicMaps.sanity_vertexOf_pos",
+      "RubikCubicMaps.sanity_tetCovMap_nonempty",
+      "RubikCubicMaps.sanity_zeroSum_pos",
+      "RubikCubicMaps.sanity_threeFaceRev_pos",
+      "RubikCubicMaps.rhoFin3_fullCycle",
+      "RubikCubicMaps.sanity_mobiusFn_pos",
+      "RubikCubicMaps.sanity_threeFaceCornerEquiv_pos",
+      "RubikCubicMaps.sanity_rot_neg",
+      "RubikCubicMaps.sanity_edgeOf_neg",
+      "RubikCubicMaps.sanity_isMapCovering_pos",
+      "RubikCubicMaps.sanity_turnSideInvFn_pos",
+      "RubikCubicMaps.sanity_zeroSum_neg",
+      "RubikCubicMaps.sanity_threeFaceRev_neg",
+      "RubikCubicMaps.rhoFin3_sq_fullCycle",
+      "RubikCubicMaps.sanity_isFullCycle_pos",
+      "RubikCubicMaps.sanity_theorem_A_hyp_satisfiable",
+      "RubikCubicMaps.sanity_pgl2_7_pos",
+      "RubikCubicMaps.sanity_faceOf_pos",
+      "RubikCubicMaps.sanity_projCE_to_C_neg",
+      "RubikCubicMaps.sanity_threeFaceMatching_pos",
+      "RubikCubicMaps.sanity_H3_neg",
+      "RubikCubicMaps.sanity_threeFaceForcedPi_pos",
+      "RubikCubicMaps.sanity_subdividedSubgraph_pos",
+      "RubikCubicMaps.sanity_projCE_pos",
+      "RubikCubicMaps.sanity_permActFull_neg",
+      "RubikCubicMaps.sanity_faceClassParitySubgroup_pos",
+      "RubikCubicMaps.sanity_faceLength_neg",
+      "RubikCubicMaps.sanity_isMapCovering_neg",
+      "RubikCubicMaps.sanity_thetaMap_counts",
+      "RubikCubicMaps.sanity_edgeOf_pos",
+      "RubikCubicMaps.sanity_mobiusFn_neg",
+      "RubikCubicMaps.sanity_faceTurn_pos",
+      "RubikCubicMaps.sanity_permAct_neg",
+      "RubikCubicMaps.sanity_faceLength_pos",
+      "RubikCubicMaps.sanity_turnSide_neg",
+      "RubikCubicMaps.sanity_abZeroSum_pos",
+      "RubikCubicMaps.sanity_turnCornerInvFn_neg",
+      "RubikCubicMaps.sanity_signMod2_neg",
+      "RubikCubicMaps.sanity_minimal_quotient_unique_hyp_satisfiable",
+      "RubikCubicMaps.sanity_R_C_neg",
+      "RubikCubicMaps.sanity_projC_to_V_neg",
+      "RubikCubicMaps.sanity_permAct_pos",
+      "RubikCubicMaps.sanity_turnCorner_pos",
+      "RubikCubicMaps.sanity_R_CE_neg",
+      "RubikCubicMaps.sanity_faceTurn_neg",
+      "RubikCubicMaps.sanity_R_V_pos",
+      "RubikCubicMaps.sanity_H1_neg",
+      "RubikCubicMaps.sanity_rot_pos",
+      "RubikCubicMaps.sanity_projC_neg",
+      "RubikCubicMaps.sanity_projC_pos",
+      "RubikCubicMaps.sanity_signMod2_pos",
+      "RubikCubicMaps.sanity_turnSideFn_pos",
+      "RubikCubicMaps.sanity_threeFaceMatching_neg",
+      "RubikCubicMaps.sanity_threeFaceForcedPi_neg",
+      "RubikCubicMaps.sanity_turnSide_pos"
+    ],
+    "nonvacuous_witnesses": 1,
+    "positive_tests": 53,
+    "negative_tests": 48,
+    "errors": []
   }
 }

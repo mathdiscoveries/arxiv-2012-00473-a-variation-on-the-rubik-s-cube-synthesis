@@ -733,7 +733,8 @@ noncomputable def tfMap_rVEquiv :
       (QuotientGroup.quotientKerEquivOfSurjective (tfVertHom hk ha hb hba)
         (tfVertHom_surjective hk ha hb hba)))
 
-/-- Cyclic subgroup `alternatingGroup (Fin 3) ≃* Multiplicative (ZMod 3)`. -/
+/-- The isomorphism `Multiplicative (ZMod 3) ≃* alternatingGroup (Fin 3)` sends each
+exponent to the corresponding power of `rhoFin3`. -/
 def rhoZMod3Equiv : Multiplicative (ZMod 3) ≃* alternatingGroup (Fin 3) where
   toFun z := ⟨rhoFin3 ^ (Multiplicative.toAdd z).val, by
     rw [Equiv.Perm.mem_alternatingGroup, map_pow]

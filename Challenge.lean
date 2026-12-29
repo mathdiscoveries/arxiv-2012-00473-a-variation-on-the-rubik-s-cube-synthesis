@@ -591,7 +591,8 @@ def permAct (α : Type*) [Fintype α] [DecidableEq α] (G : Type*) [Group G] :
   map_one' := MulEquiv.ext fun _ => rfl
   map_mul' _ _ := MulEquiv.ext fun _ => Subtype.ext (funext fun _ => rfl)
 
-/-- A permutation `g` is a single full cycle (including the identity when `|α| = 1`). -/
+/-- Any two elements lie in the same orbit of `g`. This holds for the identity on a singleton
+and vacuously on the empty type. -/
 def IsFullCycle {α : Type*} (g : Equiv.Perm α) : Prop :=
   ∀ x y : α, g.SameCycle x y
 
@@ -600,7 +601,9 @@ def signMod2 {α : Type*} [Fintype α] [DecidableEq α] (σ : Equiv.Perm α) :
     Multiplicative (ZMod 2) :=
   Multiplicative.ofAdd (if Equiv.Perm.sign σ = 1 then 0 else 1)
 
-/-- Möbius transformation `x ↦ (ax + b)/(cx + d)` on `ℙ¹(𝔽₇) = Option (ZMod 7)`. -/
+/-- Evaluate `(a*x + b)/(c*x + d)` on the projective line over `ZMod 7`, with `none` denoting
+infinity. At infinity use `a/c`. A zero denominator gives `none` in either case.
+The formula defines a Möbius transformation when `a * d - b * c ≠ 0`. -/
 def mobiusFn (a b c d : ZMod 7) : Option (ZMod 7) → Option (ZMod 7) :=
   let : Fact (Nat.Prime 7) := ⟨of_decide_eq_true rfl⟩
   fun
@@ -887,11 +890,13 @@ theorem theorem_B_extrema :
 
 /-- Claim C4 (Theorem A — Four or more faces, parameterized only by atomic `JonesCycleTheorem`):
 existence of a minimal face-preserving quotient `Q` of constant covering degree `d` (every
-further face-preserving covering of `Q` has degree 1), spanning-tree sheet numbering and
+face-preserving covering `Q → Q'` has degree 1), spanning-tree sheet numbering and
 monodromy `G ≤ S_d`, face-class/parity subgroup `T ≤ B × ZMod 2`, exact coordinate
 characterization of `R`, exact kernels `H₁ ≅ W_m(2)`, `H₂ ≅ D_m(G) ⋊ A_m`, `H₃ ≅ W_n(3)`, and
-exact orders `|R_V|` and `|R|`. The statement is existential in `Q`: the paper's construction
-of `Q` by color refinement, and its identification with this `Q`, are not formalized. -/
+exact orders `|R_V|` and `|R|`. The statement is existential in `Q`. The library
+module `RubikCubicMaps/Refinement.lean` proves separately that the vertex fibres of every minimal
+quotient of `M` are the classes of color refinement on `M`, and that any two minimal quotients
+are isomorphic over `M`. -/
 theorem theorem_A_four_or_more_faces (hJones : JonesCycleTheorem)
     {D : Type} [Fintype D] [DecidableEq D] (M : OrientedCubicMap D)
     (hf : 4 ≤ Nat.card M.Face) :

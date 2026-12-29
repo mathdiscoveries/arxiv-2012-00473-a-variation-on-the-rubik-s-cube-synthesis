@@ -225,8 +225,9 @@ lemma perm_inv_preserves_setoid {α : Type*} [Finite α] (r : Setoid α) (p : Eq
   exact hpow (orderOf p - 1) x y h
 
 /-- Quotient a map `Q` by a compatible dart equivalence relation `rD` of constant class size `d'`,
-producing a face-preserving degree-`d'` covering onto a map on `Fin n'`. -/
-lemma exists_covering_of_dart_setoid {DQ : Type} [Fintype DQ] [DecidableEq DQ]
+producing a face-preserving degree-`d'` covering onto a map on `Fin n'` whose fibres are exactly
+the classes of `rD`. -/
+lemma exists_covering_of_dart_setoid_fibers {DQ : Type} [Fintype DQ] [DecidableEq DQ]
     (Q : OrientedCubicMap DQ) (rD : Setoid DQ) (d' : ℕ)
     (hd' : 0 < d')
     (hface : ∀ d₁ d₂, rD d₁ d₂ → Q.faceOf d₁ = Q.faceOf d₂)
@@ -235,7 +236,7 @@ lemma exists_covering_of_dart_setoid {DQ : Type} [Fintype DQ] [DecidableEq DQ]
     (hfn_ne : ∀ d, ¬ rD (Q.faceNext d) d)
     (hcard : ∀ d₀ : DQ, (Finset.univ.filter fun d : DQ => rD d d₀).card = d') :
     ∃ (n' : ℕ) (Q' : OrientedCubicMap (Fin n')) (π' : DQ → Fin n'),
-      IsMapCovering Q Q' π' d' := by
+      IsMapCovering Q Q' π' d' ∧ ∀ d₁ d₂, π' d₁ = π' d₂ ↔ rD d₁ d₂ := by
   let D' := Quotient rD
   let : Fintype D' := Fintype.ofFinite D'
   let π : DQ → D' := Quotient.mk rD
@@ -389,7 +390,24 @@ lemma exists_covering_of_dart_setoid {DQ : Type} [Fintype DQ] [DecidableEq DQ]
       exact (Nat.card_congr hbij).symm
   let e := Fintype.equivFin D'
   exact ⟨Fintype.card D', Q₀.transportEquiv e, e ∘ π,
-    by simpa using hcov₀.comp (IsMapCovering.of_isMapIso (Q₀.isMapIso_transportEquiv e))⟩
+    by simpa using hcov₀.comp (IsMapCovering.of_isMapIso (Q₀.isMapIso_transportEquiv e)),
+    fun d₁ d₂ => e.injective.eq_iff.trans ⟨Quotient.exact, fun h => Quotient.sound h⟩⟩
+
+/-- The covering of `exists_covering_of_dart_setoid_fibers` without the description of its
+fibres, as the primitivity proofs use it. -/
+lemma exists_covering_of_dart_setoid {DQ : Type} [Fintype DQ] [DecidableEq DQ]
+    (Q : OrientedCubicMap DQ) (rD : Setoid DQ) (d' : ℕ)
+    (hd' : 0 < d')
+    (hface : ∀ d₁ d₂, rD d₁ d₂ → Q.faceOf d₁ = Q.faceOf d₂)
+    (hrev : ∀ d₁ d₂, rD d₁ d₂ → rD (Q.rev d₁) (Q.rev d₂))
+    (hfn : ∀ d₁ d₂, rD d₁ d₂ → rD (Q.faceNext d₁) (Q.faceNext d₂))
+    (hfn_ne : ∀ d, ¬ rD (Q.faceNext d) d)
+    (hcard : ∀ d₀ : DQ, (Finset.univ.filter fun d : DQ => rD d d₀).card = d') :
+    ∃ (n' : ℕ) (Q' : OrientedCubicMap (Fin n')) (π' : DQ → Fin n'),
+      IsMapCovering Q Q' π' d' := by
+  rcases exists_covering_of_dart_setoid_fibers Q rD d' hd' hface hrev hfn hfn_ne hcard with
+    ⟨n', Q', π', hcov, _⟩
+  exact ⟨n', Q', π', hcov⟩
 
 /-! ## Transitivity and Cycle-Block Helpers -/
 
@@ -1441,8 +1459,8 @@ private lemma PGL2_7_exists_to_zero_none (u v : Option (ZMod 7)) (huv : u ≠ v)
         have hden : (1 : ZMod 7) * y₀ + -y₀ = 0 := by ring
         simp only [hden, ↓reduceIte]
 
-/-- Half-turn inversion lemma in `PGL₂(7)`: any element of `PGL₂(7)` swapping the two fixed points
-of a two-fixed-point element `h₁ ∈ PGL₂(7)` conjugates `h₁` to `h₁⁻¹`. -/
+/-- In the degree-eight exception, use the two fixed points of the order-six face turn
+to test how a half-turn conjugates it. -/
 theorem pgl2_7_half_turn_inversion (h1 h2 : Equiv.Perm (Option (ZMod 7)))
     (hh1 : h1 ∈ PGL2_7) (hh2 : h2 ∈ PGL2_7)
     (h1_ord : orderOf h1 = 6)

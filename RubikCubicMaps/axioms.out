@@ -125,15 +125,30 @@
 'RubikCubicMaps.CoveringTransportData.zC_rot' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RubikCubicMaps.CoveringTransportData.zC_rot_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RubikCubicMaps.CoveringTransportData.zS_rev' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RubikCubicMaps.IsMapCovering.apply_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RubikCubicMaps.IsMapCovering.card_darts' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RubikCubicMaps.IsMapCovering.card_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RubikCubicMaps.IsMapCovering.card_fiberPartition_class' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RubikCubicMaps.IsMapCovering.card_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RubikCubicMaps.IsMapCovering.comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RubikCubicMaps.IsMapCovering.degree_eq_one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RubikCubicMaps.IsMapCovering.exists_dart_over' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RubikCubicMaps.IsMapCovering.exists_iso_of_fiberPartition_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
 'RubikCubicMaps.IsMapCovering.faceEquiv_faceOf' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RubikCubicMaps.IsMapCovering.faceNext_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RubikCubicMaps.IsMapCovering.faceOf_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RubikCubicMaps.IsMapCovering.fiberPartition_isStablePartition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RubikCubicMaps.IsMapCovering.minimal_iff_fiberPartition_eq_colorRefinement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
 'RubikCubicMaps.IsMapCovering.of_isMapIso' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RubikCubicMaps.IsMapCovering.projF_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RubikCubicMaps.IsMapCovering.projV_turnVertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RubikCubicMaps.IsMapCovering.projV_vertexOf' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RubikCubicMaps.IsMapCovering.rot' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RubikCubicMaps.IsMapCovering.rot_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RubikCubicMaps.IsMapCovering.surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -146,6 +161,17 @@
 'RubikCubicMaps.IsMapIso.turnCorner_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RubikCubicMaps.IsMapIso.turnSide_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RubikCubicMaps.IsMapIso.zpow_faceNext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RubikCubicMaps.OrientedCubicMap.IsStablePartition.exists_covering' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RubikCubicMaps.OrientedCubicMap.IsStablePartition.le_colorRefinement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RubikCubicMaps.OrientedCubicMap.IsStablePartition.le_coloringRound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RubikCubicMaps.OrientedCubicMap.SameFaceTriple.exists_dart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RubikCubicMaps.OrientedCubicMap.SameFaceTriple.faceOf_rot' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RubikCubicMaps.OrientedCubicMap.card_darts_eq_three_mul_vertex' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
@@ -157,6 +183,13 @@
 'RubikCubicMaps.OrientedCubicMap.card_support_turnEdge' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RubikCubicMaps.OrientedCubicMap.card_support_turnVertex' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RubikCubicMaps.OrientedCubicMap.card_vertex_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RubikCubicMaps.OrientedCubicMap.colorRefinement_isStablePartition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RubikCubicMaps.OrientedCubicMap.coloringRound_le_initialColoring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'RubikCubicMaps.OrientedCubicMap.coloringRound_succ_le' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RubikCubicMaps.OrientedCubicMap.comm_zpowers' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RubikCubicMaps.OrientedCubicMap.cubic_euler' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RubikCubicMaps.OrientedCubicMap.distinct_edge_face'' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -171,20 +204,31 @@
 'RubikCubicMaps.OrientedCubicMap.euler_ineq' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RubikCubicMaps.OrientedCubicMap.euler_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RubikCubicMaps.OrientedCubicMap.even_card_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RubikCubicMaps.OrientedCubicMap.exists_coloringRound_succ_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
 'RubikCubicMaps.OrientedCubicMap.faceNext_eq_rot_mul_rev' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RubikCubicMaps.OrientedCubicMap.faceOf_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RubikCubicMaps.OrientedCubicMap.faceOf_faceNext'' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RubikCubicMaps.OrientedCubicMap.faceOf_faceNext_symm'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RubikCubicMaps.OrientedCubicMap.faceOf_rot_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RubikCubicMaps.OrientedCubicMap.faceOf_rot_rot_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RubikCubicMaps.OrientedCubicMap.faceOf_zpow_faceNext' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RubikCubicMaps.OrientedCubicMap.four_le_card_vertex_of_four_le_face' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
 'RubikCubicMaps.OrientedCubicMap.isMapIso_transportEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RubikCubicMaps.OrientedCubicMap.isStablePartition_bot' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RubikCubicMaps.OrientedCubicMap.nonempty_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RubikCubicMaps.OrientedCubicMap.nonempty_face' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RubikCubicMaps.OrientedCubicMap.nonempty_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RubikCubicMaps.OrientedCubicMap.not_isStablePartition_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RubikCubicMaps.OrientedCubicMap.not_sameFaceTriple_rev' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RubikCubicMaps.OrientedCubicMap.projCE_to_C_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RubikCubicMaps.OrientedCubicMap.projC_to_V_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RubikCubicMaps.OrientedCubicMap.refineColoring_iff_successors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
 'RubikCubicMaps.OrientedCubicMap.rev_apply_rev' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RubikCubicMaps.OrientedCubicMap.rev_inv_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RubikCubicMaps.OrientedCubicMap.rev_symm_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -282,10 +326,12 @@
 'RubikCubicMaps.exists_alternating_map1' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RubikCubicMaps.exists_alternating_map2' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RubikCubicMaps.exists_alternating_map3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RubikCubicMaps.exists_colorRefinement_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RubikCubicMaps.exists_commutator_ne_one_of_ne_one' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RubikCubicMaps.exists_commutator_threeCycle_card3' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RubikCubicMaps.exists_commutator_threeCycle_card4' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RubikCubicMaps.exists_covering_of_dart_setoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RubikCubicMaps.exists_covering_of_dart_setoid_fibers' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RubikCubicMaps.exists_covering_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RubikCubicMaps.exists_even_face_miss_two' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RubikCubicMaps.exists_max_threeFace_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -321,7 +367,9 @@
 'RubikCubicMaps.mem_baseJointGroup_of_exists_even' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RubikCubicMaps.mem_normal_of_abelian_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RubikCubicMaps.mem_normal_of_two_gen_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RubikCubicMaps.minimal_iff_stablePartition_eq_bot' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RubikCubicMaps.minimal_quotient_joint_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RubikCubicMaps.minimal_quotient_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RubikCubicMaps.mkThreeFaceMap_card_face' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RubikCubicMaps.mkThreeFaceMap_faceEquiv_faceOf' depends on axioms: [propext, Classical.choice, Quot.sound]
 'RubikCubicMaps.mkThreeFaceMap_faceOf_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

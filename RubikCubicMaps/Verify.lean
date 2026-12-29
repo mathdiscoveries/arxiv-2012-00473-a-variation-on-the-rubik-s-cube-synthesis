@@ -9,9 +9,8 @@ public import RubikCubicMaps
 
 /-! # Axiom Verification for `RubikCubicMaps`
 
-Prints the axiom footprint of all 370 public theorems and lemmas in the
-public import closure of `RubikCubicMaps` (4 compared headline theorems plus
-366 supporting theorems and lemmas).
+Prints the axioms of each declaration explicitly listed below: the 4 compared theorems and
+394 supporting declarations, 398 in all.
 -/
 
 #print axioms RubikCubicMaps.disproof_first_law_of_cubology
@@ -94,15 +93,24 @@ public import closure of `RubikCubicMaps` (4 compared headline theorems plus
 #print axioms RubikCubicMaps.CoveringTransportData.zC_rot
 #print axioms RubikCubicMaps.CoveringTransportData.zC_rot_symm
 #print axioms RubikCubicMaps.CoveringTransportData.zS_rev
+#print axioms RubikCubicMaps.IsMapCovering.apply_eq_iff
 #print axioms RubikCubicMaps.IsMapCovering.card_darts
 #print axioms RubikCubicMaps.IsMapCovering.card_edge
+#print axioms RubikCubicMaps.IsMapCovering.card_fiberPartition_class
 #print axioms RubikCubicMaps.IsMapCovering.card_vertex
 #print axioms RubikCubicMaps.IsMapCovering.comp
+#print axioms RubikCubicMaps.IsMapCovering.degree_eq_one_iff
+#print axioms RubikCubicMaps.IsMapCovering.exists_dart_over
+#print axioms RubikCubicMaps.IsMapCovering.exists_iso_of_fiberPartition_eq
 #print axioms RubikCubicMaps.IsMapCovering.faceEquiv_faceOf
 #print axioms RubikCubicMaps.IsMapCovering.faceNext_symm
 #print axioms RubikCubicMaps.IsMapCovering.faceOf_eq_iff
+#print axioms RubikCubicMaps.IsMapCovering.fiberPartition_isStablePartition
+#print axioms RubikCubicMaps.IsMapCovering.minimal_iff_fiberPartition_eq_colorRefinement
 #print axioms RubikCubicMaps.IsMapCovering.of_isMapIso
 #print axioms RubikCubicMaps.IsMapCovering.projF_surjective
+#print axioms RubikCubicMaps.IsMapCovering.projV_turnVertex
+#print axioms RubikCubicMaps.IsMapCovering.projV_vertexOf
 #print axioms RubikCubicMaps.IsMapCovering.rot
 #print axioms RubikCubicMaps.IsMapCovering.rot_symm
 #print axioms RubikCubicMaps.IsMapCovering.surjective
@@ -115,6 +123,11 @@ public import closure of `RubikCubicMaps` (4 compared headline theorems plus
 #print axioms RubikCubicMaps.IsMapIso.turnCorner_conj
 #print axioms RubikCubicMaps.IsMapIso.turnSide_conj
 #print axioms RubikCubicMaps.IsMapIso.zpow_faceNext
+#print axioms RubikCubicMaps.OrientedCubicMap.IsStablePartition.exists_covering
+#print axioms RubikCubicMaps.OrientedCubicMap.IsStablePartition.le_colorRefinement
+#print axioms RubikCubicMaps.OrientedCubicMap.IsStablePartition.le_coloringRound
+#print axioms RubikCubicMaps.OrientedCubicMap.SameFaceTriple.exists_dart
+#print axioms RubikCubicMaps.OrientedCubicMap.SameFaceTriple.faceOf_rot
 #print axioms RubikCubicMaps.OrientedCubicMap.card_darts_eq_three_mul_vertex
 #print axioms RubikCubicMaps.OrientedCubicMap.card_darts_eq_two_mul_edge
 #print axioms RubikCubicMaps.OrientedCubicMap.card_edge_fiber
@@ -124,6 +137,9 @@ public import closure of `RubikCubicMaps` (4 compared headline theorems plus
 #print axioms RubikCubicMaps.OrientedCubicMap.card_support_turnEdge
 #print axioms RubikCubicMaps.OrientedCubicMap.card_support_turnVertex
 #print axioms RubikCubicMaps.OrientedCubicMap.card_vertex_fiber
+#print axioms RubikCubicMaps.OrientedCubicMap.colorRefinement_isStablePartition
+#print axioms RubikCubicMaps.OrientedCubicMap.coloringRound_le_initialColoring
+#print axioms RubikCubicMaps.OrientedCubicMap.coloringRound_succ_le
 #print axioms RubikCubicMaps.OrientedCubicMap.comm_zpowers
 #print axioms RubikCubicMaps.OrientedCubicMap.cubic_euler
 #print axioms RubikCubicMaps.OrientedCubicMap.distinct_edge_face'
@@ -138,18 +154,25 @@ public import closure of `RubikCubicMaps` (4 compared headline theorems plus
 #print axioms RubikCubicMaps.OrientedCubicMap.euler_ineq
 #print axioms RubikCubicMaps.OrientedCubicMap.euler_parity
 #print axioms RubikCubicMaps.OrientedCubicMap.even_card_vertex
+#print axioms RubikCubicMaps.OrientedCubicMap.exists_coloringRound_succ_eq
 #print axioms RubikCubicMaps.OrientedCubicMap.faceNext_eq_rot_mul_rev
 #print axioms RubikCubicMaps.OrientedCubicMap.faceOf_eq_iff
 #print axioms RubikCubicMaps.OrientedCubicMap.faceOf_faceNext'
 #print axioms RubikCubicMaps.OrientedCubicMap.faceOf_faceNext_symm'
+#print axioms RubikCubicMaps.OrientedCubicMap.faceOf_rot_ne
+#print axioms RubikCubicMaps.OrientedCubicMap.faceOf_rot_rot_ne
 #print axioms RubikCubicMaps.OrientedCubicMap.faceOf_zpow_faceNext
 #print axioms RubikCubicMaps.OrientedCubicMap.four_le_card_vertex_of_four_le_face
 #print axioms RubikCubicMaps.OrientedCubicMap.isMapIso_transportEquiv
+#print axioms RubikCubicMaps.OrientedCubicMap.isStablePartition_bot
 #print axioms RubikCubicMaps.OrientedCubicMap.nonempty_edge
 #print axioms RubikCubicMaps.OrientedCubicMap.nonempty_face
 #print axioms RubikCubicMaps.OrientedCubicMap.nonempty_vertex
+#print axioms RubikCubicMaps.OrientedCubicMap.not_isStablePartition_top
+#print axioms RubikCubicMaps.OrientedCubicMap.not_sameFaceTriple_rev
 #print axioms RubikCubicMaps.OrientedCubicMap.projCE_to_C_surjective
 #print axioms RubikCubicMaps.OrientedCubicMap.projC_to_V_surjective
+#print axioms RubikCubicMaps.OrientedCubicMap.refineColoring_iff_successors
 #print axioms RubikCubicMaps.OrientedCubicMap.rev_apply_rev
 #print axioms RubikCubicMaps.OrientedCubicMap.rev_inv_eq
 #print axioms RubikCubicMaps.OrientedCubicMap.rev_symm_eq
@@ -239,10 +262,12 @@ public import closure of `RubikCubicMaps` (4 compared headline theorems plus
 #print axioms RubikCubicMaps.exists_alternating_map1
 #print axioms RubikCubicMaps.exists_alternating_map2
 #print axioms RubikCubicMaps.exists_alternating_map3
+#print axioms RubikCubicMaps.exists_colorRefinement_quotient
 #print axioms RubikCubicMaps.exists_commutator_ne_one_of_ne_one
 #print axioms RubikCubicMaps.exists_commutator_threeCycle_card3
 #print axioms RubikCubicMaps.exists_commutator_threeCycle_card4
 #print axioms RubikCubicMaps.exists_covering_of_dart_setoid
+#print axioms RubikCubicMaps.exists_covering_of_dart_setoid_fibers
 #print axioms RubikCubicMaps.exists_covering_transport
 #print axioms RubikCubicMaps.exists_even_face_miss_two
 #print axioms RubikCubicMaps.exists_max_threeFace_pair
@@ -278,7 +303,9 @@ public import closure of `RubikCubicMaps` (4 compared headline theorems plus
 #print axioms RubikCubicMaps.mem_baseJointGroup_of_exists_even
 #print axioms RubikCubicMaps.mem_normal_of_abelian_quotient
 #print axioms RubikCubicMaps.mem_normal_of_two_gen_comm
+#print axioms RubikCubicMaps.minimal_iff_stablePartition_eq_bot
 #print axioms RubikCubicMaps.minimal_quotient_joint_image
+#print axioms RubikCubicMaps.minimal_quotient_unique
 #print axioms RubikCubicMaps.mkThreeFaceMap_card_face
 #print axioms RubikCubicMaps.mkThreeFaceMap_faceEquiv_faceOf
 #print axioms RubikCubicMaps.mkThreeFaceMap_faceOf_eq_iff

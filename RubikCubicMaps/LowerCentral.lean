@@ -251,7 +251,8 @@ lemma cmm_congr_right_lcs {i j : ℕ} (hi : 1 ≤ i) (hj : 1 ≤ j) {x y y' : G}
     exact lcs_antitone (by omega) (by omega) h
   exact Subgroup.mul_mem _ hc1 hc2
 
-/-- Left-nested commutator `[[...[v 0, v 1], v 2], ..., v (n - 1)]`. -/
+/-- `leftComm n v` nests commutators to the left over the entries `v 0` through `v n`.
+The recursion starts with `leftComm 0 v = v 0`. -/
 def leftComm : ∀ n : ℕ, (Fin (n + 1) → G) → G
   | 0, v => v 0
   | n + 1, v => cmm (leftComm n (fun i => v i.castSucc)) (v (Fin.last (n + 1)))
