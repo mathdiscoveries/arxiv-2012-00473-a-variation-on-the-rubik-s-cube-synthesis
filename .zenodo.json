@@ -49,6 +49,16 @@
       "identifier": "10.1017/S000497271300049X",
       "relation": "references",
       "scheme": "doi"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2502.13518",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2112.08602",
+      "relation": "references",
+      "resource_type": "publication-preprint"
     }
   ]
 }

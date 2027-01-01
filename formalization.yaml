@@ -103,7 +103,7 @@ automation:
   notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (archived lake build and Verify.lean axiom checks on the implementation library) performed cloud mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
 
 fidelity:
-  divergences: "None on the 4 compared core theorems (C1-C4); C1-C3 are unconditional and C4 takes the single atomic external citation hypothesis JonesCycleTheorem (Jones 2014, arXiv:1209.5169)."
+  divergences: "None on the 4 compared core theorems (C1-C4); C1-C3 are unconditional and C4 takes the single atomic external citation hypothesis JonesCycleTheorem (Jones 2014, arXiv:1209.5169). C4 states that a minimal face-preserving quotient exists under that hypothesis. It does not say how the quotient is found. The paper constructs it by color refinement. That construction, and the proof that every minimal quotient arises from it, are in the library module RubikCubicMaps/Refinement.lean, outside the 4 compared theorems."
 
 review:
   status: agent-reviewed
