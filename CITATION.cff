@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Exact Rubik Groups of Oriented Cubic Maps with Simple Face Boundaries (Lean 4 Formalization)"
+title: "Which states can face turns reach?"
 message: "If you use this Lean 4 formalization, please cite it using the metadata in this file."
 type: software
 authors:

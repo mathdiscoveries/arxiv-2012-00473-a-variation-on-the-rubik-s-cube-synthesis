@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "Exact Rubik Groups of Oriented Cubic Maps with Simple Face Boundaries"
+  name: "Which states can face turns reach?"
   description: "Lean 4 checks 4 of 4 compared theorems on the face-turn groups of finite connected oriented cubic maps with simple face boundaries. The first three are unconditional. C1 asserts existence of simultaneous counterexamples to all four clauses of Dutour Sikirić’s Conjecture 1, one with three faces and one with at least four. The proof uses a six-vertex map and a double cover of the tetrahedron. C2 proves Theorem B for all three-face maps, including the exact group structure and order. C3 gives orders 24 and 648 for k = 1 and 3 and sharp extrema for all odd k ≥ 5. For at least four faces, C4 assumes Jones’s classification of primitive permutation groups containing a cycle (arXiv:1209.5169). It proves existence of a minimal face-preserving quotient and determines the move group, kernels and orders. The paper constructs the quotient by color refinement. A library module outside the comparison formalizes this construction and proves that the minimal quotient is unique up to an isomorphism that commutes with the projections from the original map. https://mathdiscoveries.org/results/arxiv-2012-00473-a-variation-on-the-rubik-s-cube-synthesis"
   authors:
     - "Tyler B. Hughes"
@@ -15,7 +15,7 @@ classification:
   msc2020: ["05C10", "20B25", "05C25"]
 
 sources:
-  - title: "Exact Rubik groups of oriented cubic maps with simple face boundaries"
+  - title: "Which states can face turns reach?"
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.25544242"

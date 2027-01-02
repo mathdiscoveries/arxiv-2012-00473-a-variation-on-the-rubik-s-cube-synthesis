@@ -1,4 +1,4 @@
-# Exact Rubik Groups of Oriented Cubic Maps with Simple Face Boundaries (`RubikCubicMaps`)
+# Which states can face turns reach?
 
 Pure-kernel Lean 4 (`v4.35.0`, Mathlib `v4.35.0`) formalization refuting Conjecture 1 (the *first law of cubology*) of Mathieu Dutour Sikirić (*A variation on the Rubik's cube*, `arXiv:2012.00473v1`, §4, pp. 5–6) and establishing exact move-group classifications for every finite connected oriented cellular cubic map with simple face boundaries.
 
